@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Fribourg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-30 06:12 UTC, Fribourg: systematic collection (bdlf.fr.ch): 606 addresses read; 0 added, 0 changed, 0 removed; no change; 20 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-01 06:14 UTC, Fribourg: systematic collection (bdlf.fr.ch): 125 addresses read; 0 added, 1 changed, 0 removed; changes found; 19 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Fribourg: systematic collection (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | daily | 2026-11-30 06:12 UTC | no change | watched |
+| [Fribourg: systematic collection (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | daily | 2026-12-01 06:14 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 06:11](checks/2026-12.md#ch-lexwork-fribourg-20261201t061101z) | lexwork-fribourg | 125 | 0 | 1 | 0 | 19 (0) | changes found `verify-differ` | [2](https://github.com/lexifina/switzerland-fribourg-law/compare/190c394f156b...d68d6794b56f) |
 | [2026-11-30 06:02](checks/2026-11.md#ch-lexwork-fribourg-20261130t060219z) | lexwork-fribourg | 606 | 0 | 0 | 0 | 20 (0) | no change `verify-differ` | — |
 | [2026-11-29 05:52](checks/2026-11.md#ch-lexwork-fribourg-20261129t055234z) | lexwork-fribourg | 506 | 0 | 0 | 0 | 21 (0) | no change `verify-differ` | — |
 | [2026-11-28 05:59](checks/2026-11.md#ch-lexwork-fribourg-20261128t055948z) | lexwork-fribourg | 512 | 0 | 0 | 0 | 21 (0) | no change `verify-differ` | — |
