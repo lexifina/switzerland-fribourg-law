@@ -933,6 +933,12 @@
     "923-12-opeche"
    ],
    "sha256": "53db182ac66451135be08b403cb8441885779ba0c3f79eadc9034422f21dd4e4"
+  },
+  "95-watch-20261201-001.json": {
+   "acts": [
+    "122-0-17-ogsce"
+   ],
+   "sha256": "f4eae10adeead95f70ca65425cd7df645c91c161a34155f972be52f6c73ca0d0"
   }
  },
  "schema": 1
