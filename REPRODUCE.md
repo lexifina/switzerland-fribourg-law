@@ -1,6 +1,6 @@
 # How this repository was made (Fribourg)
 
-This file is written by the build on 2026-11-05, the day the source data was retrieved.
+This file is written by the build on 2026-12-01, the day the source data was retrieved.
 
 ## Sources
 
@@ -224,7 +224,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `122-0-13` | Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat | 11 | 2018-01-01 to 2026-06-01 |
 | `122-0-14-oiv` | Ordonnance relative à l'identité visuelle de l'Etat de Fribourg | 6 | 2015-07-01 to 2026-11-01 |
 | `122-0-15` | Règlement protocolaire | 4 | 2019-02-01 to 2025-10-17 |
-| `122-0-17-ogsce` | Ordonnance sur la gestion des séances du Conseil d'Etat | 5 | 2014-04-08 to 2024-04-01 |
+| `122-0-17-ogsce` | Ordonnance sur la gestion des séances du Conseil d'Etat | 6 | 2014-04-08 to 2026-12-01 |
 | `122-0-21-real` | Règlement sur l'élaboration des actes législatifs | 4 | 2011-01-01 to 2026-11-01 |
 | `122-0-31` | Règlement de la Conférence des secrétaires généraux | 2 | 2003-01-01 to 2023-08-01 |
 | `122-0-51-oinf` | Ordonnance relative à l'information sur les activités du Conseil d'Etat et de l'administration | 4 | 2011-01-01 to 2026-11-01 |
@@ -808,19 +808,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `958-7` | Convention romande sur les jeux d’argent | 1 | 2021-01-01 to 2021-01-01 |
 | `958-32` | Arrêté concernant la désignation des membres fribourgeois de la Société de la loterie de la Suisse romande | 1 | 2016-01-01 to 2016-01-01 |
 
-The build made 1383 commits:
+The build made 1384 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 792 | first version of an act |
-| 571 | one law on its in-force day |
+| 792 | baseline texts where the record starts |
+| 572 | named laws, court decisions and treaties |
 | 2 | changes no amendment note explains, credited to the publisher |
+| 18 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 13 commits on the branch `futur`: laws not yet in force on 2026-11-05.
+- 13 commits on the branch `futur`: laws not yet in force on 2026-12-01.
 - 20 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 1912 laws in the record.
-- 2282 tags.
+- 1913 laws in the record.
+- 2284 tags.
 
 ## Dates
 
@@ -832,15 +834,15 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `8b1fefb28b00ddbdd87460391c0c151dea742c1eebcfa54eda89a5e2f7e53142` (25562452 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `09de7ea311be6283cfd4dfe2a65c965212a36ed33b080aff9978e6162a66570c` (25627682 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.14.0; git version 2.52.0.windows.1.
 
 ## Checks
 
-1723 versions of 792 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
-A second build from the same corpus into an empty folder gave identical hashes for all 1365 history commits and 2280 tags (history tip `402c5733ebd41d18f06bbde93614d1bf6206eca9`).
+No second build of this corpus has been compared yet.
 
 ## Decisions made by hand
 
@@ -884,7 +886,7 @@ A second build from the same corpus into an empty folder gave identical hashes f
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
