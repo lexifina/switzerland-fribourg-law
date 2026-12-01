@@ -1,7 +1,7 @@
 Conseil d'Etat, gestion des séances – O
 # Ordonnance sur la gestion des séances du Conseil d'Etat
 (OGSCE)
-du 08.04.2014 (version entrée en vigueur le 01.04.2024)
+du 08.04.2014 (version entrée en vigueur le 01.12.2026)
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA), notamment ses articles 22, 26 et 29 à 42;
 Vu la loi du 9 septembre 2009 sur l'information et l'accès aux documents (LInf), notamment ses articles 5 à 10 et 29;
@@ -13,3 +13,4 @@ Considérant:
 La présente ordonnance actualise les règles relatives à la gestion des séances du Conseil d'Etat, notamment pour tenir compte de la pratique récente et de l'utilisation de la gestion électronique des séances du Conseil d'Etat.
 Sur la proposition de la Chancellerie d'Etat,
 Arrête:
+1 Types de séances (art. 33s. LOCEA)
