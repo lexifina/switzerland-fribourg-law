@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:01:54Z",
+ "generated": "2026-12-02T06:35:15Z",
  "latest": {
   "lexwork-fribourg|switzerland/fribourg/acts": {
    "attempt": 1,
@@ -14,72 +14,54 @@
    },
    "census": {
     "checked": 116,
-    "current": 791,
+    "current": 792,
     "gone": 0,
     "held": 792,
     "not_at_source": 18,
     "out_of_scope": 1,
-    "pending": 1,
+    "pending": 0,
     "repo": 792,
     "source_in_scope": 792
    },
-   "check_id": "ch-lexwork-fribourg-20261201T061101Z",
-   "commits": {
-    "count": 2,
-    "from": "190c394f156b604fcddb6a833a5ec52b505037c1",
-    "to": "d68d6794b56fdf28413a57d16b0b5b3a88e4e326"
-   },
+   "check_id": "ch-lexwork-fribourg-20261202T055432Z",
+   "commits": null,
    "corpus": "switzerland/fribourg/acts",
    "error": null,
-   "finished": "2026-12-01T06:14:30Z",
+   "finished": "2026-12-02T05:57:12Z",
    "flags": [
     {
-     "detail": "2 of 240 texts differ from the source",
+     "detail": "2 of 230 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 19,
+   "gap": 21,
    "note": "bdlf.fr.ch: index of 811 acts (811 in force); held 792; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 18 published only as PDF; 116 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
     "added": [],
-    "changed": [
-     "122.0.17"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 125,
+   "requests": 124,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "122.0.17"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "811 entries, 811 in force (bdlf.fr.ch)",
    "source": "lexwork-fribourg",
-   "started": "2026-12-01T06:11:01Z",
+   "started": "2026-12-02T05:54:32Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "122-0-17-ogsce"
-     ],
-     "new_acts": []
-    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [
-     "95-watch-20261201-001.json"
-    ],
+    "parts": [],
     "pdf_only": 0,
-    "re_read": 1,
+    "re_read": 0,
     "unreadable": 0
    },
    "verify": {
@@ -91,14 +73,14 @@
     "held": 792,
     "method": "each act compared this check (116 of 792: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bdlf.fr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "90-verify-486.json": 21,
-     "91-q743-text-annexes-01.json": 7,
-     "91-q743-text-annexes-02.json": 1
+     "90-verify-486.json": 33,
+     "91-q743-text-annexes-02.json": 1,
+     "91-q743-text-annexes-03.json": 1
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": false,
     "swept": 116,
-    "versions_checked": 240,
+    "versions_checked": 230,
     "versions_differ": 2
    }
   }
