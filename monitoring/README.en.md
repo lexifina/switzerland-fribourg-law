@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Fribourg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 05:55 UTC, Fribourg: systematic collection (bdlf.fr.ch): 127 addresses read; 0 added, 0 changed, 0 removed; no change; 23 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-08 05:57 UTC, Fribourg: systematic collection (bdlf.fr.ch): 125 addresses read; 0 added, 0 changed, 0 removed; no change; 20 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Fribourg: systematic collection (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | daily | 2026-12-07 05:55 UTC | no change | watched |
+| [Fribourg: systematic collection (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | daily | 2026-12-08 05:57 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:55](checks/2026-12.md#ch-lexwork-fribourg-20261208t055506z) | lexwork-fribourg | 125 | 0 | 0 | 0 | 20 (0) | no change `verify-differ` | — |
 | [2026-12-07 05:52](checks/2026-12.md#ch-lexwork-fribourg-20261207t055232z) | lexwork-fribourg | 127 | 0 | 0 | 0 | 23 (0) | no change `verify-differ` | — |
 | [2026-12-06 05:59](checks/2026-12.md#ch-lexwork-fribourg-20261206t055909z) | lexwork-fribourg | 125 | 0 | 0 | 0 | 22 (0) | no change `verify-differ` | — |
 | [2026-12-05 05:49](checks/2026-12.md#ch-lexwork-fribourg-20261205t054902z) | lexwork-fribourg | 124 | 0 | 0 | 0 | 21 (0) | no change `verify-differ` | — |
