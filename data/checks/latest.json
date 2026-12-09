@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:32:00Z",
+ "generated": "2026-12-09T16:23:04Z",
  "latest": {
   "lexwork-fribourg|switzerland/fribourg/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 792,
     "source_in_scope": 792
    },
-   "check_id": "ch-lexwork-fribourg-20261208T055506Z",
+   "check_id": "ch-lexwork-fribourg-20261209T154954Z",
    "commits": null,
    "corpus": "switzerland/fribourg/acts",
    "error": null,
-   "finished": "2026-12-08T05:57:40Z",
+   "finished": "2026-12-09T15:52:51Z",
    "flags": [
     {
-     "detail": "2 of 228 texts differ from the source",
+     "detail": "2 of 232 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 20,
+   "gap": 24,
    "note": "bdlf.fr.ch: index of 811 acts (811 in force); held 792; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 18 published only as PDF; 116 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 125,
+   "requests": 128,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "811 entries, 811 in force (bdlf.fr.ch)",
    "source": "lexwork-fribourg",
-   "started": "2026-12-08T05:55:06Z",
+   "started": "2026-12-09T15:49:54Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -73,14 +73,14 @@
     "held": 792,
     "method": "each act compared this check (116 of 792: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bdlf.fr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "90-verify-486.json": 22,
-     "91-q743-text-annexes-01.json": 7,
-     "91-q743-text-annexes-02.json": 1
+     "90-verify-486.json": 33,
+     "91-q743-text-annexes-02.json": 1,
+     "91-q743-text-annexes-03.json": 1
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": false,
     "swept": 116,
-    "versions_checked": 228,
+    "versions_checked": 232,
     "versions_differ": 2
    }
   }
