@@ -10646,7 +10646,7 @@
   {
    "slug": "431-1-20",
    "short": "RSF 431.1.20",
-   "title": "Ordonnance concernant l'admission à la formation à l'enseignement pour le degré primaire pour l'année académique 2026/27",
+   "title": "Ordonnance concernant l'admission à la formation à l'enseignement pour le degré primaire pour l'année académique 2027/28",
    "url": "https://bdlf.fr.ch/app/fr/texts_of_law/431.1.20",
    "versions": [
     {
@@ -10660,12 +10660,21 @@
     },
     {
      "from": "2026-01-27",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.20/versions/8381",
+     "sha256": "f204e86dd76923c0bf3146ac134f350cce2cc6a95d0db0d3bddeceb50ac33031"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 7,
      "source_url": "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.20",
-     "sha256": "b666e570e4eb076213422e42f9007040edfebfa6049afd1ce1b182ba6a258f6b"
+     "sha256": "98d33ced34d227ed3cedad6e212498a0c6036a76f8db0130e32fe68d3c031117"
     }
    ]
   },

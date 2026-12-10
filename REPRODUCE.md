@@ -1,6 +1,6 @@
 # How this repository was made (Fribourg)
 
-This file is written by the build on 2026-12-01, the day the source data was retrieved.
+This file is written by the build on 2026-12-10, the day the source data was retrieved.
 
 ## Sources
 
@@ -344,7 +344,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `431-1-17` | Ordonnance limitant le nombre d'admissions au Master of Arts spécialisé en pédagogie spécialisée: orientation enseignement spécialisé francophone à l'Université de Fribourg pour l'année académique 2023/24 | 1 | 2023-06-26 to 2023-06-26 |
 | `431-1-18` | Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2026/27 | 2 | 2025-06-01 to 2027-06-01 |
 | `431-1-19` | Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2026/27 | 2 | 2025-06-01 to 2027-06-01 |
-| `431-1-20` | Ordonnance concernant l'admission à la formation à l'enseignement pour le degré primaire pour l'année académique 2026/27 | 2 | 2025-07-04 to 2026-01-27 |
+| `431-1-20` | Ordonnance concernant l'admission à la formation à l'enseignement pour le degré primaire pour l'année académique 2027/28 | 3 | 2025-07-04 to 2026-12-01 |
 | `432-12-11` | Règlement d'organisation de la Haute Ecole spécialisée de Suisse occidentale//Fribourg | 1 | 2015-09-01 to 2015-09-01 |
 | `432-12-16` | Ordonnance concernant les taxes et les contributions dues par les étudiants et étudiantes immatriculés à la Haute Ecole spécialisée de Suisse occidentale//Fribourg | 3 | 2018-01-01 to 2025-08-01 |
 | `460-11-rsport` | Règlement sur le sport | 2 | 2015-08-01 to 2022-07-01 |
@@ -808,21 +808,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `958-7` | Convention romande sur les jeux d’argent | 1 | 2021-01-01 to 2021-01-01 |
 | `958-32` | Arrêté concernant la désignation des membres fribourgeois de la Société de la loterie de la Suisse romande | 1 | 2016-01-01 to 2016-01-01 |
 
-The build made 1384 commits:
+The build made 1385 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 792 | baseline texts where the record starts |
-| 572 | named laws, court decisions and treaties |
+| 573 | named laws, court decisions and treaties |
 | 2 | changes no amendment note explains, credited to the publisher |
 | 18 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 13 commits on the branch `futur`: laws not yet in force on 2026-12-01.
+- 13 commits on the branch `futur`: laws not yet in force on 2026-12-10.
 - 20 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 1913 laws in the record.
-- 2284 tags.
+- 1914 laws in the record.
+- 2286 tags.
 
 ## Dates
 
@@ -834,7 +834,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `09de7ea311be6283cfd4dfe2a65c965212a36ed33b080aff9978e6162a66570c` (25627682 bytes).
+- Corpus: sha256 `6e5fe94ad2b2844f59fcf6ef2f397e9d9e4cd476d86ee1b1669b3c242452cc03` (25644654 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

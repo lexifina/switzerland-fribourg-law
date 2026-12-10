@@ -939,6 +939,12 @@
     "122-0-17-ogsce"
    ],
    "sha256": "f4eae10adeead95f70ca65425cd7df645c91c161a34155f972be52f6c73ca0d0"
+  },
+  "95-watch-20261210-001.json": {
+   "acts": [
+    "431-1-20"
+   ],
+   "sha256": "187c3a3fe1685beb72717c311fe90db3f89d12d9505f46a284b97c8ff1feca9e"
   }
  },
  "schema": 1
