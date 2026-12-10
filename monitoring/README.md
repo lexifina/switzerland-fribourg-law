@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Fribourg: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-09 15:52 UTC, Fribourg: Systematische Sammlung (bdlf.fr.ch): 128 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 24 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-10 00:20 UTC, Fribourg: Systematische Sammlung (bdlf.fr.ch): 124 Adressen gelesen; 0 hinzugefügt, 1 geändert, 0 entfernt; Änderungen gefunden; 23 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Fribourg: Systematische Sammlung (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | täglich | 2026-12-09 15:52 UTC | keine Änderung | beobachtet |
+| [Fribourg: Systematische Sammlung (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | täglich | 2026-12-10 00:20 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 00:18](checks/2026-12.md#ch-lexwork-fribourg-20261210t001804z) | lexwork-fribourg | 124 | 0 | 1 | 0 | 23 (0) | Änderungen gefunden `verify-differ` | [2](https://github.com/lexifina/switzerland-fribourg-law/compare/d6dc94b0fc9a...eb8eabe195fa) |
 | [2026-12-09 15:49](checks/2026-12.md#ch-lexwork-fribourg-20261209t154954z) | lexwork-fribourg | 128 | 0 | 0 | 0 | 24 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 05:55](checks/2026-12.md#ch-lexwork-fribourg-20261208t055506z) | lexwork-fribourg | 125 | 0 | 0 | 0 | 20 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-07 05:52](checks/2026-12.md#ch-lexwork-fribourg-20261207t055232z) | lexwork-fribourg | 127 | 0 | 0 | 0 | 23 (0) | keine Änderung `verify-differ` | — |
