@@ -1,7 +1,7 @@
 Contrôle obligatoire d'installations de combustion – O
 # Ordonnance sur le contrôle obligatoire des installations de combustion
 (OCIC)
-du 31.08.2021 (version entrée en vigueur le 08.10.2021)
+du 31.08.2021 (version entrée en vigueur le 11.12.2026)
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE);
 Vu l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair);

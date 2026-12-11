@@ -1,5 +1,5 @@
 # Ordonnance concernant l'usage de la formule officielle pour la conclusion d'un nouveau bail à loyer
-du 18.12.2023 (version entrée en vigueur le 01.01.2024)
+du 18.12.2023 (version entrée en vigueur le 11.12.2026)
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 27 de la loi d'application du 9 mai 1996 relative au bail à loyer et au bail à ferme non agricole (LABLF) et l'article 5 de l'ordonnance du 30 novembre 2010 relative au bail à loyer et au bail à ferme (OBLFNA);
 Considérant:

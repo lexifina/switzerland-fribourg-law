@@ -1,6 +1,6 @@
 Lutte contre le capricorne asiatique - O
 # Ordonnance DIAF instituant des mesures de lutte en cas d'attaque par le capricorne asiatique
-du 10.10.2024 (version entrée en vigueur le 01.11.2024)
+du 10.10.2024 (version entrée en vigueur le 11.12.2026)
 La Direction des institutions, de l'agriculture et des forêts
 Vu la loi fédérale du 4 octobre 1991 sur les forêts (LFo), en particulier ses articles 26 et suivants et 37 et suivants;
 Vu les articles 149 et suivants de la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr);

@@ -1,7 +1,7 @@
 Formation en école de culture générale - R
 # Règlement sur la formation en école de culture générale
 (RECG)
-du 23.06.2025 (version entrée en vigueur le 01.08.2025)
+du 23.06.2025 (version entrée en vigueur le 11.12.2026)
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 décembre 2018 sur l'enseignement secondaire supérieur (LESS), notamment son article 12;
 Vu le règlement du 26 mai 2021 sur l'enseignement secondaire supérieur (RESS), notamment son article 4;

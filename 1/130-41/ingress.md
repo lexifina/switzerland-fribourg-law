@@ -1,5 +1,5 @@
 # Ordonnance du Conseil de la magistrature concernant la publication des règlements internes des autorités judiciaires
-du 02.10.2012 (version entrée en vigueur le 01.10.2012)
+du 02.10.2012 (version entrée en vigueur le 11.12.2026)
 Le Conseil de la magistrature du canton de Fribourg
 Vu la loi du 31 mai 2010 sur la justice, notamment ses articles 29 et 112 et suivants;
 Considérant:
