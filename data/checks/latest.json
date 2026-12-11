@@ -1,106 +1,37 @@
 {
- "generated": "2026-12-10T00:54:16Z",
+ "generated": "2026-12-11T15:08:27Z",
  "latest": {
   "lexwork-fribourg|switzerland/fribourg/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 114,
-    "current": 791,
-    "gone": 0,
-    "held": 792,
-    "not_at_source": 18,
-    "out_of_scope": 1,
-    "pending": 1,
-    "repo": 792,
-    "source_in_scope": 792
-   },
-   "check_id": "ch-lexwork-fribourg-20261210T001804Z",
-   "commits": {
-    "count": 2,
-    "from": "d6dc94b0fc9a729a131a439fbfaa695f4d08225d",
-    "to": "eb8eabe195fae55d50366c36fbb404864201e86c"
-   },
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-fribourg-20261211T150631Z",
+   "commits": null,
    "corpus": "switzerland/fribourg/acts",
-   "error": null,
-   "finished": "2026-12-10T00:20:57Z",
-   "flags": [
-    {
-     "detail": "2 of 214 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
-   "gap": 23,
-   "note": "bdlf.fr.ch: index of 811 acts (811 in force); held 792; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 18 published only as PDF; 114 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "changed",
+   "error": "RuntimeError: switzerland-fribourg-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:33Z",
+   "flags": [],
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
-    "changed": [
-     "431.1.20"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 124,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "431.1.20"
-    ],
+    "changed": [],
     "removed": []
    },
-   "snapshot": "811 entries, 811 in force (bdlf.fr.ch)",
+   "snapshot": null,
    "source": "lexwork-fribourg",
-   "started": "2026-12-10T00:18:04Z",
+   "started": "2026-12-11T15:06:31Z",
    "unexplained": 0,
-   "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "431-1-20"
-     ],
-     "new_acts": []
-    },
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [
-     "95-watch-20261210-001.json"
-    ],
-    "pdf_only": 0,
-    "re_read": 1,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [
-     "412.0.1 (412-0-1-less): 2025-08-15",
-     "412.0.11 (412-0-11-ress): 2025-08-15"
-    ],
-    "held": 792,
-    "method": "each act compared this check (114 of 792: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bdlf.fr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "90-verify-486.json": 38,
-     "91-q743-text-annexes-03.json": 1,
-     "91-q743-text-annexes-04.json": 2
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
-    "ok": false,
-    "swept": 114,
-    "versions_checked": 214,
-    "versions_differ": 2
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
