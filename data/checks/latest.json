@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:09:26Z",
+ "generated": "2026-12-18T23:41:34Z",
  "latest": {
   "lexwork-fribourg|switzerland/fribourg/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-fribourg-20261217T150641Z",
+   "check_id": "ch-lexwork-fribourg-20261218T233913Z",
    "commits": null,
    "corpus": "switzerland/fribourg/acts",
    "error": "RuntimeError: switzerland-fribourg-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:06:43Z",
+   "finished": "2026-12-18T23:39:16Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-fribourg",
-   "started": "2026-12-17T15:06:41Z",
+   "started": "2026-12-18T23:39:13Z",
    "unexplained": 0,
    "verify": null
   }
