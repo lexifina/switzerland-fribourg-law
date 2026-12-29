@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Fribourg: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-26 21:24 UTC, Fribourg: Systematische Sammlung (bdlf.fr.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-29 15:06 UTC, Fribourg: Systematische Sammlung (bdlf.fr.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,14 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t150642z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t140657z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t130656z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 12:07](checks/2026-12.md#ch-lexwork-fribourg-20261229t120751z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 11:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t110657z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 10:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t100654z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-fribourg-20261229t080826z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-fribourg-20261229t052026z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-fribourg-20261226t212443z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-fribourg-20261223t080923z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-fribourg-20261223t052001z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +130,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-02 05:54](checks/2026-12.md#ch-lexwork-fribourg-20261202t055432z) | lexwork-fribourg | 124 | 0 | 0 | 0 | 21 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-01 06:11](checks/2026-12.md#ch-lexwork-fribourg-20261201t061101z) | lexwork-fribourg | 125 | 0 | 1 | 0 | 19 (0) | Änderungen gefunden `verify-differ` | [2](https://github.com/lexifina/switzerland-fribourg-law/compare/190c394f156b...d68d6794b56f) |
 | [2026-11-30 06:02](checks/2026-11.md#ch-lexwork-fribourg-20261130t060219z) | lexwork-fribourg | 606 | 0 | 0 | 0 | 20 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-29 05:52](checks/2026-11.md#ch-lexwork-fribourg-20261129t055234z) | lexwork-fribourg | 506 | 0 | 0 | 0 | 21 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-28 05:59](checks/2026-11.md#ch-lexwork-fribourg-20261128t055948z) | lexwork-fribourg | 512 | 0 | 0 | 0 | 21 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-27 06:04](checks/2026-11.md#ch-lexwork-fribourg-20261127t060408z) | lexwork-fribourg | 616 | 0 | 0 | 0 | 20 (0) | keine Änderung `verify-differ` | — |
 
 ## Selbst prüfen
 
