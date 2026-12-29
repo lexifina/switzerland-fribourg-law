@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "10-1-cst",
-   "path": "10-1-cst",
+   "path": "1/10-1-cst",
    "id": null,
    "eli": null,
    "title": "Constitution du canton de Fribourg",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "10-2",
-   "path": "10-2",
+   "path": "1/10-2",
    "id": null,
    "eli": null,
    "title": "Loi relative à la Journée du bilinguisme",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "10-3-lsen",
-   "path": "10-3-lsen",
+   "path": "1/10-3-lsen",
    "id": null,
    "eli": null,
    "title": "Loi sur les seniors",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "10-4-lpsh",
-   "path": "10-4-lpsh",
+   "path": "1/10-4-lpsh",
    "id": null,
    "eli": null,
    "title": "Loi sur la personne en situation de handicap",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "16-1-lresp",
-   "path": "16-1-lresp",
+   "path": "1/16-1-lresp",
    "id": null,
    "eli": null,
    "title": "Loi sur la responsabilité civile des collectivités publiques et de leurs agents et agentes",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "17-1-lprd",
-   "path": "17-1-lprd",
+   "path": "1/17-1-lprd",
    "id": null,
    "eli": null,
    "title": "Loi sur la protection des données",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "17-3-lvid",
-   "path": "17-3-lvid",
+   "path": "1/17-3-lvid",
    "id": null,
    "eli": null,
    "title": "Loi sur la vidéosurveillance",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "17-5-linf",
-   "path": "17-5-linf",
+   "path": "1/17-5-linf",
    "id": null,
    "eli": null,
    "title": "Loi sur l'information et l'accès aux documents",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "17-6-larch",
-   "path": "17-6-larch",
+   "path": "1/17-6-larch",
    "id": null,
    "eli": null,
    "title": "Loi sur l'archivage et les Archives de l'Etat",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "28-1-lalp",
-   "path": "28-1-lalp",
+   "path": "2/28-1-lalp",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la législation fédérale sur la poursuite pour dettes et la faillite",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "31-1-lacp",
-   "path": "31-1-lacp",
+   "path": "3/31-1-lacp",
    "id": null,
    "eli": null,
    "title": "Loi d'application du code pénal",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "33-1-lcao",
-   "path": "33-1-lcao",
+   "path": "3/33-1-lcao",
    "id": null,
    "eli": null,
    "title": "Loi sur les amendes d'ordre de droit cantonal et de droit fédéral",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "44-1-lbpe",
-   "path": "44-1-lbpe",
+   "path": "4/44-1-lbpe",
    "id": null,
    "eli": null,
    "title": "Loi sur les bourses et les prêts d'études",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "45-1-lfad",
-   "path": "45-1-lfad",
+   "path": "4/45-1-lfad",
    "id": null,
    "eli": null,
    "title": "Loi sur la formation des adultes",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "52-1-lpci",
-   "path": "52-1-lpci",
+   "path": "5/52-1-lpci",
    "id": null,
    "eli": null,
    "title": "Loi sur la protection civile",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "52-2-lprotpop",
-   "path": "52-2-lprotpop",
+   "path": "5/52-2-lprotpop",
    "id": null,
    "eli": null,
    "title": "Loi sur la protection de la population",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "76-1-lex",
-   "path": "76-1-lex",
+   "path": "7/76-1-lex",
    "id": null,
    "eli": null,
    "title": "Loi sur l'expropriation",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "87-2",
-   "path": "87-2",
+   "path": "8/87-2",
    "id": null,
    "eli": null,
    "title": "Loi encourageant la construction de logements à caractère social",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "97-1",
-   "path": "97-1",
+   "path": "9/97-1",
    "id": null,
    "eli": null,
    "title": "Loi sur la coopération au développement et l'aide humanitaire internationales",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "110-1-lstat",
-   "path": "110-1-lstat",
+   "path": "1/110-1-lstat",
    "id": null,
    "eli": null,
    "title": "Loi sur la statistique cantonale",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "112-5",
-   "path": "112-5",
+   "path": "1/112-5",
    "id": null,
    "eli": null,
    "title": "Loi déterminant les districts administratifs",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "112-7-lfcla",
-   "path": "112-7-lfcla",
+   "path": "1/112-7-lfcla",
    "id": null,
    "eli": null,
    "title": "Loi sur l'accueil de la commune municipale bernoise de Clavaleyres par le canton de Fribourg et sa fusion avec la commune de Morat",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "114-1-1-ldcf",
-   "path": "114-1-1-ldcf",
+   "path": "1/114-1-1-ldcf",
    "id": null,
    "eli": null,
    "title": "Loi sur le droit de cité fribourgeois",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "114-21-1-lch",
-   "path": "114-21-1-lch",
+   "path": "1/114-21-1-lch",
    "id": null,
    "eli": null,
    "title": "Loi sur le contrôle des habitants",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "114-22-1-lalei",
-   "path": "114-22-1-lalei",
+   "path": "1/114-22-1-lalei",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale sur les étrangers",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "114-22-2-lint",
-   "path": "114-22-2-lint",
+   "path": "1/114-22-2-lint",
    "id": null,
    "eli": null,
    "title": "Loi sur l'intégration des migrants et des migrantes et la prévention du racisme",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "115-1-ledp",
-   "path": "115-1-ledp",
+   "path": "1/115-1-ledp",
    "id": null,
    "eli": null,
    "title": "Loi sur l'exercice des droits politiques",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "115-5-lfipol",
-   "path": "115-5-lfipol",
+   "path": "1/115-5-lfipol",
    "id": null,
    "eli": null,
    "title": "Loi sur le financement de la politique",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "115-6-lpfc",
-   "path": "115-6-lpfc",
+   "path": "1/115-6-lpfc",
    "id": null,
    "eli": null,
    "title": "Loi sur la participation de l'Etat aux frais de campagne électorale",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "116-1",
-   "path": "116-1",
+   "path": "1/116-1",
    "id": null,
    "eli": null,
    "title": "Loi sur le droit de pétition",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "121-1-lgc",
-   "path": "121-1-lgc",
+   "path": "1/121-1-lgc",
    "id": null,
    "eli": null,
    "title": "Loi sur le Grand Conseil",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "122-0-1-locea",
-   "path": "122-0-1-locea",
+   "path": "1/122-0-1-locea",
    "id": null,
    "eli": null,
    "title": "Loi sur l'organisation du Conseil d'Etat et de l'administration",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "122-0-4",
-   "path": "122-0-4",
+   "path": "1/122-0-4",
    "id": null,
    "eli": null,
    "title": "Loi portant adaptation de la législation cantonale à la LOCEA",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "122-1-3-ltce",
-   "path": "122-1-3-ltce",
+   "path": "1/122-1-3-ltce",
    "id": null,
    "eli": null,
    "title": "Loi relative au traitement et à la prévoyance professionnelle des conseillers d'Etat, des préfets et des juges cantonaux",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "122-3-1",
-   "path": "122-3-1",
+   "path": "1/122-3-1",
    "id": null,
    "eli": null,
    "title": "Loi sur les préfets",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "122-8-2",
-   "path": "122-8-2",
+   "path": "1/122-8-2",
    "id": null,
    "eli": null,
    "title": "Loi réglant la durée des fonctions publiques accessoires",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "122-23-7-locn",
-   "path": "122-23-7-locn",
+   "path": "1/122-23-7-locn",
    "id": null,
    "eli": null,
    "title": "Loi sur l'Office de la circulation et de la navigation",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "122-26-3",
-   "path": "122-26-3",
+   "path": "1/122-26-3",
    "id": null,
    "eli": null,
    "title": "Loi instituant un Bureau et une Commission de l'égalité hommes-femmes et de la famille",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "122-70-1-lpers",
-   "path": "122-70-1-lpers",
+   "path": "1/122-70-1-lpers",
    "id": null,
    "eli": null,
    "title": "Loi sur le personnel de l'Etat",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "122-73-1-lcp",
-   "path": "122-73-1-lcp",
+   "path": "1/122-73-1-lcp",
    "id": null,
    "eli": null,
    "title": "Loi sur la Caisse de prévoyance du personnel de l'Etat",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "122-91-1-lcmp",
-   "path": "122-91-1-lcmp",
+   "path": "1/122-91-1-lcmp",
    "id": null,
    "eli": null,
    "title": "Loi sur les marchés publics",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "124-1-lpal",
-   "path": "124-1-lpal",
+   "path": "1/124-1-lpal",
    "id": null,
    "eli": null,
    "title": "Loi sur la publication des actes législatifs et de la Feuille officielle",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "126-2",
-   "path": "126-2",
+   "path": "1/126-2",
    "id": null,
    "eli": null,
    "title": "Loi concernant le tarif des émoluments de chancellerie",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "126-3",
-   "path": "126-3",
+   "path": "1/126-3",
    "id": null,
    "eli": null,
    "title": "Loi instituant une délégation de pouvoirs au Conseil d'Etat pour la fixation des taxes et émoluments",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "129-1-2",
-   "path": "129-1-2",
+   "path": "1/129-1-2",
    "id": null,
    "eli": null,
    "title": "Loi modifiant la formule du serment en application de l'article 49 al. 2 de la Constitution fédérale du 29 mai 1874",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "130-1-lj",
-   "path": "130-1-lj",
+   "path": "1/130-1-lj",
    "id": null,
    "eli": null,
    "title": "Loi sur la justice",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "130-5-lalavi",
-   "path": "130-5-lalavi",
+   "path": "1/130-5-lalavi",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la législation fédérale sur l'aide aux victimes d'infractions",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "137-1-lav",
-   "path": "137-1-lav",
+   "path": "1/137-1-lav",
    "id": null,
    "eli": null,
    "title": "Loi sur la profession d'avocat",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "140-1-lco",
-   "path": "140-1-lco",
+   "path": "1/140-1-lco",
    "id": null,
    "eli": null,
    "title": "Loi sur les communes",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "140-2-lagg",
-   "path": "140-2-lagg",
+   "path": "1/140-2-lagg",
    "id": null,
    "eli": null,
    "title": "Loi sur les agglomérations",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "140-6-lfco",
-   "path": "140-6-lfco",
+   "path": "1/140-6-lfco",
    "id": null,
    "eli": null,
    "title": "Loi sur les finances communales",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "141-1-1-lefc",
-   "path": "141-1-1-lefc",
+   "path": "1/141-1-1-lefc",
    "id": null,
    "eli": null,
    "title": "Loi relative à l'encouragement aux fusions de communes",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "142-1-lpfi",
-   "path": "142-1-lpfi",
+   "path": "1/142-1-lpfi",
    "id": null,
    "eli": null,
    "title": "Loi sur la péréquation financière intercommunale",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "181-1-lmed",
-   "path": "181-1-lmed",
+   "path": "1/181-1-lmed",
    "id": null,
    "eli": null,
    "title": "Loi sur la médiation administrative",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "184-1-lcyb",
-   "path": "184-1-lcyb",
+   "path": "1/184-1-lcyb",
    "id": null,
    "eli": null,
    "title": "Loi sur la cyberadministration",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "190-1-lrcce",
-   "path": "190-1-lrcce",
+   "path": "1/190-1-lrcce",
    "id": null,
    "eli": null,
    "title": "Loi concernant les rapports entre les communautés confessionnelles et l'Etat",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "193-1",
-   "path": "193-1",
+   "path": "1/193-1",
    "id": null,
    "eli": null,
    "title": "Loi portant reconnaissance de la Communauté israélite du canton de Fribourg",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "210-1-lacc",
-   "path": "210-1-lacc",
+   "path": "2/210-1-lacc",
    "id": null,
    "eli": null,
    "title": "Loi d'application du code civil suisse",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "211-2-1-lec",
-   "path": "211-2-1-lec",
+   "path": "2/211-2-1-lec",
    "id": null,
    "eli": null,
    "title": "Loi sur l'état civil",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "212-4-1-larace",
-   "path": "212-4-1-larace",
+   "path": "2/212-4-1-larace",
    "id": null,
    "eli": null,
    "title": "Loi sur l'aide au recouvrement et l'avance de contributions d'entretien",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "212-5-1-lpea",
-   "path": "212-5-1-lpea",
+   "path": "2/212-5-1-lpea",
    "id": null,
    "eli": null,
    "title": "Loi concernant la protection de l'enfant et de l'adulte",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "214-2-1-laldfr",
-   "path": "214-2-1-laldfr",
+   "path": "2/214-2-1-laldfr",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale sur le droit foncier rural",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "214-5-1-lrf",
-   "path": "214-5-1-lrf",
+   "path": "2/214-5-1-lrf",
    "id": null,
    "eli": null,
    "title": "Loi sur le registre foncier",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "214-7-1-lcgeo",
-   "path": "214-7-1-lcgeo",
+   "path": "2/214-7-1-lcgeo",
    "id": null,
    "eli": null,
    "title": "Loi sur la géoinformation",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "214-12-1-lalfaie",
-   "path": "214-12-1-lalfaie",
+   "path": "2/214-12-1-lalfaie",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "220-3-lsrc",
-   "path": "220-3-lsrc",
+   "path": "2/220-3-lsrc",
    "id": null,
    "eli": null,
    "title": "Loi sur le Service du registre du commerce",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "222-3-1-lablf",
-   "path": "222-3-1-lablf",
+   "path": "2/222-3-1-lablf",
    "id": null,
    "eli": null,
    "title": "Loi d'application relative au bail à loyer et au bail à ferme non agricole",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "222-4-3-lalbfa",
-   "path": "222-4-3-lalbfa",
+   "path": "2/222-4-3-lalbfa",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale sur le bail à ferme agricole",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "261-1-ln",
-   "path": "261-1-ln",
+   "path": "2/261-1-ln",
    "id": null,
    "eli": null,
    "title": "Loi sur le notariat",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "262-1",
-   "path": "262-1",
+   "path": "2/262-1",
    "id": null,
    "eli": null,
    "title": "Loi sur la légalisation des signatures",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "340-1-lepm",
-   "path": "340-1-lepm",
+   "path": "3/340-1-lepm",
    "id": null,
    "eli": null,
    "title": "Loi sur l'exécution des peines et des mesures",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "411-0-1-loi-scolaire-ls",
-   "path": "411-0-1-loi-scolaire-ls",
+   "path": "4/411-0-1-loi-scolaire-ls",
    "id": null,
    "eli": null,
    "title": "Loi sur la scolarité obligatoire",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "411-4-1",
-   "path": "411-4-1",
+   "path": "4/411-4-1",
    "id": null,
    "eli": null,
    "title": "Loi sur les écoles libres publiques",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "411-5-1-lps",
-   "path": "411-5-1-lps",
+   "path": "4/411-5-1-lps",
    "id": null,
    "eli": null,
    "title": "Loi sur la pédagogie spécialisée",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "412-0-1-less",
-   "path": "412-0-1-less",
+   "path": "4/412-0-1-less",
    "id": null,
    "eli": null,
    "title": "Loi sur l'enseignement secondaire supérieur",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "413-1-1",
-   "path": "413-1-1",
+   "path": "4/413-1-1",
    "id": null,
    "eli": null,
    "title": "Loi sur l'orientation professionnelle, universitaire et de carrière",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "413-4-1-locms",
-   "path": "413-4-1-locms",
+   "path": "4/413-4-1-locms",
    "id": null,
    "eli": null,
    "title": "Loi sur l'Office cantonal du matériel scolaire",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "413-5-1-lmds",
-   "path": "413-5-1-lmds",
+   "path": "4/413-5-1-lmds",
    "id": null,
    "eli": null,
    "title": "Loi sur la médecine dentaire scolaire",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "414-4",
-   "path": "414-4",
+   "path": "4/414-4",
    "id": null,
    "eli": null,
    "title": "Loi relative aux subventions pour les constructions d'écoles enfantines, primaires et du cycle d'orientation",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "420-1-lfp",
-   "path": "420-1-lfp",
+   "path": "4/420-1-lfp",
    "id": null,
    "eli": null,
    "title": "Loi sur la formation professionnelle",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "431-0-1-luni",
-   "path": "431-0-1-luni",
+   "path": "4/431-0-1-luni",
    "id": null,
    "eli": null,
    "title": "Loi sur l'Université",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "432-12-1-lhes-so-fr",
-   "path": "432-12-1-lhes-so-fr",
+   "path": "4/432-12-1-lhes-so-fr",
    "id": null,
    "eli": null,
    "title": "Loi sur la Haute Ecole spécialisée de Suisse occidentale//Fribourg",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "460-1-lsport",
-   "path": "460-1-lsport",
+   "path": "4/460-1-lsport",
    "id": null,
    "eli": null,
    "title": "Loi sur le sport",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "480-1-leac",
-   "path": "480-1-leac",
+   "path": "4/480-1-leac",
    "id": null,
    "eli": null,
    "title": "Loi sur l'encouragement des activités culturelles",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "481-0-1-lice",
-   "path": "481-0-1-lice",
+   "path": "4/481-0-1-lice",
    "id": null,
    "eli": null,
    "title": "Loi sur les institutions culturelles de l'Etat",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "482-1-lpbc",
-   "path": "482-1-lpbc",
+   "path": "4/482-1-lpbc",
    "id": null,
    "eli": null,
    "title": "Loi sur la protection des biens culturels",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "514-2",
-   "path": "514-2",
+   "path": "5/514-2",
    "id": null,
    "eli": null,
    "title": "Loi sur la subvention des exercices de tir",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "551-1-lpol",
-   "path": "551-1-lpol",
+   "path": "5/551-1-lpol",
    "id": null,
    "eli": null,
    "title": "Loi sur la Police cantonale",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "610-1-lfe",
-   "path": "610-1-lfe",
+   "path": "6/610-1-lfe",
    "id": null,
    "eli": null,
    "title": "Loi sur les finances de l'Etat",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "613-1",
-   "path": "613-1",
+   "path": "6/613-1",
    "id": null,
    "eli": null,
    "title": "Loi adaptant certaines dispositions de la législation cantonale à la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "616-1-lsub",
-   "path": "616-1-lsub",
+   "path": "6/616-1-lsub",
    "id": null,
    "eli": null,
    "title": "Loi sur les subventions",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "631-1-licd",
-   "path": "631-1-licd",
+   "path": "6/631-1-licd",
    "id": null,
    "eli": null,
    "title": "Loi sur les impôts cantonaux directs",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "631-2",
-   "path": "631-2",
+   "path": "6/631-2",
    "id": null,
    "eli": null,
    "title": "Loi sur la mise en œuvre de la réforme fiscale",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "631-12",
-   "path": "631-12",
+   "path": "6/631-12",
    "id": null,
    "eli": null,
    "title": "Loi fixant le coefficient annuel des impôts cantonaux directs de la période fiscale 2026",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "632-1-lico",
-   "path": "632-1-lico",
+   "path": "6/632-1-lico",
    "id": null,
    "eli": null,
    "title": "Loi sur les impôts communaux",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "635-1-1-ldmg",
-   "path": "635-1-1-ldmg",
+   "path": "6/635-1-1-ldmg",
    "id": null,
    "eli": null,
    "title": "Loi sur les droits de mutation et les droits sur les gages immobiliers",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "635-2-1-lisd",
-   "path": "635-2-1-lisd",
+   "path": "6/635-2-1-lisd",
    "id": null,
    "eli": null,
    "title": "Loi sur l'impôt sur les successions et les donations",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "635-4-1-livar",
-   "path": "635-4-1-livar",
+   "path": "6/635-4-1-livar",
    "id": null,
    "eli": null,
    "title": "Loi sur l'imposition des véhicules automobiles et des remorques",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "635-4-2-libat",
-   "path": "635-4-2-libat",
+   "path": "6/635-4-2-libat",
    "id": null,
    "eli": null,
    "title": "Loi sur l'imposition des bateaux",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "635-6-1-liaa",
-   "path": "635-6-1-liaa",
+   "path": "6/635-6-1-liaa",
    "id": null,
    "eli": null,
    "title": "Loi sur l'impôt destiné à compenser la diminution de l'aire agricole",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "710-1-latec",
-   "path": "710-1-latec",
+   "path": "7/710-1-latec",
    "id": null,
    "eli": null,
    "title": "Loi sur l'aménagement du territoire et les constructions",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "721-0-1-lpnat",
-   "path": "721-0-1-lpnat",
+   "path": "7/721-0-1-lpnat",
    "id": null,
    "eli": null,
    "title": "Loi sur la protection de la nature et du paysage",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "725-1-lcpa",
-   "path": "725-1-lcpa",
+   "path": "7/725-1-lcpa",
    "id": null,
    "eli": null,
    "title": "Loi sur la protection des animaux",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "725-3-ldch",
-   "path": "725-3-ldch",
+   "path": "7/725-3-ldch",
    "id": null,
    "eli": null,
    "title": "Loi sur la détention des chiens",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "731-3-1-ldis",
-   "path": "731-3-1-ldis",
+   "path": "7/731-3-1-ldis",
    "id": null,
    "eli": null,
    "title": "Loi sur la défense incendie et les secours",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "732-1-1-lecab",
-   "path": "732-1-1-lecab",
+   "path": "7/732-1-1-lecab",
    "id": null,
    "eli": null,
    "title": "Loi sur l'assurance immobilière, la prévention et les secours en matière de feu et d'éléments naturels",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "732-2-1",
-   "path": "732-2-1",
+   "path": "7/732-2-1",
    "id": null,
    "eli": null,
    "title": "Loi sur l'assurance obligatoire du mobilier contre l'incendie",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "750-1-ldp",
-   "path": "750-1-ldp",
+   "path": "7/750-1-ldp",
    "id": null,
    "eli": null,
    "title": "Loi sur le domaine public",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "770-1-len",
-   "path": "770-1-len",
+   "path": "7/770-1-len",
    "id": null,
    "eli": null,
    "title": "Loi sur l'énergie",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "770-4",
-   "path": "770-4",
+   "path": "7/770-4",
    "id": null,
    "eli": null,
    "title": "Loi instituant un Fonds cantonal de l'énergie",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "772-0-2-laee",
-   "path": "772-0-2-laee",
+   "path": "7/772-0-2-laee",
    "id": null,
    "eli": null,
    "title": "Loi sur l'approvisionnement en énergie électrique",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "772-1-1",
-   "path": "772-1-1",
+   "path": "7/772-1-1",
    "id": null,
    "eli": null,
    "title": "Loi sur le statut des Entreprises électriques fribourgeoises et de leur Caisse de pensions",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "780-1-lmob",
-   "path": "780-1-lmob",
+   "path": "7/780-1-lmob",
    "id": null,
    "eli": null,
    "title": "Loi sur la mobilité",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "781-1-lalcr",
-   "path": "781-1-lalcr",
+   "path": "7/781-1-lalcr",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la législation fédérale sur la circulation routière",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "785-1-lalni",
-   "path": "785-1-lalni",
+   "path": "7/785-1-lalni",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la législation fédérale sur la navigation intérieure",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "810-2-lgd",
-   "path": "810-2-lgd",
+   "path": "8/810-2-lgd",
    "id": null,
    "eli": null,
    "title": "Loi sur la gestion des déchets",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "810-3-lsites",
-   "path": "810-3-lsites",
+   "path": "8/810-3-lsites",
    "id": null,
    "eli": null,
    "title": "Loi sur les sites pollués",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "812-1-lceaux",
-   "path": "812-1-lceaux",
+   "path": "8/812-1-lceaux",
    "id": null,
    "eli": null,
    "title": "Loi sur les eaux",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "815-1-lclim",
-   "path": "815-1-lclim",
+   "path": "8/815-1-lclim",
    "id": null,
    "eli": null,
    "title": "Loi sur le climat",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "820-2-lpms",
-   "path": "820-2-lpms",
+   "path": "8/820-2-lpms",
    "id": null,
    "eli": null,
    "title": "Loi sur les prestations médico-sociales",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "820-6",
-   "path": "820-6",
+   "path": "8/820-6",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale sur le nouveau régime de financement des soins",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "821-0-1-lsan",
-   "path": "821-0-1-lsan",
+   "path": "8/821-0-1-lsan",
    "id": null,
    "eli": null,
    "title": "Loi sur la santé",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "821-11-1-lefs",
-   "path": "821-11-1-lefs",
+   "path": "8/821-11-1-lefs",
    "id": null,
    "eli": null,
    "title": "Loi sur l'encouragement de la formation dans le domaine des soins",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "821-30-1-lsal",
-   "path": "821-30-1-lsal",
+   "path": "8/821-30-1-lsal",
    "id": null,
    "eli": null,
    "title": "Loi sur la sécurité alimentaire",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "821-32-1-lep",
-   "path": "821-32-1-lep",
+   "path": "8/821-32-1-lep",
    "id": null,
    "eli": null,
    "title": "Loi sur l'eau potable",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "821-40-11",
-   "path": "821-40-11",
+   "path": "8/821-40-11",
    "id": null,
    "eli": null,
    "title": "Loi approuvant les mesures urgentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "821-44-1",
-   "path": "821-44-1",
+   "path": "8/821-44-1",
    "id": null,
    "eli": null,
    "title": "Loi sur la lutte contre l'alcoolisme",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "821-44-4",
-   "path": "821-44-4",
+   "path": "8/821-44-4",
    "id": null,
    "eli": null,
    "title": "Loi instituant un fonds pour la lutte contre les toxicomanies",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "822-0-1-lhfr",
-   "path": "822-0-1-lhfr",
+   "path": "8/822-0-1-lhfr",
    "id": null,
    "eli": null,
    "title": "Loi sur l'hôpital fribourgeois",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "822-0-3-lfih",
-   "path": "822-0-3-lfih",
+   "path": "8/822-0-3-lfih",
    "id": null,
    "eli": null,
    "title": "Loi concernant le financement des hôpitaux et des maisons de naissance",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "822-2-1-lsm",
-   "path": "822-2-1-lsm",
+   "path": "8/822-2-1-lsm",
    "id": null,
    "eli": null,
    "title": "Loi sur l'organisation des soins en santé mentale",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "830-1-lif",
-   "path": "830-1-lif",
+   "path": "8/830-1-lif",
    "id": null,
    "eli": null,
    "title": "Loi sur l'indemnité forfaitaire",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "831-0-1-lasoc",
-   "path": "831-0-1-lasoc",
+   "path": "8/831-0-1-lasoc",
    "id": null,
    "eli": null,
    "title": "Loi sur l'aide sociale",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "834-1-2-lifap",
-   "path": "834-1-2-lifap",
+   "path": "8/834-1-2-lifap",
    "id": null,
    "eli": null,
    "title": "Loi sur les institutions spécialisées et les familles d'accueil professionnelles",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "834-1-4",
-   "path": "834-1-4",
+   "path": "8/834-1-4",
    "id": null,
    "eli": null,
    "title": "Loi abrogeant la loi concernant la constitution de la fondation de droit public cantonal «Bellevue» pour l'accueil de personnes handicapées psychiques et mentales et constituant un droit de superficie en faveur de la fondation «HorizonSud»",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "835-1-lste",
-   "path": "835-1-lste",
+   "path": "8/835-1-lste",
    "id": null,
    "eli": null,
    "title": "Loi sur les structures d'accueil extrafamilial de jour",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "835-5-lej",
-   "path": "835-5-lej",
+   "path": "8/835-5-lej",
    "id": null,
    "eli": null,
    "title": "Loi sur l'enfance et la jeunesse",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "836-1-lafc",
-   "path": "836-1-lafc",
+   "path": "8/836-1-lafc",
    "id": null,
    "eli": null,
    "title": "Loi sur les allocations familiales",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "836-3-lamat",
-   "path": "836-3-lamat",
+   "path": "8/836-3-lamat",
    "id": null,
    "eli": null,
    "title": "Loi sur les allocations de maternité",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "836-4-lpcfam",
-   "path": "836-4-lpcfam",
+   "path": "8/836-4-lpcfam",
    "id": null,
    "eli": null,
    "title": "Loi sur les prestations complémentaires pour les familles",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "841-1-1-la-avs-ai",
-   "path": "841-1-1-la-avs-ai",
+   "path": "8/841-1-1-la-avs-ai",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "841-3-1",
-   "path": "841-3-1",
+   "path": "8/841-3-1",
    "id": null,
    "eli": null,
    "title": "Loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "842-1-1-lalamal",
-   "path": "842-1-1-lalamal",
+   "path": "8/842-1-1-lalamal",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale sur l'assurance-maladie",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "842-1-4",
-   "path": "842-1-4",
+   "path": "8/842-1-4",
    "id": null,
    "eli": null,
    "title": "Loi relative à la dissolution de la Mutualité scolaire du canton de Fribourg",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "842-2-1-laa",
-   "path": "842-2-1-laa",
+   "path": "8/842-2-1-laa",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la loi fédérale du 20 mars 1981 sur l'assurance-accidents",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "842-2-4",
-   "path": "842-2-4",
+   "path": "8/842-2-4",
    "id": null,
    "eli": null,
    "title": "Loi abrogeant la loi créant une assurance scolaire contre les accidents",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "862-2-locct",
-   "path": "862-2-locct",
+   "path": "8/862-2-locct",
    "id": null,
    "eli": null,
    "title": "Loi instituant un Office de conciliation en matière de conflits collectifs de travail",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "866-1-1-lemt",
-   "path": "866-1-1-lemt",
+   "path": "8/866-1-1-lemt",
    "id": null,
    "eli": null,
    "title": "Loi sur l'emploi et le marché du travail",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "866-3-3",
-   "path": "866-3-3",
+   "path": "8/866-3-3",
    "id": null,
    "eli": null,
    "title": "Loi sur la constitution de réserves de crise bénéficiant d'allégements fiscaux",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "900-1-lpec",
-   "path": "900-1-lpec",
+   "path": "9/900-1-lpec",
    "id": null,
    "eli": null,
    "title": "Loi sur la promotion économique",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "900-2-lpfa",
-   "path": "900-2-lpfa",
+   "path": "9/900-2-lpfa",
    "id": null,
    "eli": null,
    "title": "Loi sur la politique foncière active",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "910-1-lagri",
-   "path": "910-1-lagri",
+   "path": "9/910-1-lagri",
    "id": null,
    "eli": null,
    "title": "Loi sur l'agriculture",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "911-10-1-lgn",
-   "path": "911-10-1-lgn",
+   "path": "9/911-10-1-lgn",
    "id": null,
    "eli": null,
    "title": "Loi sur Grangeneuve",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "914-10-6",
-   "path": "914-10-6",
+   "path": "9/914-10-6",
    "id": null,
    "eli": null,
    "title": "Loi d'application de la législation fédérale sur l'élimination des déchets animaux",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "914-20-1-laar",
-   "path": "914-20-1-laar",
+   "path": "9/914-20-1-laar",
    "id": null,
    "eli": null,
    "title": "Loi sur l'assurance des animaux de rente",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "917-1-laf",
-   "path": "917-1-laf",
+   "path": "9/917-1-laf",
    "id": null,
    "eli": null,
    "title": "Loi sur les améliorations foncières",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "921-1-lfcn",
-   "path": "921-1-lfcn",
+   "path": "9/921-1-lfcn",
    "id": null,
    "eli": null,
    "title": "Loi sur les forêts et la protection contre les catastrophes naturelles",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "922-1-lcha",
-   "path": "922-1-lcha",
+   "path": "9/922-1-lcha",
    "id": null,
    "eli": null,
    "title": "Loi sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "923-1-lpeche",
-   "path": "923-1-lpeche",
+   "path": "9/923-1-lpeche",
    "id": null,
    "eli": null,
    "title": "Loi sur la pêche",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "931-1",
-   "path": "931-1",
+   "path": "9/931-1",
    "id": null,
    "eli": null,
    "title": "Loi sur l'exploitation des mines",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "931-2",
-   "path": "931-2",
+   "path": "9/931-2",
    "id": null,
    "eli": null,
    "title": "Loi sur la recherche et l'exploitation des hydrocarbures",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "940-1-lcom",
-   "path": "940-1-lcom",
+   "path": "9/940-1-lcom",
    "id": null,
    "eli": null,
    "title": "Loi sur l'exercice du commerce",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "940-2",
-   "path": "940-2",
+   "path": "9/940-2",
    "id": null,
    "eli": null,
    "title": "Loi sur l'exercice de la prostitution",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "941-2-lrec",
-   "path": "941-2-lrec",
+   "path": "9/941-2-lrec",
    "id": null,
    "eli": null,
    "title": "Loi sur les réclames",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "951-1-lt",
-   "path": "951-1-lt",
+   "path": "9/951-1-lt",
    "id": null,
    "eli": null,
    "title": "Loi sur le tourisme",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "952-1-lepu",
-   "path": "952-1-lepu",
+   "path": "9/952-1-lepu",
    "id": null,
    "eli": null,
    "title": "Loi sur les établissements publics",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "954-1",
-   "path": "954-1",
+   "path": "9/954-1",
    "id": null,
    "eli": null,
    "title": "Loi sur l'accès des jeunes aux médias",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "958-1-lajar",
-   "path": "958-1-lajar",
+   "path": "9/958-1-lajar",
    "id": null,
    "eli": null,
    "title": "Loi sur les jeux d'argent",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "961-1-lbcf",
-   "path": "961-1-lbcf",
+   "path": "9/961-1-lbcf",
    "id": null,
    "eli": null,
    "title": "Loi sur la Banque cantonale de Fribourg",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "10-22",
-   "path": "10-22",
+   "path": "1/10-22",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le soutien aux initiatives en faveur du bilinguisme",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "10-42",
-   "path": "10-42",
+   "path": "1/10-42",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative au Fonds en faveur de l'inclusion des personnes en situation de handicap dans le monde du travail",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "17-15-rsd",
-   "path": "17-15-rsd",
+   "path": "1/17-15-rsd",
    "id": null,
    "eli": null,
    "title": "Règlement sur la sécurité des données personnelles",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "17-16-osi",
-   "path": "17-16-osi",
+   "path": "1/17-16-osi",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la sécurité de l'information",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "17-31-ovid",
-   "path": "17-31-ovid",
+   "path": "1/17-31-ovid",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la vidéosurveillance",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "17-53-rtcinf",
-   "path": "17-53-rtcinf",
+   "path": "1/17-53-rtcinf",
    "id": null,
    "eli": null,
    "title": "Règlement du Tribunal cantonal sur l'information du public en matière judiciaire",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "17-54-oad",
-   "path": "17-54-oad",
+   "path": "1/17-54-oad",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'accès aux documents",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "17-61-rarch",
-   "path": "17-61-rarch",
+   "path": "1/17-61-rarch",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'archivage",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "33-11-ocao",
-   "path": "33-11-ocao",
+   "path": "3/33-11-ocao",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les amendes d'ordre de droit cantonal et de droit fédéral",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "44-11-rbpe",
-   "path": "44-11-rbpe",
+   "path": "4/44-11-rbpe",
    "id": null,
    "eli": null,
    "title": "Règlement sur les bourses et les prêts d'études",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "44-13",
-   "path": "44-13",
+   "path": "4/44-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative aux mesures d'encouragement de la formation par un soutien financier durant la formation dans le domaine des soins infirmiers",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "45-11-rfad",
-   "path": "45-11-rfad",
+   "path": "4/45-11-rfad",
    "id": null,
    "eli": null,
    "title": "Règlement sur la formation des adultes",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "45-12",
-   "path": "45-12",
+   "path": "4/45-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative aux exigences de qualité imposées aux institutions actives dans la formation des adultes et la formation continue à des fins professionnelles",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "52-11-rpci",
-   "path": "52-11-rpci",
+   "path": "5/52-11-rpci",
    "id": null,
    "eli": null,
    "title": "Règlement sur la protection civile",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "52-21-rprotpop",
-   "path": "52-21-rprotpop",
+   "path": "5/52-21-rprotpop",
    "id": null,
    "eli": null,
    "title": "Règlement sur la protection de la population",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "87-23",
-   "path": "87-23",
+   "path": "8/87-23",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les limites de revenu et de fortune des locataires donnant droit à un abaissement supplémentaire selon la loi encourageant la construction de logements à caractère social",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "97-11",
-   "path": "97-11",
+   "path": "9/97-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la coopération au développement et l'aide humanitaire internationales",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "110-11-orstat",
-   "path": "110-11-orstat",
+   "path": "1/110-11-orstat",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'exécution des relevés statistiques cantonaux",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "111-11",
-   "path": "111-11",
+   "path": "1/111-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la population dite légale",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "111-13",
-   "path": "111-13",
+   "path": "1/111-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance indiquant les effectifs au 31 décembre 2025 de la population dite légale des communes du canton de Fribourg",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "112-51-oncd",
-   "path": "112-51-oncd",
+   "path": "1/112-51-oncd",
    "id": null,
    "eli": null,
    "title": "Ordonnance indiquant les noms des communes et leur rattachement aux districts administratifs",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "114-1-11-rdcf",
-   "path": "114-1-11-rdcf",
+   "path": "1/114-1-11-rdcf",
    "id": null,
    "eli": null,
    "title": "Règlement sur le droit de cité fribourgeois",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "114-3-11",
-   "path": "114-3-11",
+   "path": "1/114-3-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les documents d'identité",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "114-21-12",
-   "path": "114-21-12",
+   "path": "1/114-21-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la plate-forme informatique contenant les données des registres des habitants",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "114-22-13",
-   "path": "114-22-13",
+   "path": "1/114-22-13",
    "id": null,
    "eli": null,
    "title": "Règlement concernant la détention en matière de droit des étrangers",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "114-22-14",
-   "path": "114-22-14",
+   "path": "1/114-22-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la lutte contre la traite des êtres humains",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "114-22-16",
-   "path": "114-22-16",
+   "path": "1/114-22-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les émoluments en matière de police des étrangers",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "114-22-21-oint",
-   "path": "114-22-21-oint",
+   "path": "1/114-22-21-oint",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'intégration des migrants et des migrantes et la prévention du racisme",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "114-23-11-oas",
-   "path": "114-23-11-oas",
+   "path": "1/114-23-11-oas",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'asile",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "114-23-12",
-   "path": "114-23-12",
+   "path": "1/114-23-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la répartition dans le canton des requérants d'asile, des personnes admises à titre provisoire et des personnes à protéger sans autorisation de séjour",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "114-23-13",
-   "path": "114-23-13",
+   "path": "1/114-23-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la désignation de l'organe chargé de représenter les requérants d'asile mineurs non accompagnés (personne de confiance)",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "115-11-redp",
-   "path": "115-11-redp",
+   "path": "1/115-11-redp",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'exercice des droits politiques",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "115-51-ofipol",
-   "path": "115-51-ofipol",
+   "path": "1/115-51-ofipol",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le financement de la politique",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "115-61",
-   "path": "115-61",
+   "path": "1/115-61",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant la participation de l'Etat aux frais de campagne des élections cantonales de 2026 et nationales de 2027",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "115-611",
-   "path": "115-611",
+   "path": "1/115-611",
    "id": null,
    "eli": null,
    "title": "Ordonnance CHA relative à la mise sous pli et à l'envoi de la publicité des partis politiques en vue des élections",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "121-6",
-   "path": "121-6",
+   "path": "1/121-6",
    "id": null,
    "eli": null,
    "title": "Ordonnance parlementaire fixant le nombre de membres de la Commission des finances et de gestion et de la Commission des affaires extérieures",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "122-0-12-oadir",
-   "path": "122-0-12-oadir",
+   "path": "1/122-0-12-oadir",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Chancellerie d'Etat",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "122-0-13",
-   "path": "122-0-13",
+   "path": "1/122-0-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "122-0-14-oiv",
-   "path": "122-0-14-oiv",
+   "path": "1/122-0-14-oiv",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à l'identité visuelle de l'Etat de Fribourg",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "122-0-15",
-   "path": "122-0-15",
+   "path": "1/122-0-15",
    "id": null,
    "eli": null,
    "title": "Règlement protocolaire",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "122-0-17-ogsce",
-   "path": "122-0-17-ogsce",
+   "path": "1/122-0-17-ogsce",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la gestion des séances du Conseil d'Etat",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "122-0-21-real",
-   "path": "122-0-21-real",
+   "path": "1/122-0-21-real",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'élaboration des actes législatifs",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "122-0-31",
-   "path": "122-0-31",
+   "path": "1/122-0-31",
    "id": null,
    "eli": null,
    "title": "Règlement de la Conférence des secrétaires généraux",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "122-0-51-oinf",
-   "path": "122-0-51-oinf",
+   "path": "1/122-0-51-oinf",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à l'information sur les activités du Conseil d'Etat et de l'administration",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "122-0-61-rofc",
-   "path": "122-0-61-rofc",
+   "path": "1/122-0-61-rofc",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'organisation et le fonctionnement des commissions de l'Etat",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "122-0-81",
-   "path": "122-0-81",
+   "path": "1/122-0-81",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la sécurité et à la protection de la santé au travail dans l'administration cantonale",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "122-3-21",
-   "path": "122-3-21",
+   "path": "1/122-3-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les indemnités de représentation et de déplacement des préfets",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "122-3-111",
-   "path": "122-3-111",
+   "path": "1/122-3-111",
    "id": null,
    "eli": null,
    "title": "Règlement de la Conférence des préfets relatif à son organisation",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "122-8-41",
-   "path": "122-8-41",
+   "path": "1/122-8-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la rémunération des membres des commissions de l'Etat",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "122-24-411",
-   "path": "122-24-411",
+   "path": "1/122-24-411",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF sur l'organisation et le fonctionnement du Conseil des jeunes",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "122-28-16",
-   "path": "122-28-16",
+   "path": "1/122-28-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les émoluments du Service de la mobilité",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "122-28-32-opic",
-   "path": "122-28-32-opic",
+   "path": "1/122-28-32-opic",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les projets immobiliers importants de l'Etat et sur la Commission d'examen des projets immobiliers de l'Etat",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "122-28-56",
-   "path": "122-28-56",
+   "path": "1/122-28-56",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les émoluments du Service des ponts et chaussées",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "122-70-11-rpers",
-   "path": "122-70-11-rpers",
+   "path": "1/122-70-11-rpers",
    "id": null,
    "eli": null,
    "title": "Règlement du personnel de l'Etat",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "122-70-12",
-   "path": "122-70-12",
+   "path": "1/122-70-12",
    "id": null,
    "eli": null,
    "title": "Règlement sur le temps de travail du personnel de l'Etat",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "122-70-13-odf",
-   "path": "122-70-13-odf",
+   "path": "1/122-70-13-odf",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la formation du personnel de l'Etat",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "122-70-14-oharc",
-   "path": "122-70-14-oharc",
+   "path": "1/122-70-14-oharc",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative au harcèlement et aux difficultés relationnelles sur le lieu de travail",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "122-70-15",
-   "path": "122-70-15",
+   "path": "1/122-70-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la Consultation Espace santé-social",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "122-70-17",
-   "path": "122-70-17",
+   "path": "1/122-70-17",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la surveillance de l'utilisation d'Internet par le personnel de l'Etat",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "122-70-18",
-   "path": "122-70-18",
+   "path": "1/122-70-18",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la contribution de soutien en faveur des associations de personnel",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "122-70-19-ooca",
-   "path": "122-70-19-ooca",
+   "path": "1/122-70-19-ooca",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'organe de conciliation et d'arbitrage en matière de conflits collectifs de travail impliquant le personnel de l'Etat",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "122-70-21-oode",
-   "path": "122-70-21-oode",
+   "path": "1/122-70-21-oode",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la conduite, par objectifs, du développement et de l'évaluation du personnel de l'Etat",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "122-70-23-oode-ens",
-   "path": "122-70-23-oode-ens",
+   "path": "1/122-70-23-oode-ens",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la conduite, par objectifs, du développement et de l'évaluation du personnel enseignant de la DFAC",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "122-70-31",
-   "path": "122-70-31",
+   "path": "1/122-70-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le travail mobile du personnel de l'Etat",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "122-70-43-orps",
-   "path": "122-70-43-orps",
+   "path": "1/122-70-43-orps",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la réintégration de personnes atteintes dans leur santé",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "122-70-72",
-   "path": "122-70-72",
+   "path": "1/122-70-72",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à l'adoption de mesures favorisant la création de places de stages dans l'administration cantonale et l'intégration des jeunes demandeurs d'emploi dans le monde du travail",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "122-70-83",
-   "path": "122-70-83",
+   "path": "1/122-70-83",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les conditions de retraite des agents et agentes de la force publique",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "122-72-18",
-   "path": "122-72-18",
+   "path": "1/122-72-18",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la garantie de la rémunération en cas de maladie et d'accident du personnel de l'Etat",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "122-72-21",
-   "path": "122-72-21",
+   "path": "1/122-72-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la classification des fonctions du personnel de l'Etat",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "122-72-22-recf",
-   "path": "122-72-22-recf",
+   "path": "1/122-72-22-recf",
    "id": null,
    "eli": null,
    "title": "Règlement relatif à la procédure d'évaluation et de classification des fonctions du personnel de l'Etat",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "122-72-25",
-   "path": "122-72-25",
+   "path": "1/122-72-25",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la classification des fonctions dans l'échelle spéciale des fonctions",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "122-72-26",
-   "path": "122-72-26",
+   "path": "1/122-72-26",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative au maintien de la situation salariale acquise en cas d'abaissement de la classification d'une fonction",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "122-72-28",
-   "path": "122-72-28",
+   "path": "1/122-72-28",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la classification de la fonction de praticien formateur ou praticienne formatrice HES dans le domaine des soins",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "122-72-31",
-   "path": "122-72-31",
+   "path": "1/122-72-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la fixation des échelles de traitements du personnel de l'Etat pour l'année 2026",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "122-72-41",
-   "path": "122-72-41",
+   "path": "1/122-72-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les primes de reconnaissance pour le personnel de l'Etat",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "122-72-82",
-   "path": "122-72-82",
+   "path": "1/122-72-82",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la classification de fonctions subventionnées",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "122-73-61",
-   "path": "122-73-61",
+   "path": "1/122-73-61",
    "id": null,
    "eli": null,
    "title": "Règlement relatif au Fonds d'entraide sociale",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "122-90-11",
-   "path": "122-90-11",
+   "path": "1/122-90-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la gestion par prestations",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "122-90-12",
-   "path": "122-90-12",
+   "path": "1/122-90-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la désignation des unités administratives autorisées à se gérer par prestations",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "122-90-21",
-   "path": "122-90-21",
+   "path": "1/122-90-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la gestion de la mise à jour et de la publication des catalogues de prestations",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "122-91-11-rcmp",
-   "path": "122-91-11-rcmp",
+   "path": "1/122-91-11-rcmp",
    "id": null,
    "eli": null,
    "title": "Règlement sur les marchés publics",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "122-93-12",
-   "path": "122-93-12",
+   "path": "1/122-93-12",
    "id": null,
    "eli": null,
    "title": "Règlement concernant la Commission d'acquisition des immeubles",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "122-94-11",
-   "path": "122-94-11",
+   "path": "1/122-94-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la gouvernance de la durabilité",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "122-96-11-ogdsi",
-   "path": "122-96-11-ogdsi",
+   "path": "1/122-96-11-ogdsi",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la gouvernance de la digitalisation et des systèmes d'information de l'Etat",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "122-97-11",
-   "path": "122-97-11",
+   "path": "1/122-97-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'exploitation et la gestion des restaurants et mensas de l'Etat",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "124-11-rpal",
-   "path": "124-11-rpal",
+   "path": "1/124-11-rpal",
    "id": null,
    "eli": null,
    "title": "Règlement sur la publication des actes législatifs",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "124-21",
-   "path": "124-21",
+   "path": "1/124-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la Feuille officielle",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "130-11-rj",
-   "path": "130-11-rj",
+   "path": "1/130-11-rj",
    "id": null,
    "eli": null,
    "title": "Règlement sur la justice",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "130-21-rcm",
-   "path": "130-21-rcm",
+   "path": "1/130-21-rcm",
    "id": null,
    "eli": null,
    "title": "Règlement du Conseil de la magistrature",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "130-41",
-   "path": "130-41",
+   "path": "1/130-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance du Conseil de la magistrature concernant la publication des règlements internes des autorités judiciaires",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "131-11-rtc",
-   "path": "131-11-rtc",
+   "path": "1/131-11-rtc",
    "id": null,
    "eli": null,
    "title": "Règlement du Tribunal cantonal précisant son organisation et son fonctionnement",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "132-11",
-   "path": "132-11",
+   "path": "1/132-11",
    "id": null,
    "eli": null,
    "title": "Règlement du Ministère public relatif à son organisation et à son fonctionnement",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "134-11-omed",
-   "path": "134-11-omed",
+   "path": "1/134-11-omed",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la médiation en matière civile, pénale et pénale pour les mineurs",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "137-11-oav",
-   "path": "137-11-oav",
+   "path": "1/137-11-oav",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la profession d'avocat",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "137-12",
-   "path": "137-12",
+   "path": "1/137-12",
    "id": null,
    "eli": null,
    "title": "Règlement sur le stage et les examens de notaire",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "140-11-relco",
-   "path": "140-11-relco",
+   "path": "1/140-11-relco",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi sur les communes",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "140-21",
-   "path": "140-21",
+   "path": "1/140-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance coordonnant le passage de l'ancienne à la nouvelle loi sur les agglomérations",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "140-22-ragg",
-   "path": "140-22-ragg",
+   "path": "1/140-22-ragg",
    "id": null,
    "eli": null,
    "title": "Règlement sur les agglomérations",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "140-61-ofco",
-   "path": "140-61-ofco",
+   "path": "1/140-61-ofco",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les finances communales",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "140-71-orb",
-   "path": "140-71-orb",
+   "path": "1/140-71-orb",
    "id": null,
    "eli": null,
    "title": "Ordonnance répertoriant les bourgeoisies du canton de Fribourg",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "142-11-opfi-2026",
-   "path": "142-11-opfi-2026",
+   "path": "1/142-11-opfi-2026",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la péréquation financière intercommunale pour l'année 2026",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "150-13-oecpja",
-   "path": "150-13-oecpja",
+   "path": "1/150-13-oecpja",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative aux procédures administratives par voie électronique",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "150-14",
-   "path": "150-14",
+   "path": "1/150-14",
    "id": null,
    "eli": null,
    "title": "Règlement du Tribunal cantonal sur la communication électronique dans le cadre des procédures de droit administratif",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "184-13-ogv",
-   "path": "184-13-ogv",
+   "path": "1/184-13-ogv",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le guichet virtuel",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "184-16",
-   "path": "184-16",
+   "path": "1/184-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la mise en œuvre du Référentiel cantonal de données de personnes, organisations et nomenclatures (projet pilote)",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "190-12",
-   "path": "190-12",
+   "path": "1/190-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la Commission cantonale pour les questions d'aumônerie",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "210-11-oacc",
-   "path": "210-11-oacc",
+   "path": "2/210-11-oacc",
    "id": null,
    "eli": null,
    "title": "Ordonnance d'application du code civil suisse",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "211-2-11-rec",
-   "path": "211-2-11-rec",
+   "path": "2/211-2-11-rec",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'état civil",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "211-5-11-osf",
-   "path": "211-5-11-osf",
+   "path": "2/211-5-11-osf",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la surveillance des fondations",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "212-3-85",
-   "path": "212-3-85",
+   "path": "2/212-3-85",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la surveillance des enfants placés chez des parents nourriciers",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "212-4-11-oarace",
-   "path": "212-4-11-oarace",
+   "path": "2/212-4-11-oarace",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'aide au recouvrement et l'avance de contributions d'entretien",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "212-5-11-opea",
-   "path": "212-5-11-opea",
+   "path": "2/212-5-11-opea",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la protection de l'enfant et de l'adulte",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "214-2-13",
-   "path": "214-2-13",
+   "path": "2/214-2-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les émoluments de l'Autorité foncière cantonale",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "214-5-11-relrf",
-   "path": "214-5-11-relrf",
+   "path": "2/214-5-11-relrf",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi sur le registre foncier",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "214-7-11-ocgeo",
-   "path": "214-7-11-ocgeo",
+   "path": "2/214-7-11-ocgeo",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la géoinformation",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "214-7-12-ocmo",
-   "path": "214-7-12-ocmo",
+   "path": "2/214-7-12-ocmo",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la mensuration officielle",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "222-3-11-oblfna",
-   "path": "222-3-11-oblfna",
+   "path": "2/222-3-11-oblfna",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative au bail à loyer et au bail à ferme non agricole",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "222-3-12",
-   "path": "222-3-12",
+   "path": "2/222-3-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'usage de la formule officielle pour la conclusion d'un nouveau bail à loyer",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "222-5-91",
-   "path": "222-5-91",
+   "path": "2/222-5-91",
    "id": null,
    "eli": null,
    "title": "Ordonnance établissant un contrat-type de travail pour les travailleurs et travailleuses du service de maison",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "261-11-rn",
-   "path": "261-11-rn",
+   "path": "2/261-11-rn",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi du 20 septembre 1967 sur le notariat",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "262-11",
-   "path": "262-11",
+   "path": "2/262-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la légalisation des signatures",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "340-11-oepm",
-   "path": "340-11-oepm",
+   "path": "3/340-11-oepm",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à l'exécution des peines et des mesures",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "341-1-13",
-   "path": "341-1-13",
+   "path": "3/341-1-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la durée du travail et les horaires de certaines catégories de collaborateurs et collaboratrices rattachés à l'Etablissement de détention fribourgeois",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "411-0-11-rls",
-   "path": "411-0-11-rls",
+   "path": "4/411-0-11-rls",
    "id": null,
    "eli": null,
    "title": "Règlement de la loi sur la scolarité obligatoire",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "411-0-16",
-   "path": "411-0-16",
+   "path": "4/411-0-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant des montants maximaux facturables dans le cadre de la scolarité obligatoire",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "411-0-17",
-   "path": "411-0-17",
+   "path": "4/411-0-17",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les arrondissements pour l'inspection des écoles primaires et des écoles du cycle d'orientation",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "411-5-11-rps",
-   "path": "411-5-11-rps",
+   "path": "4/411-5-11-rps",
    "id": null,
    "eli": null,
    "title": "Règlement sur la pédagogie spécialisée",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "412-0-11-ress",
-   "path": "412-0-11-ress",
+   "path": "4/412-0-11-ress",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'enseignement secondaire supérieur",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "412-0-14",
-   "path": "412-0-14",
+   "path": "4/412-0-14",
    "id": null,
    "eli": null,
    "title": "Règlement concernant la passerelle de la maturité professionnelle ou spécialisée aux hautes écoles universitaires",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "412-0-16",
-   "path": "412-0-16",
+   "path": "4/412-0-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les écolages et les taxes d'inscription des écoles du secondaire du deuxième degré",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "412-1-11-reg",
-   "path": "412-1-11-reg",
+   "path": "4/412-1-11-reg",
    "id": null,
    "eli": null,
    "title": "Règlement sur les études gymnasiales",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "412-1-31-remg",
-   "path": "412-1-31-remg",
+   "path": "4/412-1-31-remg",
    "id": null,
    "eli": null,
    "title": "Règlement concernant les examens de maturité gymnasiale",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "412-3-11-recpt",
-   "path": "412-3-11-recpt",
+   "path": "4/412-3-11-recpt",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'école de commerce à plein temps",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "412-4-21-recg",
-   "path": "412-4-21-recg",
+   "path": "4/412-4-21-recg",
    "id": null,
    "eli": null,
    "title": "Règlement sur la formation en école de culture générale",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "413-1-11",
-   "path": "413-1-11",
+   "path": "4/413-1-11",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'orientation professionnelle, universitaire et de carrière",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "413-1-12",
-   "path": "413-1-12",
+   "path": "4/413-1-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative aux prestations payantes du Service de l'orientation professionnelle et de la formation des adultes",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "413-5-11-rmds",
-   "path": "413-5-11-rmds",
+   "path": "4/413-5-11-rmds",
    "id": null,
    "eli": null,
    "title": "Règlement sur la médecine dentaire scolaire",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "413-5-17-opoint",
-   "path": "413-5-17-opoint",
+   "path": "4/413-5-17-opoint",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant la valeur du point du tarif des prestations du Service dentaire scolaire",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "413-5-26",
-   "path": "413-5-26",
+   "path": "4/413-5-26",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative aux indemnités spéciales versées au personnel du Service dentaire scolaire",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "413-5-112",
-   "path": "413-5-112",
+   "path": "4/413-5-112",
    "id": null,
    "eli": null,
    "title": "Ordonnance DSAS concernant la médecine dentaire scolaire (facturation aux communes des coûts de la mobilité des contrôles dentaires)",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "414-41",
-   "path": "414-41",
+   "path": "4/414-41",
    "id": null,
    "eli": null,
    "title": "Règlement sur les subventions pour les constructions d'écoles enfantines, primaires et du cycle d'orientation",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "415-0-11-rpens",
-   "path": "415-0-11-rpens",
+   "path": "4/415-0-11-rpens",
    "id": null,
    "eli": null,
    "title": "Règlement relatif au personnel enseignant de la Direction de la formation et des affaires culturelles",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "415-4-42",
-   "path": "415-4-42",
+   "path": "4/415-4-42",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les honoraires pour l'encadrement de stages dans les classes enfantines et primaires",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "420-11-rfp",
-   "path": "420-11-rfp",
+   "path": "4/420-11-rfp",
    "id": null,
    "eli": null,
    "title": "Règlement sur la formation professionnelle",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "420-16-otifp",
-   "path": "420-16-otifp",
+   "path": "4/420-16-otifp",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les tarifs des taxes et des indemnités de la formation professionnelle",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "420-24-rpens-deef",
-   "path": "420-24-rpens-deef",
+   "path": "4/420-24-rpens-deef",
    "id": null,
    "eli": null,
    "title": "Règlement relatif au personnel enseignant dépendant de la Direction de l'économie, de l'emploi et de la formation professionnelle",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "420-82-rsif-acpc",
-   "path": "420-82-rsif-acpc",
+   "path": "4/420-82-rsif-acpc",
    "id": null,
    "eli": null,
    "title": "Règlement sur les subventions pour les infrastructures de la formation initiale en entreprise et de la formation continue financées par l'Association du Centre professionnel cantonal",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "422-12",
-   "path": "422-12",
+   "path": "4/422-12",
    "id": null,
    "eli": null,
    "title": "Règlement sur la formation de technicien ou technicienne ES en conduite de travaux",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "422-16",
-   "path": "422-16",
+   "path": "4/422-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les taxes perçues à l'Ecole technique de la construction",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "426-11-rcpi",
-   "path": "426-11-rcpi",
+   "path": "4/426-11-rcpi",
    "id": null,
    "eli": null,
    "title": "Règlement du Centre de perfectionnement interprofessionnel",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "430-11-opathe",
-   "path": "430-11-opathe",
+   "path": "4/430-11-opathe",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la protection des appellations et des titres du domaine des hautes écoles",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "431-0-16",
-   "path": "431-0-16",
+   "path": "4/431-0-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la taxe d'inscription des étudiants et étudiantes et des auditeurs et auditrices de l'Université de Fribourg",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "431-1-12",
-   "path": "431-1-12",
+   "path": "4/431-1-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance limitant le nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2026/27",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "431-1-13",
-   "path": "431-1-13",
+   "path": "4/431-1-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la capacité d'accueil et le test d'aptitudes pour le Bachelor of Medicine (BMed) à l'Université de Fribourg pour l'année académique 2026/27",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "431-1-14",
-   "path": "431-1-14",
+   "path": "4/431-1-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2027/28",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "431-1-15",
-   "path": "431-1-15",
+   "path": "4/431-1-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2026/27",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "431-1-16",
-   "path": "431-1-16",
+   "path": "4/431-1-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2027/28",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "431-1-17",
-   "path": "431-1-17",
+   "path": "4/431-1-17",
    "id": null,
    "eli": null,
    "title": "Ordonnance limitant le nombre d'admissions au Master of Arts spécialisé en pédagogie spécialisée: orientation enseignement spécialisé francophone à l'Université de Fribourg pour l'année académique 2023/24",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "431-1-18",
-   "path": "431-1-18",
+   "path": "4/431-1-18",
    "id": null,
    "eli": null,
    "title": "Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2026/27",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "431-1-19",
-   "path": "431-1-19",
+   "path": "4/431-1-19",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2026/27",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "431-1-20",
-   "path": "431-1-20",
+   "path": "4/431-1-20",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'admission à la formation à l'enseignement pour le degré primaire pour l'année académique 2027/28",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "432-12-11",
-   "path": "432-12-11",
+   "path": "4/432-12-11",
    "id": null,
    "eli": null,
    "title": "Règlement d'organisation de la Haute Ecole spécialisée de Suisse occidentale//Fribourg",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "432-12-16",
-   "path": "432-12-16",
+   "path": "4/432-12-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les taxes et les contributions dues par les étudiants et étudiantes immatriculés à la Haute Ecole spécialisée de Suisse occidentale//Fribourg",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "460-11-rsport",
-   "path": "460-11-rsport",
+   "path": "4/460-11-rsport",
    "id": null,
    "eli": null,
    "title": "Règlement sur le sport",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "464-12",
-   "path": "464-12",
+   "path": "4/464-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les installations de tir sportif",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "464-16-opiscines",
-   "path": "464-16-opiscines",
+   "path": "4/464-16-opiscines",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le subventionnement de piscines",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "480-11-reac",
-   "path": "480-11-reac",
+   "path": "4/480-11-reac",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'encouragement des activités culturelles",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "481-0-11-rice",
-   "path": "481-0-11-rice",
+   "path": "4/481-0-11-rice",
    "id": null,
    "eli": null,
    "title": "Règlement sur les institutions culturelles de l'Etat",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "481-3-11",
-   "path": "481-3-11",
+   "path": "4/481-3-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les objectifs et le fonctionnement de la Fondation du château de Gruyères",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "481-4-12",
-   "path": "481-4-12",
+   "path": "4/481-4-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les examens au Conservatoire",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "481-4-16",
-   "path": "481-4-16",
+   "path": "4/481-4-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les taxes de cours du Conservatoire applicables dès le 1er septembre 2014",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "482-11-relpbc",
-   "path": "482-11-relpbc",
+   "path": "4/482-11-relpbc",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi sur la protection des biens culturels",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "482-13",
-   "path": "482-13",
+   "path": "4/482-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif des émoluments dans les domaines de la protection des biens culturels et de l'archéologie",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "513-11",
-   "path": "513-11",
+   "path": "5/513-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la taxe d'exemption de l'obligation de servir",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "550-12",
-   "path": "550-12",
+   "path": "5/550-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les mesures visant au maintien de la sûreté intérieure et sur le renseignement",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "551-12",
-   "path": "551-12",
+   "path": "5/551-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance instituant un Conseil cantonal de prévention et de sécurité",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "551-13",
-   "path": "551-13",
+   "path": "5/551-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'avancement et la promotion des agents et agentes de la Police cantonale",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "551-14",
-   "path": "551-14",
+   "path": "5/551-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le statut des aspirants et aspirantes de police et des policiers et policières en formation",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "551-15",
-   "path": "551-15",
+   "path": "5/551-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la gestion des menaces",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "551-17",
-   "path": "551-17",
+   "path": "5/551-17",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les profils d'ADN",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "551-23",
-   "path": "551-23",
+   "path": "5/551-23",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les agents et agentes auxiliaires de la Police cantonale",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "551-24",
-   "path": "551-24",
+   "path": "5/551-24",
    "id": null,
    "eli": null,
    "title": "Règlement concernant l'habillement, l'équipement et l'armement des agents de la Police cantonale",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "551-32",
-   "path": "551-32",
+   "path": "5/551-32",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à l'indemnité de service versée aux agents et agentes de police",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "551-34",
-   "path": "551-34",
+   "path": "5/551-34",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les indemnités pour l'achat et l'entretien de chiens de police",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "551-41",
-   "path": "551-41",
+   "path": "5/551-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la surveillance de la correspondance par poste et télécommunication en cas de recherche de personnes condamnées",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "551-61",
-   "path": "551-61",
+   "path": "5/551-61",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les frais de la Police cantonale",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "559-72",
-   "path": "559-72",
+   "path": "5/559-72",
    "id": null,
    "eli": null,
    "title": "Ordonnance organisant les mesures pour lutter contre la violence lors de manifestations sportives",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "610-11-rfe",
-   "path": "610-11-rfe",
+   "path": "6/610-11-rfe",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi sur les finances de l'Etat",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "610-16",
-   "path": "610-16",
+   "path": "6/610-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les modalités de perception des créances de l'Etat",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "612-21",
-   "path": "612-21",
+   "path": "6/612-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance précisant certains montants liés aux derniers comptes de l'Etat",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "616-11-rsub",
-   "path": "616-11-rsub",
+   "path": "6/616-11-rsub",
    "id": null,
    "eli": null,
    "title": "Règlement sur les subventions",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "616-12",
-   "path": "616-12",
+   "path": "6/616-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à diverses subventions de moindre importance",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "631-13",
-   "path": "631-13",
+   "path": "6/631-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'échéance et la perception des créances fiscales",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "631-14",
-   "path": "631-14",
+   "path": "6/631-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la consultation des registres de l'impôt",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "631-15",
-   "path": "631-15",
+   "path": "6/631-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant le dépôt par voie électronique de la déclaration fiscale des personnes physiques",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "631-21",
-   "path": "631-21",
+   "path": "6/631-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la mise en œuvre de la réforme fiscale",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "631-32",
-   "path": "631-32",
+   "path": "6/631-32",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la perception de l'impôt à la source",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "631-48",
-   "path": "631-48",
+   "path": "6/631-48",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la déduction des primes d'assurance-maladie et accidents",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "631-62",
-   "path": "631-62",
+   "path": "6/631-62",
    "id": null,
    "eli": null,
    "title": "Ordonnance déterminant les incidences fiscales de la mise en place du Réseau hospitalier fribourgeois",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "631-131",
-   "path": "631-131",
+   "path": "6/631-131",
    "id": null,
    "eli": null,
    "title": "Ordonnance DFIN relative à la perception des créances fiscales",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "631-411",
-   "path": "631-411",
+   "path": "6/631-411",
    "id": null,
    "eli": null,
    "title": "Ordonnance DFIN sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "631-421",
-   "path": "631-421",
+   "path": "6/631-421",
    "id": null,
    "eli": null,
    "title": "Ordonnance DFIN sur la déduction des frais relatifs aux immeubles privés ainsi que des investissements destinés à économiser l'énergie et à ménager l'environnement",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "634-2-11",
-   "path": "634-2-11",
+   "path": "6/634-2-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance d'exécution de la loi fédérale sur l'impôt anticipé",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "635-2-11-oisd",
-   "path": "635-2-11-oisd",
+   "path": "6/635-2-11-oisd",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'impôt sur les successions et les donations",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "635-2-14",
-   "path": "635-2-14",
+   "path": "6/635-2-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la déduction des dettes pour le calcul de l'impôt sur les successions",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "635-2-15",
-   "path": "635-2-15",
+   "path": "6/635-2-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la déduction des frais funéraires pour le calcul de l'impôt sur les successions",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "635-4-13",
-   "path": "635-4-13",
+   "path": "6/635-4-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les conditions d'exonération de l'impôt sur les véhicules automobiles et les remorques",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "635-6-12",
-   "path": "635-6-12",
+   "path": "6/635-6-12",
    "id": null,
    "eli": null,
    "title": "Règlement concernant l'organe d'estimation en matière d'impôt destiné à compenser la diminution de l'aire agricole et en matière de droits de mutation",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "637-21",
-   "path": "637-21",
+   "path": "6/637-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance d'exécution de l'ordonnance fédérale relative à l'imputation forfaitaire d'impôts",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "710-11-relatec",
-   "path": "710-11-relatec",
+   "path": "7/710-11-relatec",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi sur l'aménagement du territoire et les constructions",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "710-16",
-   "path": "710-16",
+   "path": "7/710-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif des émoluments et des frais de procédure dans le domaine de l'aménagement du territoire et des constructions",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "710-31",
-   "path": "710-31",
+   "path": "7/710-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance portant adoption du plan directeur cantonal",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "710-61-ogf",
-   "path": "710-61-ogf",
+   "path": "7/710-61-ogf",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative aux garanties financières à fournir pour les exploitations de matériaux et les décharges",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "712-11-oarsec",
-   "path": "712-11-oarsec",
+   "path": "7/712-11-oarsec",
    "id": null,
    "eli": null,
    "title": "Ordonnance d'application de la législation fédérale sur les résidences secondaires",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "721-0-11-rpnat",
-   "path": "721-0-11-rpnat",
+   "path": "7/721-0-11-rpnat",
    "id": null,
    "eli": null,
    "title": "Règlement sur la protection de la nature et du paysage",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "721-0-16",
-   "path": "721-0-16",
+   "path": "7/721-0-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les émoluments du Service des forêts et de la nature",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "721-1-31",
-   "path": "721-1-31",
+   "path": "7/721-1-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la lutte contre la propagation du frelon asiatique à pattes jaunes",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "721-1-52",
-   "path": "721-1-52",
+   "path": "7/721-1-52",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve mycologique La Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de la Chanéaz",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "721-2-31",
-   "path": "721-2-31",
+   "path": "7/721-2-31",
    "id": null,
    "eli": null,
    "title": "Règlement concernant la réserve naturelle du lac de Pérolles",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "721-2-51",
-   "path": "721-2-51",
+   "path": "7/721-2-51",
    "id": null,
    "eli": null,
    "title": "Règlement concernant la protection de la réserve du Vanil-Noir",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "721-3-13",
-   "path": "721-3-13",
+   "path": "7/721-3-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière de La Souche, sur le territoire de la commune d'Arconciel",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "721-3-14",
-   "path": "721-3-14",
+   "path": "7/721-3-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière En Biffé, sur le territoire des communes de Botterens, Châtel-sur-Montsalvens et Villarbeney",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "721-3-15",
-   "path": "721-3-15",
+   "path": "7/721-3-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière En Allières, sur le territoire de la commune de Hauteville",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "721-3-16",
-   "path": "721-3-16",
+   "path": "7/721-3-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière La Leyte–Motélon, sur le territoire de la commune de Charmey",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "721-3-17",
-   "path": "721-3-17",
+   "path": "7/721-3-17",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Grand-Paine–Auta-Chia, sur le territoire de la commune de Cerniat",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "721-3-18",
-   "path": "721-3-18",
+   "path": "7/721-3-18",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Galm Sud, sur le territoire des communes de Gurmels et de Jeuss et sur celui du Staatswald Galm",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "721-3-19",
-   "path": "721-3-19",
+   "path": "7/721-3-19",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Tannholz–Remlitswilholz, sur le territoire de la commune de St. Ursen",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "721-3-20",
-   "path": "721-3-20",
+   "path": "7/721-3-20",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière des îles de Villeneuve, sur le territoire de la commune de Villeneuve",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "721-3-21",
-   "path": "721-3-21",
+   "path": "7/721-3-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière du Lapé, sur le territoire de la commune de Charmey",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "721-3-22",
-   "path": "721-3-22",
+   "path": "7/721-3-22",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Les Preises–Le Barlattey–Goille-au-Cerf, sur le territoire de la commune de Châtel-Saint-Denis",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "721-3-23",
-   "path": "721-3-23",
+   "path": "7/721-3-23",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Les Marais-de-Courtes-Poses, sur le territoire de la commune de Vuissens",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "721-3-24",
-   "path": "721-3-24",
+   "path": "7/721-3-24",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Petite-Sarine, sur le territoire des communes d'Arconciel, de Rossens et de Treyvaux",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "721-3-25",
-   "path": "721-3-25",
+   "path": "7/721-3-25",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière de l'Hongrin, sur le territoire de la commune de Haut-Intyamon",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "721-3-26",
-   "path": "721-3-26",
+   "path": "7/721-3-26",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Seiseflüe, sur le territoire des communes d'Ueberstorf, Heitenried et St. Antoni",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "721-3-27",
-   "path": "721-3-27",
+   "path": "7/721-3-27",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Naturwaud Seiseflüe 2, sur le territoire des communes d'Alterswil et St. Antoni",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "721-3-28",
-   "path": "721-3-28",
+   "path": "7/721-3-28",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Le Pralet, sur le territoire de la commune de Val-de-Charmey",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "721-3-29",
-   "path": "721-3-29",
+   "path": "7/721-3-29",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière spéciale Joux de Laisse, sur le territoire de la commune de Val-de-Charmey",
@@ -8528,7 +8528,7 @@
   },
   {
    "slug": "721-3-30",
-   "path": "721-3-30",
+   "path": "7/721-3-30",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Paccot-Caquerette, sur le territoire de la commune de Châtel-Saint-Denis",
@@ -8549,7 +8549,7 @@
   },
   {
    "slug": "721-3-31",
-   "path": "721-3-31",
+   "path": "7/721-3-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière spéciale St. Ursenvorschis, sur le territoire de la commune de Planfayon",
@@ -8570,7 +8570,7 @@
   },
   {
    "slug": "721-3-32",
-   "path": "721-3-32",
+   "path": "7/721-3-32",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Spittel- und Chänel-Gantrisch, sur le territoire de la commune de Plaffeien",
@@ -8591,7 +8591,7 @@
   },
   {
    "slug": "721-3-33",
-   "path": "721-3-33",
+   "path": "7/721-3-33",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière spéciale Tourbière du Niremont, sur le territoire de la commune de Semsales",
@@ -8612,7 +8612,7 @@
   },
   {
    "slug": "721-3-34",
-   "path": "721-3-34",
+   "path": "7/721-3-34",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière spéciale Les Grèves de la Corbière, sur le territoire de la commune d'Estavayer",
@@ -8633,7 +8633,7 @@
   },
   {
    "slug": "721-3-35",
-   "path": "721-3-35",
+   "path": "7/721-3-35",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Cheyres-Font",
@@ -8654,7 +8654,7 @@
   },
   {
    "slug": "721-3-36",
-   "path": "721-3-36",
+   "path": "7/721-3-36",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Breccaschlund",
@@ -8675,7 +8675,7 @@
   },
   {
    "slug": "721-3-37",
-   "path": "721-3-37",
+   "path": "7/721-3-37",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière spéciale Chablais de Sugiez",
@@ -8696,7 +8696,7 @@
   },
   {
    "slug": "721-3-38",
-   "path": "721-3-38",
+   "path": "7/721-3-38",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière spéciale La Patta",
@@ -8717,7 +8717,7 @@
   },
   {
    "slug": "721-3-39",
-   "path": "721-3-39",
+   "path": "7/721-3-39",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Les Planeys",
@@ -8738,7 +8738,7 @@
   },
   {
    "slug": "721-3-40",
-   "path": "721-3-40",
+   "path": "7/721-3-40",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière du Bois des Combes",
@@ -8759,7 +8759,7 @@
   },
   {
    "slug": "721-3-41",
-   "path": "721-3-41",
+   "path": "7/721-3-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière Le Canada",
@@ -8780,7 +8780,7 @@
   },
   {
    "slug": "721-3-42",
-   "path": "721-3-42",
+   "path": "7/721-3-42",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réserve forestière La Crêta",
@@ -8801,7 +8801,7 @@
   },
   {
    "slug": "725-11-rcpa",
-   "path": "725-11-rcpa",
+   "path": "7/725-11-rcpa",
    "id": null,
    "eli": null,
    "title": "Règlement sur la protection des animaux",
@@ -8822,7 +8822,7 @@
   },
   {
    "slug": "725-31-rdch",
-   "path": "725-31-rdch",
+   "path": "7/725-31-rdch",
    "id": null,
    "eli": null,
    "title": "Règlement sur la détention des chiens",
@@ -8843,7 +8843,7 @@
   },
   {
    "slug": "731-3-11-rdis",
-   "path": "731-3-11-rdis",
+   "path": "7/731-3-11-rdis",
    "id": null,
    "eli": null,
    "title": "Règlement sur la défense incendie et les secours",
@@ -8864,7 +8864,7 @@
   },
   {
    "slug": "732-1-11-recab",
-   "path": "732-1-11-recab",
+   "path": "7/732-1-11-recab",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'assurance immobilière, la prévention et les secours en matière de feu et d'éléments naturels",
@@ -8885,7 +8885,7 @@
   },
   {
    "slug": "732-2-11",
-   "path": "732-2-11",
+   "path": "7/732-2-11",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi du 3 février 1966 sur l'assurance obligatoire du mobilier contre l'incendie",
@@ -8906,7 +8906,7 @@
   },
   {
    "slug": "741-17",
-   "path": "741-17",
+   "path": "7/741-17",
    "id": null,
    "eli": null,
    "title": "Ordonnance déléguant à la commune de Fribourg des compétences en matière d'infrastructure de mobilité",
@@ -8927,7 +8927,7 @@
   },
   {
    "slug": "741-22",
-   "path": "741-22",
+   "path": "7/741-22",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant le personnel d'entretien des routes",
@@ -8948,7 +8948,7 @@
   },
   {
    "slug": "753-72",
-   "path": "753-72",
+   "path": "7/753-72",
    "id": null,
    "eli": null,
    "title": "Ordonnance interdisant la navigation, la baignade et la plongée dans le lac des Joncs",
@@ -8969,7 +8969,7 @@
   },
   {
    "slug": "770-11-ren",
-   "path": "770-11-ren",
+   "path": "7/770-11-ren",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'énergie",
@@ -8990,7 +8990,7 @@
   },
   {
    "slug": "770-12-ooen",
-   "path": "770-12-ooen",
+   "path": "7/770-12-ooen",
    "id": null,
    "eli": null,
    "title": "Ordonnance pour une subvention en faveur de mesures d'optimisation énergétique",
@@ -9011,7 +9011,7 @@
   },
   {
    "slug": "770-21",
-   "path": "770-21",
+   "path": "7/770-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative au plan sectoriel de l'énergie",
@@ -9032,7 +9032,7 @@
   },
   {
    "slug": "770-32-ocic",
-   "path": "770-32-ocic",
+   "path": "7/770-32-ocic",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le contrôle obligatoire des installations de combustion",
@@ -9053,7 +9053,7 @@
   },
   {
    "slug": "772-0-21-raee",
-   "path": "772-0-21-raee",
+   "path": "7/772-0-21-raee",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'approvisionnement en énergie électrique",
@@ -9074,7 +9074,7 @@
   },
   {
    "slug": "780-11-rmob",
-   "path": "780-11-rmob",
+   "path": "7/780-11-rmob",
    "id": null,
    "eli": null,
    "title": "Règlement sur la mobilité",
@@ -9095,7 +9095,7 @@
   },
   {
    "slug": "780-31",
-   "path": "780-31",
+   "path": "7/780-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance portant adoption du plan cantonal des transports",
@@ -9116,7 +9116,7 @@
   },
   {
    "slug": "780-32",
-   "path": "780-32",
+   "path": "7/780-32",
    "id": null,
    "eli": null,
    "title": "Ordonnance portant adoption de modifications du plan cantonal des transports",
@@ -9137,7 +9137,7 @@
   },
   {
    "slug": "781-51",
-   "path": "781-51",
+   "path": "7/781-51",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'assurance responsabilité civile pour les cyclomoteurs",
@@ -9158,7 +9158,7 @@
   },
   {
    "slug": "781-72",
-   "path": "781-72",
+   "path": "7/781-72",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les moniteurs et les écoles de conduite",
@@ -9179,7 +9179,7 @@
   },
   {
    "slug": "781-82",
-   "path": "781-82",
+   "path": "7/781-82",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les marchandises dangereuses transportées par route",
@@ -9200,7 +9200,7 @@
   },
   {
    "slug": "785-17-oodnb",
-   "path": "785-17-oodnb",
+   "path": "7/785-17-oodnb",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'obligation de déclaration et de nettoyage des bateaux",
@@ -9221,7 +9221,7 @@
   },
   {
    "slug": "786-12-oaero",
-   "path": "786-12-oaero",
+   "path": "7/786-12-oaero",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les aéronefs sans occupants d'un poids inférieur à 30 kg",
@@ -9242,7 +9242,7 @@
   },
   {
    "slug": "810-13-occhim",
-   "path": "810-13-occhim",
+   "path": "8/810-13-occhim",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les produits chimiques",
@@ -9263,7 +9263,7 @@
   },
   {
    "slug": "810-15-oeiep",
-   "path": "810-15-oeiep",
+   "path": "8/810-15-oeiep",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les études d'impact sur l'environnement et les procédures décisives",
@@ -9284,7 +9284,7 @@
   },
   {
    "slug": "810-16",
-   "path": "810-16",
+   "path": "8/810-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les émoluments du Service de l'environnement",
@@ -9305,7 +9305,7 @@
   },
   {
    "slug": "810-21-rgd",
-   "path": "810-21-rgd",
+   "path": "8/810-21-rgd",
    "id": null,
    "eli": null,
    "title": "Règlement sur la gestion des déchets",
@@ -9326,7 +9326,7 @@
   },
   {
    "slug": "810-24",
-   "path": "810-24",
+   "path": "8/810-24",
    "id": null,
    "eli": null,
    "title": "Ordonnance modifiant le plan cantonal de gestion des déchets",
@@ -9347,7 +9347,7 @@
   },
   {
    "slug": "810-25",
-   "path": "810-25",
+   "path": "8/810-25",
    "id": null,
    "eli": null,
    "title": "Ordonnance portant adoption de la modification partielle du plan de gestion des déchets (chapitre «Décharges de type B»)",
@@ -9368,7 +9368,7 @@
   },
   {
    "slug": "810-31-rsites",
-   "path": "810-31-rsites",
+   "path": "8/810-31-rsites",
    "id": null,
    "eli": null,
    "title": "Règlement sur les sites pollués",
@@ -9389,7 +9389,7 @@
   },
   {
    "slug": "811-11",
-   "path": "811-11",
+   "path": "8/811-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la protection des sols",
@@ -9410,7 +9410,7 @@
   },
   {
    "slug": "812-11-rceaux",
-   "path": "812-11-rceaux",
+   "path": "8/812-11-rceaux",
    "id": null,
    "eli": null,
    "title": "Règlement sur les eaux",
@@ -9431,7 +9431,7 @@
   },
   {
    "slug": "813-12",
-   "path": "813-12",
+   "path": "8/813-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance portant adoption du plan de mesures pour la protection de l'air",
@@ -9452,7 +9452,7 @@
   },
   {
    "slug": "813-21",
-   "path": "813-21",
+   "path": "8/813-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le smog hivernal",
@@ -9473,7 +9473,7 @@
   },
   {
    "slug": "814-11-opbs",
-   "path": "814-11-opbs",
+   "path": "8/814-11-opbs",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la protection contre le bruit et les dangers liés au son",
@@ -9494,7 +9494,7 @@
   },
   {
    "slug": "815-11-rclim",
-   "path": "815-11-rclim",
+   "path": "8/815-11-rclim",
    "id": null,
    "eli": null,
    "title": "Règlement sur le climat",
@@ -9515,7 +9515,7 @@
   },
   {
    "slug": "815-13",
-   "path": "815-13",
+   "path": "8/815-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance pour une subvention en faveur des actions énergétiques des communes",
@@ -9536,7 +9536,7 @@
   },
   {
    "slug": "815-14",
-   "path": "815-14",
+   "path": "8/815-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance pour soutenir l'action communale en faveur des projets d'adaptation aux fortes chaleurs",
@@ -9557,7 +9557,7 @@
   },
   {
    "slug": "815-15",
-   "path": "815-15",
+   "path": "8/815-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les contributions pour les mesures du Plan Climat cantonal dans l'agriculture",
@@ -9578,7 +9578,7 @@
   },
   {
    "slug": "820-21-rpms",
-   "path": "820-21-rpms",
+   "path": "8/820-21-rpms",
    "id": null,
    "eli": null,
    "title": "Règlement sur les prestations médico-sociales",
@@ -9599,7 +9599,7 @@
   },
   {
    "slug": "820-61-orfs",
-   "path": "820-61-orfs",
+   "path": "8/820-61-orfs",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le nouveau régime de financement des soins",
@@ -9620,7 +9620,7 @@
   },
   {
    "slug": "820-62",
-   "path": "820-62",
+   "path": "8/820-62",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant la part cantonale aux coûts des prestations de soins aigus et de transition pour l'année 2026",
@@ -9641,7 +9641,7 @@
   },
   {
    "slug": "821-0-11-rpsp",
-   "path": "821-0-11-rpsp",
+   "path": "8/821-0-11-rpsp",
    "id": null,
    "eli": null,
    "title": "Règlement concernant la promotion de la santé et la prévention",
@@ -9662,7 +9662,7 @@
   },
   {
    "slug": "821-0-12-ofs",
-   "path": "821-0-12-ofs",
+   "path": "8/821-0-12-ofs",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les fournisseurs de soins",
@@ -9683,7 +9683,7 @@
   },
   {
    "slug": "821-0-13",
-   "path": "821-0-13",
+   "path": "8/821-0-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le Conseil de santé",
@@ -9704,7 +9704,7 @@
   },
   {
    "slug": "821-0-14",
-   "path": "821-0-14",
+   "path": "8/821-0-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la procédure à suivre en matière d'interruption non punissable de grossesse",
@@ -9725,7 +9725,7 @@
   },
   {
    "slug": "821-0-15",
-   "path": "821-0-15",
+   "path": "8/821-0-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la protection contre la fumée passive",
@@ -9746,7 +9746,7 @@
   },
   {
    "slug": "821-0-16",
-   "path": "821-0-16",
+   "path": "8/821-0-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la Commission de surveillance des professions de la santé et des droits des patients et patientes",
@@ -9767,7 +9767,7 @@
   },
   {
    "slug": "821-0-17",
-   "path": "821-0-17",
+   "path": "8/821-0-17",
    "id": null,
    "eli": null,
    "title": "Règlement sur les services d'ambulance et les transports de patients et patientes",
@@ -9788,7 +9788,7 @@
   },
   {
    "slug": "821-0-18",
-   "path": "821-0-18",
+   "path": "8/821-0-18",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les mesures sanitaires d'urgence en cas de catastrophe restreinte (ORCAF restreinte) à appliquer dans le cadre des hôpitaux du canton de Fribourg",
@@ -9809,7 +9809,7 @@
   },
   {
    "slug": "821-0-19",
-   "path": "821-0-19",
+   "path": "8/821-0-19",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'obligation d'annoncer les défibrillateurs externes automatiques",
@@ -9830,7 +9830,7 @@
   },
   {
    "slug": "821-0-31",
-   "path": "821-0-31",
+   "path": "8/821-0-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'Organe de conduite sanitaire",
@@ -9851,7 +9851,7 @@
   },
   {
    "slug": "821-0-32-ogisp",
-   "path": "821-0-32-ogisp",
+   "path": "8/821-0-32-ogisp",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur le groupe d'intervention sanitaire",
@@ -9872,7 +9872,7 @@
   },
   {
    "slug": "821-0-41",
-   "path": "821-0-41",
+   "path": "8/821-0-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la Centrale 144 d'appels d'urgence sanitaire",
@@ -9893,7 +9893,7 @@
   },
   {
    "slug": "821-0-51",
-   "path": "821-0-51",
+   "path": "8/821-0-51",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe",
@@ -9914,7 +9914,7 @@
   },
   {
    "slug": "821-0-61",
-   "path": "821-0-61",
+   "path": "8/821-0-61",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif des émoluments relatifs à l'application de la loi sur la santé",
@@ -9935,7 +9935,7 @@
   },
   {
    "slug": "821-0-81",
-   "path": "821-0-81",
+   "path": "8/821-0-81",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la médecine scolaire",
@@ -9956,7 +9956,7 @@
   },
   {
    "slug": "821-11-11-oefs",
-   "path": "821-11-11-oefs",
+   "path": "8/821-11-11-oefs",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'encouragement de la formation dans le domaine des soins",
@@ -9977,7 +9977,7 @@
   },
   {
    "slug": "821-20-21-opth",
-   "path": "821-20-21-opth",
+   "path": "8/821-20-21-opth",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les produits thérapeutiques",
@@ -9998,7 +9998,7 @@
   },
   {
    "slug": "821-20-211",
-   "path": "821-20-211",
+   "path": "8/821-20-211",
    "id": null,
    "eli": null,
    "title": "Ordonnance DSAS concernant l'utilisation professionnelle de médicaments",
@@ -10019,7 +10019,7 @@
   },
   {
    "slug": "821-22-11",
-   "path": "821-22-11",
+   "path": "8/821-22-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les stupéfiants",
@@ -10040,7 +10040,7 @@
   },
   {
    "slug": "821-30-11-rsal",
-   "path": "821-30-11-rsal",
+   "path": "8/821-30-11-rsal",
    "id": null,
    "eli": null,
    "title": "Règlement sur la sécurité alimentaire",
@@ -10061,7 +10061,7 @@
   },
   {
    "slug": "821-30-16-ofsaav",
-   "path": "821-30-16-ofsaav",
+   "path": "8/821-30-16-ofsaav",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif des frais du Service de la sécurité alimentaire et des affaires vétérinaires",
@@ -10082,7 +10082,7 @@
   },
   {
    "slug": "821-30-131",
-   "path": "821-30-131",
+   "path": "8/821-30-131",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF sur le personnel auxiliaire du Service de la sécurité alimentaire et des affaires vétérinaires",
@@ -10103,7 +10103,7 @@
   },
   {
    "slug": "821-31-12",
-   "path": "821-31-12",
+   "path": "8/821-31-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant le personnel du contrôle de l'abattage des animaux et de l'hygiène des viandes",
@@ -10124,7 +10124,7 @@
   },
   {
    "slug": "821-31-16",
-   "path": "821-31-16",
+   "path": "8/821-31-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la fixation des émoluments et des débours pour le contrôle de l'abattage des animaux et des viandes",
@@ -10145,7 +10145,7 @@
   },
   {
    "slug": "821-32-11-rep",
-   "path": "821-32-11-rep",
+   "path": "8/821-32-11-rep",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'eau potable",
@@ -10166,7 +10166,7 @@
   },
   {
    "slug": "821-40-76-oceica-covid-19",
-   "path": "821-40-76-oceica-covid-19",
+   "path": "8/821-40-76-oceica-covid-19",
    "id": null,
    "eli": null,
    "title": "Ordonnance complémentaire sur les indemnités pour cas de rigueur accordées aux entreprises individuelles dans les cas de cessation d'activité",
@@ -10187,7 +10187,7 @@
   },
   {
    "slug": "821-44-22",
-   "path": "821-44-22",
+   "path": "8/821-44-22",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la Commission cantonale des addictions",
@@ -10208,7 +10208,7 @@
   },
   {
    "slug": "821-44-41",
-   "path": "821-44-41",
+   "path": "8/821-44-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'utilisation du fonds pour la lutte contre les toxicomanies",
@@ -10229,7 +10229,7 @@
   },
   {
    "slug": "821-45-21",
-   "path": "821-45-21",
+   "path": "8/821-45-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la vaccination contre le papillomavirus humain",
@@ -10250,7 +10250,7 @@
   },
   {
    "slug": "821-45-112",
-   "path": "821-45-112",
+   "path": "8/821-45-112",
    "id": null,
    "eli": null,
    "title": "Ordonnance DSAS concernant les vaccinations par les pharmaciens et pharmaciennes",
@@ -10271,7 +10271,7 @@
   },
   {
    "slug": "822-0-21",
-   "path": "822-0-21",
+   "path": "8/822-0-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant la liste des hôpitaux et des maisons de naissance",
@@ -10292,7 +10292,7 @@
   },
   {
    "slug": "822-0-33",
-   "path": "822-0-33",
+   "path": "8/822-0-33",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant la part cantonale à la rémunération des prestations hospitalières pour l'année 2026",
@@ -10313,7 +10313,7 @@
   },
   {
    "slug": "822-0-37",
-   "path": "822-0-37",
+   "path": "8/822-0-37",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les tarifs de référence des hôpitaux et des maisons de naissance",
@@ -10334,7 +10334,7 @@
   },
   {
    "slug": "822-0-38",
-   "path": "822-0-38",
+   "path": "8/822-0-38",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant un forfait provisoire pour l'utilisation de l'infrastructure lors d'accouchements ambulatoires en maison de naissance",
@@ -10355,7 +10355,7 @@
   },
   {
    "slug": "822-2-12",
-   "path": "822-2-12",
+   "path": "8/822-2-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative aux médecins de l'Hôpital psychiatrique cantonal et des services de soins psychiatriques cantonaux",
@@ -10376,7 +10376,7 @@
   },
   {
    "slug": "823-12",
-   "path": "823-12",
+   "path": "8/823-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le montant de l'indemnité forfaitaire en matière d'aide et de soins à domicile",
@@ -10397,7 +10397,7 @@
   },
   {
    "slug": "823-112",
-   "path": "823-112",
+   "path": "8/823-112",
    "id": null,
    "eli": null,
    "title": "Ordonnance DSAS fixant l'horaire d'intervention des services d'aide et de soins à domicile",
@@ -10418,7 +10418,7 @@
   },
   {
    "slug": "831-0-11-relasoc",
-   "path": "831-0-11-relasoc",
+   "path": "8/831-0-11-relasoc",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi sur l'aide sociale",
@@ -10439,7 +10439,7 @@
   },
   {
    "slug": "831-0-12",
-   "path": "831-0-12",
+   "path": "8/831-0-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les normes de calcul de l'aide matérielle de la loi sur l'aide sociale",
@@ -10460,7 +10460,7 @@
   },
   {
    "slug": "831-0-21",
-   "path": "831-0-21",
+   "path": "8/831-0-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la création d'un Fonds cantonal de l'action sociale",
@@ -10481,7 +10481,7 @@
   },
   {
    "slug": "831-0-22",
-   "path": "831-0-22",
+   "path": "8/831-0-22",
    "id": null,
    "eli": null,
    "title": "Ordonnance instituant un prix de l'Etat de Fribourg pour le travail social et pour le travail auprès de la jeunesse",
@@ -10502,7 +10502,7 @@
   },
   {
    "slug": "831-0-51",
-   "path": "831-0-51",
+   "path": "8/831-0-51",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la création d'un Fonds de désendettement en faveur des personnes physiques",
@@ -10523,7 +10523,7 @@
   },
   {
    "slug": "831-0-52",
-   "path": "831-0-52",
+   "path": "8/831-0-52",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les modalités d'utilisation du Fonds de désendettement en faveur des personnes physiques",
@@ -10544,7 +10544,7 @@
   },
   {
    "slug": "831-0-61",
-   "path": "831-0-61",
+   "path": "8/831-0-61",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la création d'un Fonds cantonal de prévention et de lutte contre le jeu excessif",
@@ -10565,7 +10565,7 @@
   },
   {
    "slug": "834-1-21-rifap",
-   "path": "834-1-21-rifap",
+   "path": "8/834-1-21-rifap",
    "id": null,
    "eli": null,
    "title": "Règlement sur les institutions spécialisées et les familles d'accueil professionnelles",
@@ -10586,7 +10586,7 @@
   },
   {
    "slug": "834-2-12",
-   "path": "834-2-12",
+   "path": "8/834-2-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les besoins en soins et en accompagnement",
@@ -10607,7 +10607,7 @@
   },
   {
    "slug": "834-2-41",
-   "path": "834-2-41",
+   "path": "8/834-2-41",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant la liste des établissements médico-sociaux du canton de Fribourg",
@@ -10628,7 +10628,7 @@
   },
   {
    "slug": "835-11-rste",
-   "path": "835-11-rste",
+   "path": "8/835-11-rste",
    "id": null,
    "eli": null,
    "title": "Règlement sur les structures d'accueil extrafamilial de jour",
@@ -10649,7 +10649,7 @@
   },
   {
    "slug": "835-51-rej",
-   "path": "835-51-rej",
+   "path": "8/835-51-rej",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'enfance et la jeunesse",
@@ -10670,7 +10670,7 @@
   },
   {
    "slug": "836-11-rafc",
-   "path": "836-11-rafc",
+   "path": "8/836-11-rafc",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi du 26 septembre 1990 sur les allocations familiales",
@@ -10691,7 +10691,7 @@
   },
   {
    "slug": "836-13",
-   "path": "836-13",
+   "path": "8/836-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le taux des cotisations dues à la Caisse cantonale de compensation pour allocations familiales",
@@ -10712,7 +10712,7 @@
   },
   {
    "slug": "836-14",
-   "path": "836-14",
+   "path": "8/836-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les montants des allocations familiales",
@@ -10733,7 +10733,7 @@
   },
   {
    "slug": "836-31-ramat",
-   "path": "836-31-ramat",
+   "path": "8/836-31-ramat",
    "id": null,
    "eli": null,
    "title": "Règlement sur les allocations de maternité",
@@ -10754,7 +10754,7 @@
   },
   {
    "slug": "836-41-rpcfam",
-   "path": "836-41-rpcfam",
+   "path": "8/836-41-rpcfam",
    "id": null,
    "eli": null,
    "title": "Règlement d'application de la loi sur les prestations complémentaires pour les familles",
@@ -10775,7 +10775,7 @@
   },
   {
    "slug": "838-32",
-   "path": "838-32",
+   "path": "8/838-32",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les services d'information et de conseil en matière d'analyse prénatale",
@@ -10796,7 +10796,7 @@
   },
   {
    "slug": "841-1-11",
-   "path": "841-1-11",
+   "path": "8/841-1-11",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité",
@@ -10817,7 +10817,7 @@
   },
   {
    "slug": "841-1-22",
-   "path": "841-1-22",
+   "path": "8/841-1-22",
    "id": null,
    "eli": null,
    "title": "Règlement sur les agences communales de la Caisse cantonale de compensation AVS",
@@ -10838,7 +10838,7 @@
   },
   {
    "slug": "841-3-21-ompcf",
-   "path": "841-3-21-ompcf",
+   "path": "8/841-3-21-ompcf",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative au remboursement des frais de maladie et d'invalidité en matière de prestations complémentaires",
@@ -10859,7 +10859,7 @@
   },
   {
    "slug": "841-4-12",
-   "path": "841-4-12",
+   "path": "8/841-4-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance relative à la surveillance des institutions de prévoyance professionnelle",
@@ -10880,7 +10880,7 @@
   },
   {
    "slug": "842-1-13-orp",
-   "path": "842-1-13-orp",
+   "path": "8/842-1-13-orp",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la réduction des primes d'assurance-maladie",
@@ -10901,7 +10901,7 @@
   },
   {
    "slug": "842-1-15-olam",
-   "path": "842-1-15-olam",
+   "path": "8/842-1-15-olam",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la limitation de l'admission des médecins à pratiquer à charge de l'assurance obligatoire des soins",
@@ -10922,7 +10922,7 @@
   },
   {
    "slug": "842-1-19",
-   "path": "842-1-19",
+   "path": "8/842-1-19",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif provisoire applicable pour les prestations de psychothérapie psychologique",
@@ -10943,7 +10943,7 @@
   },
   {
    "slug": "842-1-20",
-   "path": "842-1-20",
+   "path": "8/842-1-20",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'application de l'article 37 de la loi fédérale sur l'assurance-maladie",
@@ -10964,7 +10964,7 @@
   },
   {
    "slug": "842-1-21",
-   "path": "842-1-21",
+   "path": "8/842-1-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif provisoire applicable pour les prestations ambulatoires de physiothérapie",
@@ -10985,7 +10985,7 @@
   },
   {
    "slug": "842-1-23",
-   "path": "842-1-23",
+   "path": "8/842-1-23",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif cadre conformément à l'article 48 LAMal pour la communauté d'achat HSK SA",
@@ -11006,7 +11006,7 @@
   },
   {
    "slug": "842-1-24",
-   "path": "842-1-24",
+   "path": "8/842-1-24",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif provisoire TARDOC et forfaits ambulatoires",
@@ -11027,7 +11027,7 @@
   },
   {
    "slug": "842-1-72",
-   "path": "842-1-72",
+   "path": "8/842-1-72",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les modalités de perception des frais relatifs à l'assurance-maladie obligatoire ainsi que des loyers et des charges locatives pour les personnes du domaine de l'asile",
@@ -11048,7 +11048,7 @@
   },
   {
    "slug": "842-1-611",
-   "path": "842-1-611",
+   "path": "8/842-1-611",
    "id": null,
    "eli": null,
    "title": "Ordonnance DSAS concernant la participation financière de l'Etat aux hospitalisations hors canton",
@@ -11069,7 +11069,7 @@
   },
   {
    "slug": "842-2-41",
-   "path": "842-2-41",
+   "path": "8/842-2-41",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'utilisation du fonds résultant de la dissolution de l'assurance scolaire contre les accidents",
@@ -11090,7 +11090,7 @@
   },
   {
    "slug": "862-21",
-   "path": "862-21",
+   "path": "8/862-21",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi instituant un Office de conciliation en matière de conflits collectifs de travail",
@@ -11111,7 +11111,7 @@
   },
   {
    "slug": "864-7-31",
-   "path": "864-7-31",
+   "path": "8/864-7-31",
    "id": null,
    "eli": null,
    "title": "Règlement concernant l'acétylène, l'oxygène et le carbure de calcium",
@@ -11132,7 +11132,7 @@
   },
   {
    "slug": "866-1-11-remt",
-   "path": "866-1-11-remt",
+   "path": "8/866-1-11-remt",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'emploi et le marché du travail",
@@ -11153,7 +11153,7 @@
   },
   {
    "slug": "866-2-12",
-   "path": "866-2-12",
+   "path": "8/866-2-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant l'attribution de la main-d'oeuvre étrangère",
@@ -11174,7 +11174,7 @@
   },
   {
    "slug": "866-2-16",
-   "path": "866-2-16",
+   "path": "8/866-2-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les émoluments pour l'octroi d'autorisations de travail à des étrangers",
@@ -11195,7 +11195,7 @@
   },
   {
    "slug": "900-11-rpec",
-   "path": "900-11-rpec",
+   "path": "9/900-11-rpec",
    "id": null,
    "eli": null,
    "title": "Règlement sur la promotion économique",
@@ -11216,7 +11216,7 @@
   },
   {
    "slug": "900-12",
-   "path": "900-12",
+   "path": "9/900-12",
    "id": null,
    "eli": null,
    "title": "Règlement relatif au Fonds institué par la loi sur la promotion économique",
@@ -11237,7 +11237,7 @@
   },
   {
    "slug": "910-11-ragri",
-   "path": "910-11-ragri",
+   "path": "9/910-11-ragri",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'agriculture",
@@ -11258,7 +11258,7 @@
   },
   {
    "slug": "910-311",
-   "path": "910-311",
+   "path": "9/910-311",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF sur les préposés locaux à l'agriculture",
@@ -11279,7 +11279,7 @@
   },
   {
    "slug": "911-10-11-rgn",
-   "path": "911-10-11-rgn",
+   "path": "9/911-10-11-rgn",
    "id": null,
    "eli": null,
    "title": "Règlement sur Grangeneuve",
@@ -11300,7 +11300,7 @@
   },
   {
    "slug": "911-10-16-oegn",
-   "path": "911-10-16-oegn",
+   "path": "9/911-10-16-oegn",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les écolages, les taxes et autres frais en matière de prestations de formation de Grangeneuve",
@@ -11321,7 +11321,7 @@
   },
   {
    "slug": "912-4-111",
-   "path": "912-4-111",
+   "path": "9/912-4-111",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF sur la vigne et le vin",
@@ -11342,7 +11342,7 @@
   },
   {
    "slug": "912-4-112",
-   "path": "912-4-112",
+   "path": "9/912-4-112",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF sur l'organisation et le fonctionnement de la Commission de dégustation des vins d'appellation d'origine contrôlée",
@@ -11363,7 +11363,7 @@
   },
   {
    "slug": "912-5-112",
-   "path": "912-5-112",
+   "path": "9/912-5-112",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF instituant des mesures de lutte contre le feu bactérien",
@@ -11384,7 +11384,7 @@
   },
   {
    "slug": "912-5-113",
-   "path": "912-5-113",
+   "path": "9/912-5-113",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF instituant des mesures de lutte contre le chardon des champs",
@@ -11405,7 +11405,7 @@
   },
   {
    "slug": "912-5-114",
-   "path": "912-5-114",
+   "path": "9/912-5-114",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF instituant des mesures de lutte en cas d'attaque par le capricorne asiatique",
@@ -11426,7 +11426,7 @@
   },
   {
    "slug": "913-4-311",
-   "path": "913-4-311",
+   "path": "9/913-4-311",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant la zone de protection de la station de fécondation du Petit-Mont",
@@ -11447,7 +11447,7 @@
   },
   {
    "slug": "913-4-312",
-   "path": "913-4-312",
+   "path": "9/913-4-312",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant la zone de protection de la station de fécondation de l'Hongrin (VD)",
@@ -11468,7 +11468,7 @@
   },
   {
    "slug": "913-4-313",
-   "path": "913-4-313",
+   "path": "9/913-4-313",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant la zone de protection de la station de fécondation de la Dent-de-Lys",
@@ -11489,7 +11489,7 @@
   },
   {
    "slug": "914-10-11-oepiz",
-   "path": "914-10-11-oepiz",
+   "path": "9/914-10-11-oepiz",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les épizooties",
@@ -11510,7 +11510,7 @@
   },
   {
    "slug": "914-10-17",
-   "path": "914-10-17",
+   "path": "9/914-10-17",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant le tarif des indemnités versées aux vétérinaires pour la lutte contre les épizooties et les vacations officielles pour Sanima",
@@ -11531,7 +11531,7 @@
   },
   {
    "slug": "914-10-66",
-   "path": "914-10-66",
+   "path": "9/914-10-66",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les primes et les taxes pour l'élimination des déchets animaux",
@@ -11552,7 +11552,7 @@
   },
   {
    "slug": "914-10-67",
-   "path": "914-10-67",
+   "path": "9/914-10-67",
    "id": null,
    "eli": null,
    "title": "Ordonnance modifiant le plan de couverture des besoins en centres collecteurs de déchets animaux",
@@ -11573,7 +11573,7 @@
   },
   {
    "slug": "914-10-112",
-   "path": "914-10-112",
+   "path": "9/914-10-112",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF fixant le statut des membres de l'équipe d'intervention en cas d'épizootie",
@@ -11594,7 +11594,7 @@
   },
   {
    "slug": "914-10-411",
-   "path": "914-10-411",
+   "path": "9/914-10-411",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF sur les conditions d'estivage",
@@ -11615,7 +11615,7 @@
   },
   {
    "slug": "914-14-211",
-   "path": "914-14-211",
+   "path": "9/914-14-211",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les inspecteurs et inspectrices des ruchers",
@@ -11636,7 +11636,7 @@
   },
   {
    "slug": "914-20-11-oaar",
-   "path": "914-20-11-oaar",
+   "path": "9/914-20-11-oaar",
    "id": null,
    "eli": null,
    "title": "Ordonnance d'exécution de la loi sur l'assurance des animaux de rente",
@@ -11657,7 +11657,7 @@
   },
   {
    "slug": "914-20-15",
-   "path": "914-20-15",
+   "path": "9/914-20-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant, pour la période annuelle d'assurance, les primes dues à Sanima et les montants maximaux de la valeur estimative des espèces assurées",
@@ -11678,7 +11678,7 @@
   },
   {
    "slug": "915-11",
-   "path": "915-11",
+   "path": "9/915-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance pour le soutien des installations de récupération de chaleur dans l'agriculture",
@@ -11699,7 +11699,7 @@
   },
   {
    "slug": "915-12",
-   "path": "915-12",
+   "path": "9/915-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance pour des contributions aux cultures de légumineuses destinées à l'alimentation humaine",
@@ -11720,7 +11720,7 @@
   },
   {
    "slug": "917-11",
-   "path": "917-11",
+   "path": "9/917-11",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi sur les améliorations foncières",
@@ -11741,7 +11741,7 @@
   },
   {
    "slug": "921-11-rfcn",
-   "path": "921-11-rfcn",
+   "path": "9/921-11-rfcn",
    "id": null,
    "eli": null,
    "title": "Règlement sur les forêts et la protection contre les catastrophes naturelles",
@@ -11762,7 +11762,7 @@
   },
   {
    "slug": "921-12",
-   "path": "921-12",
+   "path": "9/921-12",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la lutte contre le bostryche",
@@ -11783,7 +11783,7 @@
   },
   {
    "slug": "921-16",
-   "path": "921-16",
+   "path": "9/921-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les subventions cantonales aux forêts et à la protection contre les catastrophes naturelles",
@@ -11804,7 +11804,7 @@
   },
   {
    "slug": "921-27",
-   "path": "921-27",
+   "path": "9/921-27",
    "id": null,
    "eli": null,
    "title": "Règlement relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature",
@@ -11825,7 +11825,7 @@
   },
   {
    "slug": "921-111",
-   "path": "921-111",
+   "path": "9/921-111",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF fixant la délimitation des arrondissements forestiers",
@@ -11846,7 +11846,7 @@
   },
   {
    "slug": "922-11-ocha",
-   "path": "922-11-ocha",
+   "path": "9/922-11-ocha",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la chasse",
@@ -11867,7 +11867,7 @@
   },
   {
    "slug": "922-12",
-   "path": "922-12",
+   "path": "9/922-12",
    "id": null,
    "eli": null,
    "title": "Règlement concernant l'examen d'aptitude à la chasse",
@@ -11888,7 +11888,7 @@
   },
   {
    "slug": "922-13-oprot",
-   "path": "922-13-oprot",
+   "path": "9/922-13-oprot",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes",
@@ -11909,7 +11909,7 @@
   },
   {
    "slug": "922-14",
-   "path": "922-14",
+   "path": "9/922-14",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la chasse du sanglier",
@@ -11930,7 +11930,7 @@
   },
   {
    "slug": "922-15-otir",
-   "path": "922-15-otir",
+   "path": "9/922-15-otir",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant les tirs de régulation dans les zones protégées",
@@ -11951,7 +11951,7 @@
   },
   {
    "slug": "922-21-osurv",
-   "path": "922-21-osurv",
+   "path": "9/922-21-osurv",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur la surveillance de la faune et de la flore, de la chasse et de la pêche",
@@ -11972,7 +11972,7 @@
   },
   {
    "slug": "922-31",
-   "path": "922-31",
+   "path": "9/922-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la zone de tranquillité de La Berra",
@@ -11993,7 +11993,7 @@
   },
   {
    "slug": "922-111-oplan-2026",
-   "path": "922-111-oplan-2026",
+   "path": "9/922-111-oplan-2026",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant la planification de la chasse pour la saison 2026",
@@ -12014,7 +12014,7 @@
   },
   {
    "slug": "922-112",
-   "path": "922-112",
+   "path": "9/922-112",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant les limites des secteurs de faune",
@@ -12035,7 +12035,7 @@
   },
   {
    "slug": "922-121",
-   "path": "922-121",
+   "path": "9/922-121",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant les épreuves et les conditions de réussite de l'examen d'aptitude à la chasse",
@@ -12056,7 +12056,7 @@
   },
   {
    "slug": "922-212",
-   "path": "922-212",
+   "path": "9/922-212",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant la division du canton en régions de surveillance de la faune, de la flore, de la chasse et de la pêche",
@@ -12077,7 +12077,7 @@
   },
   {
    "slug": "923-12-opeche",
-   "path": "923-12-opeche",
+   "path": "9/923-12-opeche",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'exercice de la pêche à permis en 2025, 2026 et 2027",
@@ -12098,7 +12098,7 @@
   },
   {
    "slug": "923-13",
-   "path": "923-13",
+   "path": "9/923-13",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'aide financière aux pêcheurs professionnels pour les années 2025, 2026 et 2027",
@@ -12119,7 +12119,7 @@
   },
   {
    "slug": "923-15-oaff",
-   "path": "923-15-oaff",
+   "path": "9/923-15-oaff",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les conditions de mise aux enchères et d'affermage des lots de pêche pour la période 2022-2027",
@@ -12140,7 +12140,7 @@
   },
   {
    "slug": "923-17-oelevage",
-   "path": "923-17-oelevage",
+   "path": "9/923-17-oelevage",
    "id": null,
    "eli": null,
    "title": "Ordonnance déterminant les cours d'eau affectés à l'élevage pour la période 2022–2027",
@@ -12161,7 +12161,7 @@
   },
   {
    "slug": "923-171",
-   "path": "923-171",
+   "path": "9/923-171",
    "id": null,
    "eli": null,
    "title": "Ordonnance DIAF concernant les cours d'eau mis à la disposition de sociétés de pêche pour l'élevage et le suivi du frai naturel durant les années 2022–2027",
@@ -12182,7 +12182,7 @@
   },
   {
    "slug": "940-11-rcom",
-   "path": "940-11-rcom",
+   "path": "9/940-11-rcom",
    "id": null,
    "eli": null,
    "title": "Règlement sur l'exercice du commerce",
@@ -12203,7 +12203,7 @@
   },
   {
    "slug": "940-15",
-   "path": "940-15",
+   "path": "9/940-15",
    "id": null,
    "eli": null,
    "title": "Ordonnance permettant à certains types de commerces d'employer du personnel sans autorisation durant deux dimanches ou jours fériés par année",
@@ -12224,7 +12224,7 @@
   },
   {
    "slug": "940-21",
-   "path": "940-21",
+   "path": "9/940-21",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur l'exercice de la prostitution",
@@ -12245,7 +12245,7 @@
   },
   {
    "slug": "941-21",
-   "path": "941-21",
+   "path": "9/941-21",
    "id": null,
    "eli": null,
    "title": "Règlement d'exécution de la loi du 6 novembre 1986 sur les réclames",
@@ -12266,7 +12266,7 @@
   },
   {
    "slug": "947-6-11",
-   "path": "947-6-11",
+   "path": "9/947-6-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les armes, les accessoires d'armes et les munitions",
@@ -12287,7 +12287,7 @@
   },
   {
    "slug": "951-11-rt",
-   "path": "951-11-rt",
+   "path": "9/951-11-rt",
    "id": null,
    "eli": null,
    "title": "Règlement sur le tourisme",
@@ -12308,7 +12308,7 @@
   },
   {
    "slug": "951-16-otls",
-   "path": "951-16-otls",
+   "path": "9/951-16-otls",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les taxes locales de séjour",
@@ -12329,7 +12329,7 @@
   },
   {
    "slug": "952-11-repu",
-   "path": "952-11-repu",
+   "path": "9/952-11-repu",
    "id": null,
    "eli": null,
    "title": "Règlement sur les établissements publics",
@@ -12350,7 +12350,7 @@
   },
   {
    "slug": "957-11",
-   "path": "957-11",
+   "path": "9/957-11",
    "id": null,
    "eli": null,
    "title": "Ordonnance d'application de la loi fédérale sur les guides de montagne et les organisateurs d'autres activités à risque",
@@ -12371,7 +12371,7 @@
   },
   {
    "slug": "958-11-oajar",
-   "path": "958-11-oajar",
+   "path": "9/958-11-oajar",
    "id": null,
    "eli": null,
    "title": "Ordonnance sur les jeux d'argent",
@@ -12392,7 +12392,7 @@
   },
   {
    "slug": "958-31",
-   "path": "958-31",
+   "path": "9/958-31",
    "id": null,
    "eli": null,
    "title": "Ordonnance concernant la répartition des bénéfices nets de la Société de la Loterie de la Suisse romande",
@@ -12413,7 +12413,7 @@
   },
   {
    "slug": "28-81",
-   "path": "28-81",
+   "path": "2/28-81",
    "id": null,
    "eli": null,
    "title": "Traité entre le Grand-Duché de Bade et la Confédération suisse sur la réciprocité de droit en matière de concours",
@@ -12434,7 +12434,7 @@
   },
   {
    "slug": "28-82",
-   "path": "28-82",
+   "path": "2/28-82",
    "id": null,
    "eli": null,
    "title": "Convention entre la Confédération suisse et la Couronne de Wurtemberg sur les faillites et l’égalité qui doit être observée, en fait de collocation, entre les créanciers ressortissant à l’un ou à l’autre des deux pays",
@@ -12455,7 +12455,7 @@
   },
   {
    "slug": "28-83",
-   "path": "28-83",
+   "path": "2/28-83",
    "id": null,
    "eli": null,
    "title": "Convention entre des cantons suisses et le Royaume de Bavière portant que les ressortissants respectifs seront traités à droits égaux dans les cas de concours juridiques",
@@ -12476,7 +12476,7 @@
   },
   {
    "slug": "28-84",
-   "path": "28-84",
+   "path": "2/28-84",
    "id": null,
    "eli": null,
    "title": "Convention entre des cantons suisses et le Royaume de Saxe au sujet de l’égalité de droit des ressortissants respectifs dans les concours par suite des faillites",
@@ -12497,7 +12497,7 @@
   },
   {
    "slug": "31-16",
-   "path": "31-16",
+   "path": "3/31-16",
    "id": null,
    "eli": null,
    "title": "Tarif relatif à la participation financière des personnes astreintes à un programme de prévention de la violence",
@@ -12518,7 +12518,7 @@
   },
   {
    "slug": "44-6",
-   "path": "44-6",
+   "path": "4/44-6",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur l’harmonisation des régimes de bourses d’études",
@@ -12539,7 +12539,7 @@
   },
   {
    "slug": "76-16",
-   "path": "76-16",
+   "path": "7/76-16",
    "id": null,
    "eli": null,
    "title": "Tarif des frais de procédure en matière d'expropriation",
@@ -12560,7 +12560,7 @@
   },
   {
    "slug": "76-17",
-   "path": "76-17",
+   "path": "7/76-17",
    "id": null,
    "eli": null,
    "title": "Tarif des dépens en matière d'expropriation",
@@ -12581,7 +12581,7 @@
   },
   {
    "slug": "76-61",
-   "path": "76-61",
+   "path": "7/76-61",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à l'exécution de la loi fédérale du 20 juin 1930 sur l'expropriation",
@@ -12602,7 +12602,7 @@
   },
   {
    "slug": "87-27",
-   "path": "87-27",
+   "path": "8/87-27",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant le loyer des logements à caractère social construits par des personnes à l'étranger",
@@ -12623,7 +12623,7 @@
   },
   {
    "slug": "112-8",
-   "path": "112-8",
+   "path": "1/112-8",
    "id": null,
    "eli": null,
    "title": "Concordat sur la modification territoriale résultant du transfert de la commune municipale bernoise de Clavaleyres au canton de Fribourg",
@@ -12644,7 +12644,7 @@
   },
   {
    "slug": "112-9",
-   "path": "112-9",
+   "path": "1/112-9",
    "id": null,
    "eli": null,
    "title": "Convention d'exécution entre le canton de Berne et le canton de Fribourg relative au transfert de la commune de Clavaleyres au canton de Fribourg",
@@ -12665,7 +12665,7 @@
   },
   {
    "slug": "113-31",
-   "path": "113-31",
+   "path": "1/113-31",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la reconnaissance officielle des armoiries des districts et des communes",
@@ -12686,7 +12686,7 @@
   },
   {
    "slug": "114-21-16",
-   "path": "114-21-16",
+   "path": "1/114-21-16",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant les émoluments en matière de contrôle des habitants",
@@ -12707,7 +12707,7 @@
   },
   {
    "slug": "121-3",
-   "path": "121-3",
+   "path": "1/121-3",
    "id": null,
    "eli": null,
    "title": "Loi concernant les conventions intercantonales",
@@ -12728,7 +12728,7 @@
   },
   {
    "slug": "121-4",
-   "path": "121-4",
+   "path": "1/121-4",
    "id": null,
    "eli": null,
    "title": "Convention relative à la participation des Parlements cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécution et de la modification des conventions intercantonales et des traités des cantons avec l’étranger",
@@ -12749,7 +12749,7 @@
   },
   {
    "slug": "121-5",
-   "path": "121-5",
+   "path": "1/121-5",
    "id": null,
    "eli": null,
    "title": "Accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges",
@@ -12770,7 +12770,7 @@
   },
   {
    "slug": "122-0-11",
-   "path": "122-0-11",
+   "path": "1/122-0-11",
    "id": null,
    "eli": null,
    "title": "Arrêté répartissant les Directions du Conseil d'Etat et formant ses délégations",
@@ -12791,7 +12791,7 @@
   },
   {
    "slug": "122-0-16",
-   "path": "122-0-16",
+   "path": "1/122-0-16",
    "id": null,
    "eli": null,
    "title": "Directive concernant la représentation de l'Etat au sein des entreprises (gouvernance d'entreprise publique)",
@@ -12812,7 +12812,7 @@
   },
   {
    "slug": "122-0-511",
-   "path": "122-0-511",
+   "path": "1/122-0-511",
    "id": null,
    "eli": null,
    "title": "Directives CHA relatives à l'information et à la communication",
@@ -12833,7 +12833,7 @@
   },
   {
    "slug": "122-3-61",
-   "path": "122-3-61",
+   "path": "1/122-3-61",
    "id": null,
    "eli": null,
    "title": "Tarif concernant les émoluments de préfecture",
@@ -12854,7 +12854,7 @@
   },
   {
    "slug": "122-70-51",
-   "path": "122-70-51",
+   "path": "1/122-70-51",
    "id": null,
    "eli": null,
    "title": "Directive concernant l'Annuaire téléphonique des collaborateurs et collaboratrices de l'Etat",
@@ -12875,7 +12875,7 @@
   },
   {
    "slug": "122-72-15",
-   "path": "122-72-15",
+   "path": "1/122-72-15",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à l'unification des dates de paie des traitements du personnel de l'Etat",
@@ -12896,7 +12896,7 @@
   },
   {
    "slug": "122-72-16",
-   "path": "122-72-16",
+   "path": "1/122-72-16",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant le maintien de l'octroi de l'allocation pour personnes à charge, dans les situations de rigueur",
@@ -12917,7 +12917,7 @@
   },
   {
    "slug": "122-72-23",
-   "path": "122-72-23",
+   "path": "1/122-72-23",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à la fixation des traitements initiaux du personnel de l'Etat",
@@ -12938,7 +12938,7 @@
   },
   {
    "slug": "122-72-24",
-   "path": "122-72-24",
+   "path": "1/122-72-24",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant le système d'évaluation des fonctions du personnel de l'Etat",
@@ -12959,7 +12959,7 @@
   },
   {
    "slug": "122-91-2",
-   "path": "122-91-2",
+   "path": "1/122-91-2",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal de 1994 sur les marchés publics",
@@ -12980,7 +12980,7 @@
   },
   {
    "slug": "122-93-16",
-   "path": "122-93-16",
+   "path": "1/122-93-16",
    "id": null,
    "eli": null,
    "title": "Tarif des frais et honoraires perçus par la Commission d'acquisition des immeubles",
@@ -13001,7 +13001,7 @@
   },
   {
    "slug": "122-98-11",
-   "path": "122-98-11",
+   "path": "1/122-98-11",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'attribution et la gestion des places de stationnement pour voitures",
@@ -13022,7 +13022,7 @@
   },
   {
    "slug": "126-21",
-   "path": "126-21",
+   "path": "1/126-21",
    "id": null,
    "eli": null,
    "title": "Tarif des émoluments administratifs",
@@ -13043,7 +13043,7 @@
   },
   {
    "slug": "129-1-1",
-   "path": "129-1-1",
+   "path": "1/129-1-1",
    "id": null,
    "eli": null,
    "title": "Décret relatif au serment des fonctionnaires de l'Etat",
@@ -13064,7 +13064,7 @@
   },
   {
    "slug": "129-2-1",
-   "path": "129-2-1",
+   "path": "1/129-2-1",
    "id": null,
    "eli": null,
    "title": "Décret déterminant les sceaux des autorités supérieures",
@@ -13085,7 +13085,7 @@
   },
   {
    "slug": "129-3-1",
-   "path": "129-3-1",
+   "path": "1/129-3-1",
    "id": null,
    "eli": null,
    "title": "Décret fixant le rang des autorités supérieures dans les cérémonies publiques",
@@ -13106,7 +13106,7 @@
   },
   {
    "slug": "129-3-21",
-   "path": "129-3-21",
+   "path": "1/129-3-21",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant le rang des autorités subalternes dans les cérémonies publiques",
@@ -13127,7 +13127,7 @@
   },
   {
    "slug": "129-3-31",
-   "path": "129-3-31",
+   "path": "1/129-3-31",
    "id": null,
    "eli": null,
    "title": "Arrêté déclarant le Contingent des grenadiers fribourgeois garde d'honneur officielle des autorités supérieures du canton de Fribourg",
@@ -13148,7 +13148,7 @@
   },
   {
    "slug": "129-3-41",
-   "path": "129-3-41",
+   "path": "1/129-3-41",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la formation d'un corps de musique volontaire de Landwehr",
@@ -13169,7 +13169,7 @@
   },
   {
    "slug": "129-4-11",
-   "path": "129-4-11",
+   "path": "1/129-4-11",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant les cartes de légitimation pour magistrats et collaborateurs de l'Etat",
@@ -13190,7 +13190,7 @@
   },
   {
    "slug": "130-16",
-   "path": "130-16",
+   "path": "1/130-16",
    "id": null,
    "eli": null,
    "title": "Tarif du Tribunal cantonal des émoluments pour les contestations portant sur des affaires pécuniaires",
@@ -13211,7 +13211,7 @@
   },
   {
    "slug": "130-421",
-   "path": "130-421",
+   "path": "1/130-421",
    "id": null,
    "eli": null,
    "title": "Directives du Tribunal cantonal sur le préarchivage des dossiers judiciaires et leur versement aux Archives",
@@ -13232,7 +13232,7 @@
   },
   {
    "slug": "140-13",
-   "path": "140-13",
+   "path": "1/140-13",
    "id": null,
    "eli": null,
    "title": "Arrêté désignant les préfets et préfètes suppléants chargés de la surveillance des associations de communes",
@@ -13253,7 +13253,7 @@
   },
   {
    "slug": "150-1",
-   "path": "150-1",
+   "path": "1/150-1",
    "id": null,
    "eli": null,
    "title": "Code de procédure et de juridiction administrative",
@@ -13274,7 +13274,7 @@
   },
   {
    "slug": "150-12",
-   "path": "150-12",
+   "path": "1/150-12",
    "id": null,
    "eli": null,
    "title": "Tarif des frais de procédure et des indemnités en matière de juridiction administrative",
@@ -13295,7 +13295,7 @@
   },
   {
    "slug": "150-421",
-   "path": "150-421",
+   "path": "1/150-421",
    "id": null,
    "eli": null,
    "title": "Directives du Tribunal administratif sur le préarchivage des dossiers judiciaires et leur versement aux Archives de l'Etat",
@@ -13316,7 +13316,7 @@
   },
   {
    "slug": "190-5",
-   "path": "190-5",
+   "path": "1/190-5",
    "id": null,
    "eli": null,
    "title": "Convention cadre sur l'exercice des aumôneries catholique romaine et évangélique réformée dans les établissements de l'Etat",
@@ -13337,7 +13337,7 @@
   },
   {
    "slug": "191-0-11",
-   "path": "191-0-11",
+   "path": "1/191-0-11",
    "id": null,
    "eli": null,
    "title": "Statut des corporations ecclésiastiques catholiques du canton de Fribourg",
@@ -13358,7 +13358,7 @@
   },
   {
    "slug": "191-22-2",
-   "path": "191-22-2",
+   "path": "1/191-22-2",
    "id": null,
    "eli": null,
    "title": "Convention relative à la propriété et à l'entretien de l'église collégiale de St-Nicolas",
@@ -13379,7 +13379,7 @@
   },
   {
    "slug": "191-23-31",
-   "path": "191-23-31",
+   "path": "1/191-23-31",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'érection de la Fondation d'Hauterive",
@@ -13400,7 +13400,7 @@
   },
   {
    "slug": "192-6",
-   "path": "192-6",
+   "path": "1/192-6",
    "id": null,
    "eli": null,
    "title": "Convention réglant d’une manière plus précise les rapports ecclésiastiques des communes mixtes de Ferenbalm, Chiètres et Morat",
@@ -13421,7 +13421,7 @@
   },
   {
    "slug": "192-11",
-   "path": "192-11",
+   "path": "1/192-11",
    "id": null,
    "eli": null,
    "title": "Constitution ecclésiastique de l'Eglise évangélique réformée du canton de Fribourg",
@@ -13442,7 +13442,7 @@
   },
   {
    "slug": "193-2",
-   "path": "193-2",
+   "path": "1/193-2",
    "id": null,
    "eli": null,
    "title": "Convention cadre sur l'exercice de l'aumônerie israélite dans les établissements de l'Etat",
@@ -13463,7 +13463,7 @@
   },
   {
    "slug": "193-11",
-   "path": "193-11",
+   "path": "1/193-11",
    "id": null,
    "eli": null,
    "title": "Statut de la Communauté israélite du canton de Fribourg",
@@ -13484,7 +13484,7 @@
   },
   {
    "slug": "193-16",
-   "path": "193-16",
+   "path": "1/193-16",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant le montant alloué à la Communauté israélite du canton de Fribourg en compensation de sa part annuelle à l'impôt sur les personnes morales et à l'impôt prélevé à la source",
@@ -13505,7 +13505,7 @@
   },
   {
    "slug": "210-113",
-   "path": "210-113",
+   "path": "2/210-113",
    "id": null,
    "eli": null,
    "title": "Directives DSJ sur la vente de choses trouvées",
@@ -13526,7 +13526,7 @@
   },
   {
    "slug": "214-5-16",
-   "path": "214-5-16",
+   "path": "2/214-5-16",
    "id": null,
    "eli": null,
    "title": "Tarif des émoluments fixes du registre foncier",
@@ -13547,7 +13547,7 @@
   },
   {
    "slug": "214-12-13",
-   "path": "214-12-13",
+   "path": "2/214-12-13",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant les lieux à vocation touristique selon la législation sur l'acquisition d'immeubles par des personnes à l'étranger",
@@ -13568,7 +13568,7 @@
   },
   {
    "slug": "222-5-92",
-   "path": "222-5-92",
+   "path": "2/222-5-92",
    "id": null,
    "eli": null,
    "title": "Arrêté établissant le contrat-type de travail dans l'agriculture",
@@ -13589,7 +13589,7 @@
   },
   {
    "slug": "261-16",
-   "path": "261-16",
+   "path": "2/261-16",
    "id": null,
    "eli": null,
    "title": "Tarif des émoluments des notaires",
@@ -13610,7 +13610,7 @@
   },
   {
    "slug": "261-162",
-   "path": "261-162",
+   "path": "2/261-162",
    "id": null,
    "eli": null,
    "title": "Tarif de l'Association des notaires relatif aux honoraires dus pour les opérations annexes",
@@ -13631,7 +13631,7 @@
   },
   {
    "slug": "342-1",
-   "path": "342-1",
+   "path": "3/342-1",
    "id": null,
    "eli": null,
    "title": "Concordat sur l’exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins",
@@ -13652,7 +13652,7 @@
   },
   {
    "slug": "342-2",
-   "path": "342-2",
+   "path": "3/342-2",
    "id": null,
    "eli": null,
    "title": "Convention entre le canton de Berne et les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Tessin concernant l’exécution des peines et mesures prononcées contre des femmes par les tribunaux de ces six derniers cantons aux Etablissements de Hindelbank",
@@ -13673,7 +13673,7 @@
   },
   {
    "slug": "342-3",
-   "path": "342-3",
+   "path": "3/342-3",
    "id": null,
    "eli": null,
    "title": "Concordat sur l’exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin)",
@@ -13694,7 +13694,7 @@
   },
   {
    "slug": "410-4",
-   "path": "410-4",
+   "path": "4/410-4",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur la reconnaissance des diplômes de fin d’études",
@@ -13715,7 +13715,7 @@
   },
   {
    "slug": "410-5",
-   "path": "410-5",
+   "path": "4/410-5",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale réglant la fréquentation d’une école située dans un canton autre que celui de domicile",
@@ -13736,7 +13736,7 @@
   },
   {
    "slug": "411-0-24",
-   "path": "411-0-24",
+   "path": "4/411-0-24",
    "id": null,
    "eli": null,
    "title": "Convention sur l’exercice de l’enseignement religieux catholique romain dans la scolarité obligatoire",
@@ -13757,7 +13757,7 @@
   },
   {
    "slug": "411-0-25",
-   "path": "411-0-25",
+   "path": "4/411-0-25",
    "id": null,
    "eli": null,
    "title": "Convention sur l’exercice de l’enseignement religieux évangélique réformé dans la scolarité obligatoire",
@@ -13778,7 +13778,7 @@
   },
   {
    "slug": "411-0-71",
-   "path": "411-0-71",
+   "path": "4/411-0-71",
    "id": null,
    "eli": null,
    "title": "Arrêté sur l'éducation routière à l'école",
@@ -13799,7 +13799,7 @@
   },
   {
    "slug": "412-0-17",
-   "path": "412-0-17",
+   "path": "4/412-0-17",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant les taxes d'examens finals des écoles du secondaire du deuxième degré",
@@ -13820,7 +13820,7 @@
   },
   {
    "slug": "412-0-42",
-   "path": "412-0-42",
+   "path": "4/412-0-42",
    "id": null,
    "eli": null,
    "title": "Arrêté sur les indemnités dues aux membres des jurys des examens finals des écoles du secondaire du deuxième degré",
@@ -13841,7 +13841,7 @@
   },
   {
    "slug": "412-1-8",
-   "path": "412-1-8",
+   "path": "4/412-1-8",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale sur la création et l’exploitation du Gymnase intercantonal de la Broye",
@@ -13862,7 +13862,7 @@
   },
   {
    "slug": "416-1",
-   "path": "416-1",
+   "path": "4/416-1",
    "id": null,
    "eli": null,
    "title": "Concordat sur la coordination scolaire",
@@ -13883,7 +13883,7 @@
   },
   {
    "slug": "416-2",
-   "path": "416-2",
+   "path": "4/416-2",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur l’harmonisation de la scolarité obligatoire",
@@ -13904,7 +13904,7 @@
   },
   {
    "slug": "416-3",
-   "path": "416-3",
+   "path": "4/416-3",
    "id": null,
    "eli": null,
    "title": "Convention scolaire romande adoptée par la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin",
@@ -13925,7 +13925,7 @@
   },
   {
    "slug": "416-4",
-   "path": "416-4",
+   "path": "4/416-4",
    "id": null,
    "eli": null,
    "title": "Convention scolaire régionale concernant l’accueil réciproque d’élèves et le versement de contributions",
@@ -13946,7 +13946,7 @@
   },
   {
    "slug": "416-5",
-   "path": "416-5",
+   "path": "4/416-5",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée",
@@ -13967,7 +13967,7 @@
   },
   {
    "slug": "416-6",
-   "path": "416-6",
+   "path": "4/416-6",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur les offres scolaires en milieu hospitalier",
@@ -13988,7 +13988,7 @@
   },
   {
    "slug": "420-81",
-   "path": "420-81",
+   "path": "4/420-81",
    "id": null,
    "eli": null,
    "title": "Statuts de l'Association du Centre professionnel cantonal (ACPC)",
@@ -14009,7 +14009,7 @@
   },
   {
    "slug": "427-1",
-   "path": "427-1",
+   "path": "4/427-1",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale",
@@ -14030,7 +14030,7 @@
   },
   {
    "slug": "427-2",
-   "path": "427-2",
+   "path": "4/427-2",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur les contributions dans le domaine des écoles supérieures",
@@ -14051,7 +14051,7 @@
   },
   {
    "slug": "430-1",
-   "path": "430-1",
+   "path": "4/430-1",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles)",
@@ -14072,7 +14072,7 @@
   },
   {
    "slug": "431-0-18",
-   "path": "431-0-18",
+   "path": "4/431-0-18",
    "id": null,
    "eli": null,
    "title": "Convention entre les Evêques suisses, d’une part, et le Conseil d’Etat du canton de Fribourg, d’autre part, relative au développement de l’Université de Fribourg et à sa consolidation financière",
@@ -14093,7 +14093,7 @@
   },
   {
    "slug": "431-0-26",
-   "path": "431-0-26",
+   "path": "4/431-0-26",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à la rémunération des collaborateurs scientifiques et des sous-assistants",
@@ -14114,7 +14114,7 @@
   },
   {
    "slug": "431-0-32",
-   "path": "431-0-32",
+   "path": "4/431-0-32",
    "id": null,
    "eli": null,
    "title": "Accord relatif à la Faculté de théologie de l’Université de Fribourg",
@@ -14135,7 +14135,7 @@
   },
   {
    "slug": "431-5-6",
-   "path": "431-5-6",
+   "path": "4/431-5-6",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires",
@@ -14156,7 +14156,7 @@
   },
   {
    "slug": "432-0-3",
-   "path": "432-0-3",
+   "path": "4/432-0-3",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur les hautes écoles spécialisées (AHES) à partir de 2005",
@@ -14177,7 +14177,7 @@
   },
   {
    "slug": "432-11-1",
-   "path": "432-11-1",
+   "path": "4/432-11-1",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale sur la Haute Ecole spécialisée de Suisse occidentale",
@@ -14198,7 +14198,7 @@
   },
   {
    "slug": "432-11-2",
-   "path": "432-11-2",
+   "path": "4/432-11-2",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale relative au contrôle parlementaire sur la Haute Ecole spécialisée de Suisse occidentale (HES-SO)",
@@ -14219,7 +14219,7 @@
   },
   {
    "slug": "481-5-15",
-   "path": "481-5-15",
+   "path": "4/481-5-15",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant le Fonds Jean Tinguely–Niki de Saint Phalle",
@@ -14240,7 +14240,7 @@
   },
   {
    "slug": "482-42",
-   "path": "482-42",
+   "path": "4/482-42",
    "id": null,
    "eli": null,
    "title": "Arrêté instituant une commission du recensement du patrimoine artistique",
@@ -14261,7 +14261,7 @@
   },
   {
    "slug": "482-43",
-   "path": "482-43",
+   "path": "4/482-43",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à la conservation du patrimoine architectural alpestre",
@@ -14282,7 +14282,7 @@
   },
   {
    "slug": "482-44",
-   "path": "482-44",
+   "path": "4/482-44",
    "id": null,
    "eli": null,
    "title": "Arrêté instituant une commission du recensement des chalets d'alpage",
@@ -14303,7 +14303,7 @@
   },
   {
    "slug": "511-52",
-   "path": "511-52",
+   "path": "5/511-52",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'attribution des compétences en matière de sanctions disciplinaires militaires",
@@ -14324,7 +14324,7 @@
   },
   {
    "slug": "514-21",
-   "path": "514-21",
+   "path": "5/514-21",
    "id": null,
    "eli": null,
    "title": "Arrêté sur l'aide financière accordée aux sociétés de tir",
@@ -14345,7 +14345,7 @@
   },
   {
    "slug": "550-2",
-   "path": "550-2",
+   "path": "5/550-2",
    "id": null,
    "eli": null,
    "title": "Convention entre la Confédération et les cantons relative à la mise en oeuvre, à l’application et au développement de l’acquis de Schengen et de Dublin",
@@ -14366,7 +14366,7 @@
   },
   {
    "slug": "551-21",
-   "path": "551-21",
+   "path": "5/551-21",
    "id": null,
    "eli": null,
    "title": "Décret fixant l'effectif des agents et agentes de la Police cantonale",
@@ -14387,7 +14387,7 @@
   },
   {
    "slug": "551-78",
-   "path": "551-78",
+   "path": "5/551-78",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à la participation de l'Etat aux frais de l'assurance-maladie des agents de la force publique (régime transitoire)",
@@ -14408,7 +14408,7 @@
   },
   {
    "slug": "551-181",
-   "path": "551-181",
+   "path": "5/551-181",
    "id": null,
    "eli": null,
    "title": "Directives DSJ sur la durée de conservation et l'élimination des données de police",
@@ -14429,7 +14429,7 @@
   },
   {
    "slug": "559-2",
-   "path": "559-2",
+   "path": "5/559-2",
    "id": null,
    "eli": null,
    "title": "Convention sur les engagements de police intercantonaux",
@@ -14450,7 +14450,7 @@
   },
   {
    "slug": "559-3",
-   "path": "559-3",
+   "path": "5/559-3",
    "id": null,
    "eli": null,
    "title": "Concordat réglant la coopération en matière de police en Suisse romande",
@@ -14471,7 +14471,7 @@
   },
   {
    "slug": "559-4",
-   "path": "559-4",
+   "path": "5/559-4",
    "id": null,
    "eli": null,
    "title": "Convention entre la Confédération et les cantons sur l’harmonisation et la mise à disposition commune de la technique et de l’informatique policières en Suisse",
@@ -14492,7 +14492,7 @@
   },
   {
    "slug": "559-5",
-   "path": "559-5",
+   "path": "5/559-5",
    "id": null,
    "eli": null,
    "title": "Convention relative aux transports de police",
@@ -14513,7 +14513,7 @@
   },
   {
    "slug": "559-6",
-   "path": "559-6",
+   "path": "5/559-6",
    "id": null,
    "eli": null,
    "title": "Concordat sur les entreprises de sécurité",
@@ -14534,7 +14534,7 @@
   },
   {
    "slug": "559-7",
-   "path": "559-7",
+   "path": "5/559-7",
    "id": null,
    "eli": null,
    "title": "Loi portant adhésion du canton de Fribourg au concordat instituant des mesures contre la violence lors de manifestations sportives",
@@ -14555,7 +14555,7 @@
   },
   {
    "slug": "559-61",
-   "path": "559-61",
+   "path": "5/559-61",
    "id": null,
    "eli": null,
    "title": "Arrêté d'exécution du concordat sur les entreprises de sécurité",
@@ -14576,7 +14576,7 @@
   },
   {
    "slug": "559-71",
-   "path": "559-71",
+   "path": "5/559-71",
    "id": null,
    "eli": null,
    "title": "Concordat instituant des mesures contre la violence lors de manifestations sportives",
@@ -14597,7 +14597,7 @@
   },
   {
    "slug": "612-81",
-   "path": "612-81",
+   "path": "6/612-81",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à la vérification des comptes des institutions de droit public",
@@ -14618,7 +14618,7 @@
   },
   {
    "slug": "614-32",
-   "path": "614-32",
+   "path": "6/614-32",
    "id": null,
    "eli": null,
    "title": "Tarif des honoraires perçus par l'Inspection des finances",
@@ -14639,7 +14639,7 @@
   },
   {
    "slug": "631-16",
-   "path": "631-16",
+   "path": "6/631-16",
    "id": null,
    "eli": null,
    "title": "Tarif des émoluments du Service cantonal des contributions",
@@ -14660,7 +14660,7 @@
   },
   {
    "slug": "631-31",
-   "path": "631-31",
+   "path": "6/631-31",
    "id": null,
    "eli": null,
    "title": "Arrêté sur l'imposition d'après la dépense",
@@ -14681,7 +14681,7 @@
   },
   {
    "slug": "631-33",
-   "path": "631-33",
+   "path": "6/631-33",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'imposition des immeubles non agricoles",
@@ -14702,7 +14702,7 @@
   },
   {
    "slug": "631-34",
-   "path": "631-34",
+   "path": "6/631-34",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l’imposition des immeubles agricoles",
@@ -14723,7 +14723,7 @@
   },
   {
    "slug": "631-36",
-   "path": "631-36",
+   "path": "6/631-36",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'imposition de la valeur locative du logement agricole",
@@ -14744,7 +14744,7 @@
   },
   {
    "slug": "631-38",
-   "path": "631-38",
+   "path": "6/631-38",
    "id": null,
    "eli": null,
    "title": "Arrêté sur l'inventaire fiscal au décès",
@@ -14765,7 +14765,7 @@
   },
   {
    "slug": "634-1-11",
-   "path": "634-1-11",
+   "path": "6/634-1-11",
    "id": null,
    "eli": null,
    "title": "Arrêté d'exécution de la loi fédérale sur l'impôt fédéral direct",
@@ -14786,7 +14786,7 @@
   },
   {
    "slug": "635-1-11",
-   "path": "635-1-11",
+   "path": "6/635-1-11",
    "id": null,
    "eli": null,
    "title": "Arrêté sur les droits de mutation et les droits sur les gages immobiliers",
@@ -14807,7 +14807,7 @@
   },
   {
    "slug": "636-1",
-   "path": "636-1",
+   "path": "6/636-1",
    "id": null,
    "eli": null,
    "title": "Concordat entre les cantons de la Confédération suisse sur l’interdiction des arrangements fiscaux",
@@ -14828,7 +14828,7 @@
   },
   {
    "slug": "710-2",
-   "path": "710-2",
+   "path": "7/710-2",
    "id": null,
    "eli": null,
    "title": "Décret fixant les principes généraux et les objectifs en matière d'aménagement du territoire",
@@ -14849,7 +14849,7 @@
   },
   {
    "slug": "710-7",
-   "path": "710-7",
+   "path": "7/710-7",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal harmonisant la terminologie dans le domaine des constructions",
@@ -14870,7 +14870,7 @@
   },
   {
    "slug": "710-12",
-   "path": "710-12",
+   "path": "7/710-12",
    "id": null,
    "eli": null,
    "title": "Arrêté désignant les associations cantonales, non affiliées à une association d'importance nationale, habilitées à former opposition et recours",
@@ -14891,7 +14891,7 @@
   },
   {
    "slug": "721-1-11",
-   "path": "721-1-11",
+   "path": "7/721-1-11",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la protection de la faune et de la flore fribourgeoise",
@@ -14912,7 +14912,7 @@
   },
   {
    "slug": "721-1-21",
-   "path": "721-1-21",
+   "path": "7/721-1-21",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à la protection des escargots",
@@ -14933,7 +14933,7 @@
   },
   {
    "slug": "721-1-53",
-   "path": "721-1-53",
+   "path": "7/721-1-53",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la réserve mycologique Moosboden, sur le territoire de la commune de Cerniat, forêt domaniale du Höllbach",
@@ -14954,7 +14954,7 @@
   },
   {
    "slug": "721-3-12",
-   "path": "721-3-12",
+   "path": "7/721-3-12",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la réserve forestière des Vanils du Paradis et de la Fayère, sur le territoire de la commune d'Estavannens",
@@ -14975,7 +14975,7 @@
   },
   {
    "slug": "731-3-12",
-   "path": "731-3-12",
+   "path": "7/731-3-12",
    "id": null,
    "eli": null,
    "title": "Tarif des frais d'intervention des sapeurs-pompiers",
@@ -14996,7 +14996,7 @@
   },
   {
    "slug": "741-9",
-   "path": "741-9",
+   "path": "7/741-9",
    "id": null,
    "eli": null,
    "title": "Convention sur le Service intercantonal d’entretien du réseau autoroutier des cantons de Fribourg, de Vaud et de la République et canton de Genève",
@@ -15017,7 +15017,7 @@
   },
   {
    "slug": "741-16",
-   "path": "741-16",
+   "path": "7/741-16",
    "id": null,
    "eli": null,
    "title": "Tarif concernant l'utilisation des canalisations des routes cantonales pour l'évacuation des eaux",
@@ -15038,7 +15038,7 @@
   },
   {
    "slug": "741-62",
-   "path": "741-62",
+   "path": "7/741-62",
    "id": null,
    "eli": null,
    "title": "Décret relatif à l'application de l'article 66 de la loi du 15 décembre 1967 sur les routes (subventions)",
@@ -15059,7 +15059,7 @@
   },
   {
    "slug": "743-7-2",
-   "path": "743-7-2",
+   "path": "7/743-7-2",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale concernant l’entretien et la surveillance en commun de l’oeuvre intercantonale de la IIe correction des eaux du Jura et la régularisation des eaux qui en font partie",
@@ -15080,7 +15080,7 @@
   },
   {
    "slug": "743-7-3",
-   "path": "743-7-3",
+   "path": "7/743-7-3",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale entre les Etats de Fribourg et de Vaud pour l’entretien des corrections de la Glâne et du Fossé-Neuf",
@@ -15101,7 +15101,7 @@
   },
   {
    "slug": "750-16",
-   "path": "750-16",
+   "path": "7/750-16",
    "id": null,
    "eli": null,
    "title": "Ordonnance fixant les taxes et redevances pour l’utilisation du domaine public",
@@ -15122,7 +15122,7 @@
   },
   {
    "slug": "750-21",
-   "path": "750-21",
+   "path": "7/750-21",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'utilisation du domaine public ou privé de l'Etat en vue de la construction de maisons de vacances",
@@ -15143,7 +15143,7 @@
   },
   {
    "slug": "753-12",
-   "path": "753-12",
+   "path": "7/753-12",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'utilisation des rives des lacs par les particuliers",
@@ -15164,7 +15164,7 @@
   },
   {
    "slug": "753-31",
-   "path": "753-31",
+   "path": "7/753-31",
    "id": null,
    "eli": null,
    "title": "Arrêté instaurant des mesures concernant les maisons de vacances sur le domaine public et privé de l'Etat au bord du lac de Neuchâtel",
@@ -15185,7 +15185,7 @@
   },
   {
    "slug": "773-11",
-   "path": "773-11",
+   "path": "7/773-11",
    "id": null,
    "eli": null,
    "title": "Arrêté pour l'exécution de la loi fédérale sur l'utilisation des forces hydrauliques",
@@ -15206,7 +15206,7 @@
   },
   {
    "slug": "775-2-11",
-   "path": "775-2-11",
+   "path": "7/775-2-11",
    "id": null,
    "eli": null,
    "title": "Arrêté sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux non soumises à concession fédérale",
@@ -15227,7 +15227,7 @@
   },
   {
    "slug": "775-2-12",
-   "path": "775-2-12",
+   "path": "7/775-2-12",
    "id": null,
    "eli": null,
    "title": "Arrêté désignant l'organe de contrôle technique des installations de transport par conduites du gaz naturel non soumises à concession fédérale",
@@ -15248,7 +15248,7 @@
   },
   {
    "slug": "781-11",
-   "path": "781-11",
+   "path": "7/781-11",
    "id": null,
    "eli": null,
    "title": "Arrêté d'exécution de la loi d'application de la législation fédérale sur la circulation routière",
@@ -15269,7 +15269,7 @@
   },
   {
    "slug": "781-16",
-   "path": "781-16",
+   "path": "7/781-16",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant les émoluments en matière de circulation routière",
@@ -15290,7 +15290,7 @@
   },
   {
    "slug": "781-31",
-   "path": "781-31",
+   "path": "7/781-31",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'emploi de véhicules à moteur hors des routes",
@@ -15311,7 +15311,7 @@
   },
   {
    "slug": "782-5",
-   "path": "782-5",
+   "path": "7/782-5",
    "id": null,
    "eli": null,
    "title": "Décret concernant la constitution de la Compagnie des chemins de fer fribourgeois",
@@ -15332,7 +15332,7 @@
   },
   {
    "slug": "784-2",
-   "path": "784-2",
+   "path": "7/784-2",
    "id": null,
    "eli": null,
    "title": "Concordat concernant les installations de transport par câbles et skilifts sans concession fédérale",
@@ -15353,7 +15353,7 @@
   },
   {
    "slug": "785-5",
-   "path": "785-5",
+   "path": "7/785-5",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale relative à l’organisation et à la gestion de la police du lac de Neuchâtel",
@@ -15374,7 +15374,7 @@
   },
   {
    "slug": "785-13",
-   "path": "785-13",
+   "path": "7/785-13",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la navigation sur les cours d'eau",
@@ -15395,7 +15395,7 @@
   },
   {
    "slug": "785-16",
-   "path": "785-16",
+   "path": "7/785-16",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant les émoluments en matière de navigation",
@@ -15416,7 +15416,7 @@
   },
   {
    "slug": "785-21",
-   "path": "785-21",
+   "path": "7/785-21",
    "id": null,
    "eli": null,
    "title": "Arrêté limitant et interdisant la navigation sur certains lacs",
@@ -15437,7 +15437,7 @@
   },
   {
    "slug": "786-11",
-   "path": "786-11",
+   "path": "7/786-11",
    "id": null,
    "eli": null,
    "title": "Arrêté sur la navigation aérienne",
@@ -15458,7 +15458,7 @@
   },
   {
    "slug": "810-14",
-   "path": "810-14",
+   "path": "8/810-14",
    "id": null,
    "eli": null,
    "title": "Arrêté d'exécution de dispositions fédérales sur la protection contre les accidents majeurs",
@@ -15479,7 +15479,7 @@
   },
   {
    "slug": "810-22",
-   "path": "810-22",
+   "path": "8/810-22",
    "id": null,
    "eli": null,
    "title": "Arrêté approuvant le plan cantonal de gestion des déchets",
@@ -15500,7 +15500,7 @@
   },
   {
    "slug": "810-23",
-   "path": "810-23",
+   "path": "8/810-23",
    "id": null,
    "eli": null,
    "title": "Arrêté modifiant le plan cantonal de gestion des déchets",
@@ -15521,7 +15521,7 @@
   },
   {
    "slug": "813-11",
-   "path": "813-11",
+   "path": "8/813-11",
    "id": null,
    "eli": null,
    "title": "Arrêté d'exécution de dispositions fédérales sur la protection de l'air",
@@ -15542,7 +15542,7 @@
   },
   {
    "slug": "820-8",
-   "path": "820-8",
+   "path": "8/820-8",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale relative à la médecine hautement spécialisée",
@@ -15563,7 +15563,7 @@
   },
   {
    "slug": "821-5-11",
-   "path": "821-5-11",
+   "path": "8/821-5-11",
    "id": null,
    "eli": null,
    "title": "Arrêté sur les sépultures",
@@ -15584,7 +15584,7 @@
   },
   {
    "slug": "821-10-4",
-   "path": "821-10-4",
+   "path": "8/821-10-4",
    "id": null,
    "eli": null,
    "title": "Convention entre les cantons et la Croix-Rouge suisse concernant la formation professionnelle du personnel infirmier, médico-technique et médico-thérapeutique",
@@ -15605,7 +15605,7 @@
   },
   {
    "slug": "821-10-5",
-   "path": "821-10-5",
+   "path": "8/821-10-5",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale concernant la formation aux professions de la santé (professions médicales exceptées) et son financement",
@@ -15626,7 +15626,7 @@
   },
   {
    "slug": "821-10-51",
-   "path": "821-10-51",
+   "path": "8/821-10-51",
    "id": null,
    "eli": null,
    "title": "Arrêté approuvant la convention intercantonale concernant la formation aux professions de la santé (professions médicales exceptées) et son financement ainsi que ses annexes",
@@ -15647,7 +15647,7 @@
   },
   {
    "slug": "821-17-42",
-   "path": "821-17-42",
+   "path": "8/821-17-42",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la reconnaissance des écoles suisses de pédicures",
@@ -15668,7 +15668,7 @@
   },
   {
    "slug": "821-41-11",
-   "path": "821-41-11",
+   "path": "8/821-41-11",
    "id": null,
    "eli": null,
    "title": "Arrêté sur la lutte contre les maladies transmissibles et autres mesures de police sanitaire",
@@ -15689,7 +15689,7 @@
   },
   {
    "slug": "821-41-12",
-   "path": "821-41-12",
+   "path": "8/821-41-12",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif à la fusion du laboratoire de l'hôpital fribourgeois et de l'Institut cantonal d'hygiène et de microbiologie",
@@ -15710,7 +15710,7 @@
   },
   {
    "slug": "821-44-12",
-   "path": "821-44-12",
+   "path": "8/821-44-12",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la prévention de l'alcoolisme et des autres toxicomanies",
@@ -15731,7 +15731,7 @@
   },
   {
    "slug": "821-44-32",
-   "path": "821-44-32",
+   "path": "8/821-44-32",
    "id": null,
    "eli": null,
    "title": "Arrêté instituant un Fonds de recherche en matière d'affections psychiques et de toxicodépendances",
@@ -15752,7 +15752,7 @@
   },
   {
    "slug": "822-0-6",
-   "path": "822-0-6",
+   "path": "8/822-0-6",
    "id": null,
    "eli": null,
    "title": "Convention sur les contributions des cantons aux hôpitaux relative au financement de la formation médicale postgrade et sur la compensation intercantonale des charges",
@@ -15773,7 +15773,7 @@
   },
   {
    "slug": "822-0-7",
-   "path": "822-0-7",
+   "path": "8/822-0-7",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale sur l’Hôpital intercantonal de la Broye (HIB) Vaud-Fribourg",
@@ -15794,7 +15794,7 @@
   },
   {
    "slug": "822-0-71",
-   "path": "822-0-71",
+   "path": "8/822-0-71",
    "id": null,
    "eli": null,
    "title": "Règlement d'application de la Convention intercantonale du 21 août 2013 sur l'Hôpital intercantonal de la Broye (HIB) Vaud-Fribourg, relatif à l'exploitation de l'établissement",
@@ -15815,7 +15815,7 @@
   },
   {
    "slug": "823-2",
-   "path": "823-2",
+   "path": "8/823-2",
    "id": null,
    "eli": null,
    "title": "Convention concernant l’organisation des services de soins extra-hospitaliers dans le canton de Fribourg",
@@ -15836,7 +15836,7 @@
   },
   {
    "slug": "823-16",
-   "path": "823-16",
+   "path": "8/823-16",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant les tarifs de l'aide familiale à domicile",
@@ -15857,7 +15857,7 @@
   },
   {
    "slug": "824-1",
-   "path": "824-1",
+   "path": "8/824-1",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale en matière de santé numérique",
@@ -15878,7 +15878,7 @@
   },
   {
    "slug": "834-0-4",
-   "path": "834-0-4",
+   "path": "8/834-0-4",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale relative aux institutions sociales",
@@ -15899,7 +15899,7 @@
   },
   {
    "slug": "834-1-26",
-   "path": "834-1-26",
+   "path": "8/834-1-26",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant la contribution aux frais des personnes prises en charge dans les institutions spécialisées",
@@ -15920,7 +15920,7 @@
   },
   {
    "slug": "838-11",
-   "path": "838-11",
+   "path": "8/838-11",
    "id": null,
    "eli": null,
    "title": "Arrêté de reconnaissance d'un office de consultation conjugale",
@@ -15941,7 +15941,7 @@
   },
   {
    "slug": "838-31",
-   "path": "838-31",
+   "path": "8/838-31",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant les centres de consultation en matière de grossesse",
@@ -15962,7 +15962,7 @@
   },
   {
    "slug": "841-1-63",
-   "path": "841-1-63",
+   "path": "8/841-1-63",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la mise en compte et la perception des parts communales aux charges financières incombant au canton pour l'assurance-vieillesse et survivants, l'assurance-invalidité, les prestations complémentaires à l'AVS/AI et les allocations familiales aux travailleurs agricoles et aux petits paysans",
@@ -15983,7 +15983,7 @@
   },
   {
    "slug": "841-3-11",
-   "path": "841-3-11",
+   "path": "8/841-3-11",
    "id": null,
    "eli": null,
    "title": "Arrêté d'exécution de la loi du 16 novembre 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, modifiée par celle du 11 novembre 1970",
@@ -16004,7 +16004,7 @@
   },
   {
    "slug": "841-4-13",
-   "path": "841-4-13",
+   "path": "8/841-4-13",
    "id": null,
    "eli": null,
    "title": "Convention relative à la surveillance des institutions de prévoyance professionnelle ayant leur siège dans le canton de Fribourg",
@@ -16025,7 +16025,7 @@
   },
   {
    "slug": "842-1-18",
-   "path": "842-1-18",
+   "path": "8/842-1-18",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant le tarif cadre médical",
@@ -16046,7 +16046,7 @@
   },
   {
    "slug": "843-15",
-   "path": "843-15",
+   "path": "8/843-15",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant les contestations relatives à l'assurance militaire",
@@ -16067,7 +16067,7 @@
   },
   {
    "slug": "864-1-16",
-   "path": "864-1-16",
+   "path": "8/864-1-16",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant les émoluments administratifs pour les autorisations et approbations données en application de la législation sur le travail dans l'industrie, l'artisanat et le commerce",
@@ -16088,7 +16088,7 @@
   },
   {
    "slug": "865-51",
-   "path": "865-51",
+   "path": "8/865-51",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la célébration de la Fête fédérale d'actions de grâces",
@@ -16109,7 +16109,7 @@
   },
   {
    "slug": "910-61",
-   "path": "910-61",
+   "path": "9/910-61",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant l'exécution de l'ordonnance fédérale relative à la déclaration de produits agricoles issus de modes de production interdits en Suisse",
@@ -16130,7 +16130,7 @@
   },
   {
    "slug": "914-10-65",
-   "path": "914-10-65",
+   "path": "9/914-10-65",
    "id": null,
    "eli": null,
    "title": "Arrêté adoptant le plan de couverture des besoins en centres collecteurs de déchets animaux",
@@ -16151,7 +16151,7 @@
   },
   {
    "slug": "917-16",
-   "path": "917-16",
+   "path": "9/917-16",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant les subventions cantonales en faveur d'améliorations foncières",
@@ -16172,7 +16172,7 @@
   },
   {
    "slug": "921-4",
-   "path": "921-4",
+   "path": "9/921-4",
    "id": null,
    "eli": null,
    "title": "Convention relative à la création et à l’exploitation de l’Ecole intercantonale de gardes forestiers de Lyss",
@@ -16193,7 +16193,7 @@
   },
   {
    "slug": "921-17",
-   "path": "921-17",
+   "path": "9/921-17",
    "id": null,
    "eli": null,
    "title": "Arrêté portant création d'un fonds d'investissement forestier",
@@ -16214,7 +16214,7 @@
   },
   {
    "slug": "922-4",
-   "path": "922-4",
+   "path": "9/922-4",
    "id": null,
    "eli": null,
    "title": "Concordat sur l’exercice et la surveillance de la chasse",
@@ -16235,7 +16235,7 @@
   },
   {
    "slug": "922-5",
-   "path": "922-5",
+   "path": "9/922-5",
    "id": null,
    "eli": null,
    "title": "Concordat concernant la chasse sur le lac de Neuchâtel",
@@ -16256,7 +16256,7 @@
   },
   {
    "slug": "922-6",
-   "path": "922-6",
+   "path": "9/922-6",
    "id": null,
    "eli": null,
    "title": "Concordat concernant la chasse sur le lac de Morat",
@@ -16277,7 +16277,7 @@
   },
   {
    "slug": "923-4",
-   "path": "923-4",
+   "path": "9/923-4",
    "id": null,
    "eli": null,
    "title": "Concordat sur l’exercice de la pêche",
@@ -16298,7 +16298,7 @@
   },
   {
    "slug": "923-5",
-   "path": "923-5",
+   "path": "9/923-5",
    "id": null,
    "eli": null,
    "title": "Concordat sur la pêche dans le lac de Neuchâtel",
@@ -16319,7 +16319,7 @@
   },
   {
    "slug": "923-6",
-   "path": "923-6",
+   "path": "9/923-6",
    "id": null,
    "eli": null,
    "title": "Concordat sur la pêche dans le lac de Morat",
@@ -16340,7 +16340,7 @@
   },
   {
    "slug": "923-7",
-   "path": "923-7",
+   "path": "9/923-7",
    "id": null,
    "eli": null,
    "title": "Convention entre les cantons de Berne et de Fribourg concernant la pêche dans les eaux limitrophes de la Singine et de la Sarine",
@@ -16361,7 +16361,7 @@
   },
   {
    "slug": "923-51",
-   "path": "923-51",
+   "path": "9/923-51",
    "id": null,
    "eli": null,
    "title": "Règlement d’exécution du concordat sur la pêche dans le lac de Neuchâtel en 2025, 2026 et 2027",
@@ -16382,7 +16382,7 @@
   },
   {
    "slug": "923-61",
-   "path": "923-61",
+   "path": "9/923-61",
    "id": null,
    "eli": null,
    "title": "Règlement d’exécution du concordat sur la pêche dans le lac de Morat en 2025, 2026 et 2027",
@@ -16403,7 +16403,7 @@
   },
   {
    "slug": "940-3",
-   "path": "940-3",
+   "path": "9/940-3",
    "id": null,
    "eli": null,
    "title": "Convention administrative sur les activités industrielles et artisanales réglementées (Espace Mittelland)",
@@ -16424,7 +16424,7 @@
   },
   {
    "slug": "940-8",
-   "path": "940-8",
+   "path": "9/940-8",
    "id": null,
    "eli": null,
    "title": "Accord intercantonal sur l’élimination des entraves techniques au commerce",
@@ -16445,7 +16445,7 @@
   },
   {
    "slug": "940-72",
-   "path": "940-72",
+   "path": "9/940-72",
    "id": null,
    "eli": null,
    "title": "Arrêté relatif aux collectes",
@@ -16466,7 +16466,7 @@
   },
   {
    "slug": "942-11",
-   "path": "942-11",
+   "path": "9/942-11",
    "id": null,
    "eli": null,
    "title": "Arrêté sur le contrôle des prix",
@@ -16487,7 +16487,7 @@
   },
   {
    "slug": "947-2-1",
-   "path": "947-2-1",
+   "path": "9/947-2-1",
    "id": null,
    "eli": null,
    "title": "Convention intercantonale sur la vente du sel en Suisse",
@@ -16508,7 +16508,7 @@
   },
   {
    "slug": "947-7-11",
-   "path": "947-7-11",
+   "path": "9/947-7-11",
    "id": null,
    "eli": null,
    "title": "Arrêté d'application de la loi fédérale du 25 mars 1977 sur les substances explosibles",
@@ -16529,7 +16529,7 @@
   },
   {
    "slug": "952-81",
-   "path": "952-81",
+   "path": "9/952-81",
    "id": null,
    "eli": null,
    "title": "Arrêté fixant définitivement la durée des mascarades",
@@ -16550,7 +16550,7 @@
   },
   {
    "slug": "952-171",
-   "path": "952-171",
+   "path": "9/952-171",
    "id": null,
    "eli": null,
    "title": "Directives pour la construction et l’aménagement des établissements publics",
@@ -16571,7 +16571,7 @@
   },
   {
    "slug": "958-6",
-   "path": "958-6",
+   "path": "9/958-6",
    "id": null,
    "eli": null,
    "title": "Concordat sur les jeux d’argent au niveau suisse",
@@ -16592,7 +16592,7 @@
   },
   {
    "slug": "958-7",
-   "path": "958-7",
+   "path": "9/958-7",
    "id": null,
    "eli": null,
    "title": "Convention romande sur les jeux d’argent",
@@ -16613,7 +16613,7 @@
   },
   {
    "slug": "958-32",
-   "path": "958-32",
+   "path": "9/958-32",
    "id": null,
    "eli": null,
    "title": "Arrêté concernant la désignation des membres fribourgeois de la Société de la loterie de la Suisse romande",
