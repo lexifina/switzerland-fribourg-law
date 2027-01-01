@@ -7,4 +7,4 @@ d) les dommages-intérêts prévus à l'article 56;
 e) le produit des amendes;
 f) les intérêts de son capital;
 g) d'autres ressources financières éventuelles.
-2 Ces apports sont destinés à couvrir, en particulier, les frais afférents à la conservation des animaux sauvages et les frais de formation continue des chasseurs (art. 39 al. 1 let. a et c).
+2 Ces apports sont destinés à couvrir, en particulier, les frais afférents à la conservation des animaux sauvages et les frais de formation continue des chasseurs et chasseresses (art. 39 al. 1 let. a et c).

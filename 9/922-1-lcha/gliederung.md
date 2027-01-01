@@ -1,5 +1,6 @@
 ## 1 Dispositions générales
 ## 2 Autorités d'application
+## 2a Collaboration entre autorités
 ## 3 Protection de la faune et des biotopes
 ## 4 Droit de chasser
 ## 5 Exercice de la chasse
