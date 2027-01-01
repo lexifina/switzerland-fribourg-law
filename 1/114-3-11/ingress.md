@@ -1,6 +1,6 @@
 Documents d'identité – O
 # Ordonnance sur les documents d'identité
-du 17.12.2002 (version entrée en vigueur le 01.03.2012)
+du 17.12.2002 (version entrée en vigueur le 01.01.2027)
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 22 juin 2001 sur les documents d'identité (LDI);
 Vu l'ordonnance fédérale du 20 septembre 2002 sur les documents d'identité (OLDI);
