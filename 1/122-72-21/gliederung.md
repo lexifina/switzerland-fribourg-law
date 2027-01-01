@@ -30,7 +30,7 @@
 #### 3 70 Conservatoire de Fribourg (COF)
 #### 3 80 Université (Uni)
 ### 4 00 MANUEL ET EXPLOITATION
-#### 4 10 Manuel
+#### 4 10 …
 #### 4 15 Personnel de magasin
 #### 4 20 Personnel d'intendance
 #### 4 25 Entretien des immeubles
@@ -53,7 +53,7 @@
 #### 6 20 Soins dentaires scolaires
 #### 6 30 Personnel hospitalier
 #### 6 31 Médecins
-#### 6 32 Pharmacien/ne/s – Chimistes
+#### 6 32 Pharmacien/ne/s
 #### 6 33 Personnel soignant
 #### 6 34 Personnel médico-technique et thérapeutique
 #### 6 35 Personnel d'exploitation et d'intendance
