@@ -10,6 +10,8 @@ The text is in French, the canton's first official language in the collection, e
 
 ## What this repository holds
 
+**794 acts with 1,767 dated versions, 2027-01-02.** New law is added automatically from the canton's systematic collection. [data/acts.json](data/acts.json) lists every act, including those added after the tables here were written.
+
 792 instruments with 1723 versions: the original 591 acts with 1522 consolidated versions, plus 201 instruments with one current consolidated corpus version each. The additional scope includes decrees, decisions, intercantonal agreements and tariffs. RSF 122.91.3 is excluded because four glyphs in the official PDF cannot be decoded reliably. The two image-incomplete acts are identified below.
 
 | Folder | Act | Versions | History |

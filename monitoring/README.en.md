@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Fribourg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-02 15:06 UTC, Fribourg: systematic collection (bdlf.fr.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 17:09 UTC, Fribourg: systematic collection (bdlf.fr.ch): 1590 addresses read; 1 added, 31 changed, 2 removed; changes found; 70 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Fribourg: systematic collection (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | daily | 2026-12-10 00:20 UTC | the check failed | watched |
+| [Fribourg: systematic collection (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | daily | 2027-01-02 17:09 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:53](checks/2027-01.md#ch-lexwork-fribourg-20270102t165322z) | lexwork-fribourg | 1590 | 1 | 31 | 2 | 70 (0) | changes found | [16](https://github.com/lexifina/switzerland-fribourg-law/compare/1b8c6bda2255...e6be1b81e6bc) |
 | [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t150656z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t140659z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t130639z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |

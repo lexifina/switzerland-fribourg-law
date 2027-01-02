@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Fribourg: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2027-01-02 15:06 UTC, Fribourg: Systematische Sammlung (bdlf.fr.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 17:09 UTC, Fribourg: Systematische Sammlung (bdlf.fr.ch): 1590 Adressen gelesen; 1 hinzugefügt, 31 geändert, 2 entfernt; Änderungen gefunden; 70 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Fribourg: Systematische Sammlung (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | täglich | 2026-12-10 00:20 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
+| [Fribourg: Systematische Sammlung (bdlf.fr.ch)](https://bdlf.fr.ch/) | `<act>/` | täglich | 2027-01-02 17:09 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:53](checks/2027-01.md#ch-lexwork-fribourg-20270102t165322z) | lexwork-fribourg | 1590 | 1 | 31 | 2 | 70 (0) | Änderungen gefunden | [16](https://github.com/lexifina/switzerland-fribourg-law/compare/1b8c6bda2255...e6be1b81e6bc) |
 | [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t150656z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t140659z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t130639z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
