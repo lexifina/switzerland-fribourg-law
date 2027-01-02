@@ -1,6 +1,6 @@
 # Ordonnance concernant les taxes et les contributions dues par les étudiants et étudiantes immatriculés à la Haute Ecole spécialisée de Suisse occidentale//Fribourg
 
-RSF 432.12.16 · 3 versions, from 2018-01-01 (latest in force: 2025-08-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/432.12.16>
+RSF 432.12.16 · 4 versions, from 2018-01-01 (latest in force: 2027-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/432.12.16>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -17,12 +17,12 @@ RSF 432.12.16 · 3 versions, from 2018-01-01 (latest in force: 2025-08-01) · <h
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
 | Art. 12 | [art-012.md](art-012.md) | 0 |  |
 | Art. 13 | [art-013.md](art-013.md) | 1 | 2022-02-01 |
-| Art. 14 | [art-014.md](art-014.md) | 0 |  |
+| Art. 14 | [art-014.md](art-014.md) | 1 | 2027-01-01 |
 | Art. 15 | [art-015.md](art-015.md) | 0 |  |
-| Art. 16 | [art-016.md](art-016.md) | 0 |  |
+| Art. 16 | [art-016.md](art-016.md) | 1 | 2027-01-01 |
 | Art. 17 | [art-017.md](art-017.md) | 0 |  |
 | Art. 18 | [art-018.md](art-018.md) | 0 |  |
 | Art. 19 | [art-019.md](art-019.md) | 0 |  |
 | Art. 20 | [art-020.md](art-020.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2025-08-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 3 | 2027-01-01 |

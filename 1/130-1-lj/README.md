@@ -1,6 +1,6 @@
 # Loi sur la justice
 
-LJ · 3 versions, from 2018-01-01 (latest in force: 2024-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/130.1>
+LJ · 4 versions, from 2018-01-01 (latest in force: 2027-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/130.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -71,7 +71,7 @@ LJ · 3 versions, from 2018-01-01 (latest in force: 2024-01-01) · <https://bdlf
 | Art. 60 | [art-060.md](art-060.md) | 1 | 2022-01-01 |
 | Art. 61 | [art-061.md](art-061.md) | 0 |  |
 | Art. 62 | [art-062.md](art-062.md) | 1 | 2022-01-01 |
-| Art. 63 | [art-063.md](art-063.md) | 0 |  |
+| Art. 63 | [art-063.md](art-063.md) | 1 | 2027-01-01 |
 | Art. 64 | [art-064.md](art-064.md) | 0 |  |
 | Art. 65 | [art-065.md](art-065.md) | 0 |  |
 | Art. 66 | [art-066.md](art-066.md) | 0 |  |
@@ -190,4 +190,4 @@ LJ · 3 versions, from 2018-01-01 (latest in force: 2024-01-01) · <https://bdlf
 | Art. 172 | [art-172.md](art-172.md) | 0 |  |
 | Art. 173 | [art-173.md](art-173.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2024-01-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 3 | 2027-01-01 |

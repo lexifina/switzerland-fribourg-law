@@ -1,6 +1,6 @@
 # Loi sur le registre foncier
 
-LRF · 3 versions, from 2016-01-01 (latest in force: 2025-12-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/214.5.1>
+LRF · 4 versions, from 2016-01-01 (latest in force: 2027-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/214.5.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -81,7 +81,7 @@ LRF · 3 versions, from 2016-01-01 (latest in force: 2025-12-01) · <https://bdl
 | Art. 66 | [art-066.md](art-066.md) | 0 |  |
 | Art. 66a | [art-066a.md](art-066a.md) | 0 |  |
 | Art. 67 | [art-067.md](art-067.md) | 2 | 2025-12-01 |
-| Art. 68 | [art-068.md](art-068.md) | 1 | 2025-12-01 |
+| Art. 68 | [art-068.md](art-068.md) | 2 | 2027-01-01 |
 | Art. 69 | [art-069.md](art-069.md) | 1 | 2025-12-01 |
 | Art. 70 | [art-070.md](art-070.md) | 0 |  |
 | Art. 71 | [art-071.md](art-071.md) | 0 |  |
@@ -127,5 +127,5 @@ LRF · 3 versions, from 2016-01-01 (latest in force: 2025-12-01) · <https://bdl
 | Art. 106 | [art-106.md](art-106.md) | 0 |  |
 | Art. 107. | [art-107.md](art-107.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 1 | 2025-12-01 |
-| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2025-12-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 3 | 2027-01-01 |
 | Schlussformel | [schluss.md](schluss.md) | 1 | 2025-12-01 |

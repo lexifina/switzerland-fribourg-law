@@ -1,6 +1,6 @@
 # Loi sur la protection de la nature et du paysage
 
-LPNat · 3 versions, from 2015-07-01 (latest in force: 2023-10-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/721.0.1>
+LPNat · 4 versions, from 2015-07-01 (latest in force: 2027-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/721.0.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -53,7 +53,9 @@ LPNat · 3 versions, from 2015-07-01 (latest in force: 2023-10-01) · <https://b
 | Art. 47 | [art-047.md](art-047.md) | 0 |  |
 | Art. 48 | [art-048.md](art-048.md) | 1 | 2023-10-01 |
 | Art. 49 | [art-049.md](art-049.md) | 0 |  |
-| Art. 50 | [art-050.md](art-050.md) | 0 |  |
+| Art. 50 | [art-050.md](art-050.md) | 1 | 2027-01-01 |
+| Art. 50a | [art-050a.md](art-050a.md) | 1 | 2027-01-01 |
+| Art. 50b | [art-050b.md](art-050b.md) | 1 | 2027-01-01 |
 | Art. 51 | [art-051.md](art-051.md) | 0 |  |
 | Art. 52 | [art-052.md](art-052.md) | 0 |  |
 | Art. 53 | [art-053.md](art-053.md) | 0 |  |
@@ -68,4 +70,4 @@ LPNat · 3 versions, from 2015-07-01 (latest in force: 2023-10-01) · <https://b
 | Art. 62 | [art-062.md](art-062.md) | 0 |  |
 | Art. 63 | [art-063.md](art-063.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2023-10-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 3 | 2027-01-01 |
