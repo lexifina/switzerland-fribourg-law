@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Fribourg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:06 UTC, Fribourg: systematic collection (bdlf.fr.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:06 UTC, Fribourg: systematic collection (bdlf.fr.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t150656z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t140659z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t130639z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-fribourg-20270102t120831z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t110621z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-fribourg-20270102t100623z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-fribourg-20270102t080740z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-fribourg-20270102t050023z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-fribourg-20270101t140812z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-fribourg-20270101t130717z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-fribourg-20270101t120707z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-fribourg-20270101t110707z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-fribourg-20270101t100707z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-fribourg-20270101t090711z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-fribourg-20270101t080709z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-fribourg-20270101t051929z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-fribourg-20261231t110915z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:16](checks/2026-12.md#ch-lexwork-fribourg-20261231t051649z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t150642z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t140657z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-fribourg-20261229t130656z) | lexwork-fribourg | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 05:59](checks/2026-12.md#ch-lexwork-fribourg-20261206t055909z) | lexwork-fribourg | 125 | 0 | 0 | 0 | 22 (0) | no change `verify-differ` | — |
 | [2026-12-05 05:49](checks/2026-12.md#ch-lexwork-fribourg-20261205t054902z) | lexwork-fribourg | 124 | 0 | 0 | 0 | 21 (0) | no change `verify-differ` | — |
 | [2026-12-04 05:51](checks/2026-12.md#ch-lexwork-fribourg-20261204t055142z) | lexwork-fribourg | 125 | 0 | 0 | 0 | 21 (0) | no change `verify-differ` | — |
-| [2026-12-03 05:50](checks/2026-12.md#ch-lexwork-fribourg-20261203t055013z) | lexwork-fribourg | 123 | 0 | 0 | 0 | 22 (0) | no change `verify-differ` | — |
-| [2026-12-02 05:54](checks/2026-12.md#ch-lexwork-fribourg-20261202t055432z) | lexwork-fribourg | 124 | 0 | 0 | 0 | 21 (0) | no change `verify-differ` | — |
-| [2026-12-01 06:11](checks/2026-12.md#ch-lexwork-fribourg-20261201t061101z) | lexwork-fribourg | 125 | 0 | 1 | 0 | 19 (0) | changes found `verify-differ` | [2](https://github.com/lexifina/switzerland-fribourg-law/compare/190c394f156b...d68d6794b56f) |
-| [2026-11-30 06:02](checks/2026-11.md#ch-lexwork-fribourg-20261130t060219z) | lexwork-fribourg | 606 | 0 | 0 | 0 | 20 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
