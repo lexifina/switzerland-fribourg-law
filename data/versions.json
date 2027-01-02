@@ -8879,7 +8879,7 @@
      "text_as_of": null,
      "units": 23,
      "source_url": "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/7261",
-     "sha256": "2bdfc618c16fbfa29f356424ba98e9c8b8e97ee1b9ebeee58e93477b7dab86cc"
+     "sha256": "9e45443fe5c1aea1e9c90758fb3cbb4f84e6aee04d90dafcbbcdc7e44670a2d1"
     },
     {
      "from": "2023-01-01",
@@ -8888,16 +8888,25 @@
      "text_as_of": null,
      "units": 23,
      "source_url": "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/7686",
-     "sha256": "115ae29b1b1f835d07f22d853ac32ee284dc4ac0cee58700985fdd7ba36fd64e"
+     "sha256": "8a9222a198ccc2667d2e0bcb0f1ab1214bc9df65b76b33b16e8a58a01d9f53c9"
     },
     {
      "from": "2025-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 23,
+     "source_url": "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/8453",
+     "sha256": "f910e82d336fc79223623a0e0d547b5a7714939eed299250bc87a407894973dd"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 22,
+     "units": 23,
      "source_url": "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11",
-     "sha256": "4133f2d35704e0a7e8e9fdb43d741562e3b2e64d5782ee6b3ce96197b1ad10a9"
+     "sha256": "3476d30d482418d9afd16c2b35131c17fee33de8472305b077ad7e89198a6228"
     }
    ]
   },
