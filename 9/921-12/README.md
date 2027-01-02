@@ -1,6 +1,6 @@
 # Ordonnance concernant la lutte contre le bostryche
 
-RSF 921.12 · 2 versions, from 2005-03-01 (latest in force: 2019-04-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/921.12>
+RSF 921.12 · 3 versions, from 2005-03-01 (latest in force: 2026-12-11) · <https://bdlf.fr.ch/app/fr/texts_of_law/921.12>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -11,10 +11,10 @@ RSF 921.12 · 2 versions, from 2005-03-01 (latest in force: 2019-04-01) · <http
 | Art. 5 | [art-005.md](art-005.md) | 0 |  |
 | Art. 6 | [art-006.md](art-006.md) | 0 |  |
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
-| Art. 8 | [art-008.md](art-008.md) | 1 | 2019-04-01 |
+| Art. 8 | [art-008.md](art-008.md) | 2 | 2026-12-11 |
 | Art. 9 | [art-009.md](art-009.md) | 0 |  |
 | Art. 10 | [art-010.md](art-010.md) | 0 |  |
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
 | Art. 12 | [art-012.md](art-012.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 1 | 2019-04-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2026-12-11 |

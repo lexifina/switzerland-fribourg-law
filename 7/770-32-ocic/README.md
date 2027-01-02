@@ -1,6 +1,6 @@
 # Ordonnance sur le contrôle obligatoire des installations de combustion
 
-OCIC · 2 versions, from 2013-01-01 (latest in force: 2021-10-08) · <https://bdlf.fr.ch/app/fr/texts_of_law/770.32>
+OCIC · 3 versions, from 2013-01-01 (latest in force: 2026-12-11) · <https://bdlf.fr.ch/app/fr/texts_of_law/770.32>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -17,7 +17,7 @@ OCIC · 2 versions, from 2013-01-01 (latest in force: 2021-10-08) · <https://bd
 | Art. 11 | [art-011.md](art-011.md) | 1 | 2021-10-08 |
 | Art. 12 | [art-012.md](art-012.md) | 1 | 2021-10-08 |
 | Art. 13 | [art-013.md](art-013.md) | 1 | 2021-10-08 |
-| Art. 14 | [art-014.md](art-014.md) | 1 | 2021-10-08 |
+| Art. 14 | [art-014.md](art-014.md) | 2 | 2026-12-11 |
 | Art. 15 | [art-015.md](art-015.md) | 1 | 2021-10-08 |
 | Art. 16 | [art-016.md](art-016.md) | 1 | 2021-10-08 |
 | Art. 17 | [art-017.md](art-017.md) | 1 | 2021-10-08 |
@@ -26,5 +26,5 @@ OCIC · 2 versions, from 2013-01-01 (latest in force: 2021-10-08) · <https://bd
 | Art. 20 | [art-020.md](art-020.md) | 1 | 2021-10-08 |
 | Art. A1-1 | [art-a001-001.md](art-a001-001.md) | 1 | 2021-10-08 |
 | Gliederung | [gliederung.md](gliederung.md) | 1 | 2021-10-08 |
-| Titel und Ingress | [ingress.md](ingress.md) | 1 | 2021-10-08 |
+| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2026-12-11 |
 | Schlussformel | [schluss.md](schluss.md) | 1 | 2021-10-08 |

@@ -1,6 +1,6 @@
-# Ordonnance sur la péréquation financière intercommunale pour l'année 2026
+# Ordonnance sur la péréquation financière intercommunale pour l'année 2027
 
-OPFI 2026 · 10 versions, from 2018-01-01 (latest in force: 2026-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/142.11>
+OPFI 2027 · 10 versions, from 2018-01-01 (latest in force: 2027-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/142.11>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

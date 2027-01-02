@@ -1,6 +1,6 @@
 # Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-RSF 122.0.13 · 11 versions, from 2018-01-01 (latest in force: 2026-06-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/122.0.13>
+RSF 122.0.13 · 12 versions, from 2018-01-01 (latest in force: 2026-12-11) · <https://bdlf.fr.ch/app/fr/texts_of_law/122.0.13>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -13,7 +13,7 @@ RSF 122.0.13 · 11 versions, from 2018-01-01 (latest in force: 2026-06-01) · <h
 | Art. 7 | [art-007.md](art-007.md) | 2 | 2022-02-01 |
 | Art. 8 | [art-008.md](art-008.md) | 2 | 2026-06-01 |
 | Art. 9 | [art-009.md](art-009.md) | 2 | 2026-06-01 |
-| Art. 10 | [art-010.md](art-010.md) | 0 |  |
+| Art. 10 | [art-010.md](art-010.md) | 1 | 2026-12-11 |
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 10 | 2026-06-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 11 | 2026-12-11 |
 | Schlussformel | [schluss.md](schluss.md) | 1 | 2019-04-01 |

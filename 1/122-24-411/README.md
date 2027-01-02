@@ -1,6 +1,6 @@
 # Ordonnance DIAF sur l'organisation et le fonctionnement du Conseil des jeunes
 
-RSF 122.24.411 · 3 versions, from 2017-01-01 (latest in force: 2024-12-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/122.24.411>
+RSF 122.24.411 · 4 versions, from 2017-01-01 (latest in force: 2026-12-11) · <https://bdlf.fr.ch/app/fr/texts_of_law/122.24.411>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -26,7 +26,7 @@ RSF 122.24.411 · 3 versions, from 2017-01-01 (latest in force: 2024-12-01) · <
 | Art. 20 | [art-020.md](art-020.md) | 0 |  |
 | Art. 21 | [art-021.md](art-021.md) | 0 |  |
 | Art. 22 | [art-022.md](art-022.md) | 0 |  |
-| Art. 23 | [art-023.md](art-023.md) | 1 | 2024-12-01 |
+| Art. 23 | [art-023.md](art-023.md) | 2 | 2026-12-11 |
 | Art. 24 | [art-024.md](art-024.md) | 0 |  |
 | Art. 25 | [art-025.md](art-025.md) | 0 |  |
 | Art. 26 | [art-026.md](art-026.md) | 0 |  |
@@ -38,4 +38,4 @@ RSF 122.24.411 · 3 versions, from 2017-01-01 (latest in force: 2024-12-01) · <
 | Art. 32 | [art-032.md](art-032.md) | 0 |  |
 | Art. 33 | [art-033.md](art-033.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2024-12-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 3 | 2026-12-11 |

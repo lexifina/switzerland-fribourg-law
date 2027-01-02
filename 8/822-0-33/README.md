@@ -1,6 +1,6 @@
-# Ordonnance fixant la part cantonale à la rémunération des prestations hospitalières pour l'année 2026
+# Ordonnance fixant la part cantonale à la rémunération des prestations hospitalières pour l'année 2027
 
-RSF 822.0.33 · 5 versions, from 2023-01-01 (latest in force: 2026-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/822.0.33>
+RSF 822.0.33 · 5 versions, from 2023-01-01 (latest in force: 2027-01-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/822.0.33>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

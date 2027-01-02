@@ -1,6 +1,6 @@
 # Ordonnance fixant le tarif des frais du Service de la sécurité alimentaire et des affaires vétérinaires
 
-OFSAAV · 3 versions, from 2014-09-01 (latest in force: 2025-03-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/821.30.16>
+OFSAAV · 4 versions, from 2014-09-01 (latest in force: 2026-12-11) · <https://bdlf.fr.ch/app/fr/texts_of_law/821.30.16>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -12,7 +12,7 @@ OFSAAV · 3 versions, from 2014-09-01 (latest in force: 2025-03-01) · <https://
 | Art. 6 | [art-006.md](art-006.md) | 0 |  |
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
 | Art. 8 | [art-008.md](art-008.md) | 0 |  |
-| Art. 9 | [art-009.md](art-009.md) | 0 |  |
+| Art. 9 | [art-009.md](art-009.md) | 1 | 2026-12-11 |
 | Art. 10 | [art-010.md](art-010.md) | 0 |  |
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
 | Art. 12 | [art-012.md](art-012.md) | 0 |  |
@@ -25,4 +25,4 @@ OFSAAV · 3 versions, from 2014-09-01 (latest in force: 2025-03-01) · <https://
 | Art. 19 | [art-019.md](art-019.md) | 0 |  |
 | Art. 20 | [art-020.md](art-020.md) | 0 |  |
 | Art. 21 | [art-021.md](art-021.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2025-03-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 3 | 2026-12-11 |

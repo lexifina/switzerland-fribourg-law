@@ -1,6 +1,6 @@
 # Règlement sur la formation en école de culture générale
 
-RECG · 4 versions, from 2013-01-01 (latest in force: 2025-08-01) · <https://bdlf.fr.ch/app/fr/texts_of_law/412.4.21>
+RECG · 5 versions, from 2013-01-01 (latest in force: 2026-12-11) · <https://bdlf.fr.ch/app/fr/texts_of_law/412.4.21>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -9,7 +9,7 @@ RECG · 4 versions, from 2013-01-01 (latest in force: 2025-08-01) · <https://bd
 | Art. 3 | [art-003.md](art-003.md) | 3 | 2025-08-01 |
 | Art. 4 | [art-004.md](art-004.md) | 2 | 2025-08-01 |
 | Art. 5 | [art-005.md](art-005.md) | 2 | 2025-08-01 |
-| Art. 6 | [art-006.md](art-006.md) | 2 | 2025-08-01 |
+| Art. 6 | [art-006.md](art-006.md) | 3 | 2026-12-11 |
 | Art. 7 | [art-007.md](art-007.md) | 2 | 2025-08-01 |
 | Art. 8 | [art-008.md](art-008.md) | 2 | 2025-08-01 |
 | Art. 9 | [art-009.md](art-009.md) | 2 | 2025-08-01 |
@@ -40,7 +40,7 @@ RECG · 4 versions, from 2013-01-01 (latest in force: 2025-08-01) · <https://bd
 | Art. 34 | [art-034.md](art-034.md) | 1 | 2025-08-01 |
 | Art. 35 | [art-035.md](art-035.md) | 1 | 2025-08-01 |
 | Art. 36 | [art-036.md](art-036.md) | 1 | 2025-08-01 |
-| Art. 37 | [art-037.md](art-037.md) | 1 | 2025-08-01 |
+| Art. 37 | [art-037.md](art-037.md) | 2 | 2026-12-11 |
 | Art. 38 | [art-038.md](art-038.md) | 1 | 2025-08-01 |
 | Art. 39 | [art-039.md](art-039.md) | 1 | 2025-08-01 |
 | Art. 40 | [art-040.md](art-040.md) | 1 | 2025-08-01 |
@@ -81,4 +81,4 @@ RECG · 4 versions, from 2013-01-01 (latest in force: 2025-08-01) · <https://bd
 | Art. A2-2 | [art-a002-002.md](art-a002-002.md) | 1 | 2025-08-01 |
 | Art. A2-3 | [art-a002-003.md](art-a002-003.md) | 1 | 2025-08-01 |
 | Gliederung | [gliederung.md](gliederung.md) | 2 | 2025-08-01 |
-| Titel und Ingress | [ingress.md](ingress.md) | 3 | 2025-08-01 |
+| Titel und Ingress | [ingress.md](ingress.md) | 4 | 2026-12-11 |
